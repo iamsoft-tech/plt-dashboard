@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#C88BDC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23EEF186'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23391C35'/%3E%3C/svg%3E">
+<meta name="description" content="Seven animation directions for Out of Colours, with a style poster, a cast sheet, and a full character description for each.">
+<title>Styles &amp; Cast Overview · Pretty Little Things</title>
+<style>
+@font-face{
+  font-family:"DynaPuff";
+  src:url("fonts/DynaPuff.ttf") format("truetype");
+  font-weight:400 700;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --bg:#C88BDC;
+  --paper:#FFF7EF;
+  --pink:#F9B5C3;
+  --yellow:#EEF186;
+  --lilac:#DDB7EA;
+  --sky:#BFE4F2;
+  --ink:#391C35;
+  --ink2:#4F2C49;
+  --line:#E5A0C8;
+  --line-paper:#EFCFE5;
+  --yellow-line:#D9DD79;
+  --shadow:3px 4px 0 rgba(57,28,53,.18);
+  --shadow-strong:6px 8px 0 rgba(57,28,53,.2);
+  --display:"DynaPuff","Segoe UI","Trebuchet MS",sans-serif;
+  --body:"DynaPuff","Segoe UI","Trebuchet MS",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  background:var(--bg);
+  background-image:repeating-linear-gradient(115deg,rgba(238,241,134,.16) 0 120px,rgba(249,181,195,.16) 120px 240px);
+  font-family:var(--body);
+  font-size:15.5px;
+  font-weight:400;
+  line-height:1.55;
+}
+img{max-width:100%;height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:650;line-height:1.15;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sr-only{
+  position:absolute;
+  width:1px;height:1px;
+  padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);
+  white-space:nowrap;border:0;
+}
+
+.bar{
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px 16px;
+  background:rgba(255,247,239,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.brand{text-decoration:none;min-width:0}
+.brand strong{display:block;font-family:var(--display);font-weight:650;font-size:16px}
+.brand span{display:block;font-size:12.5px;color:var(--ink2)}
+.back{
+  margin-left:auto;
+  flex:none;
+  text-decoration:none;
+  font-family:var(--display);
+  font-weight:650;
+  font-size:14px;
+  padding:8px 14px;
+  border-radius:999px;
+  background:var(--yellow);
+  border:1px solid var(--yellow-line);
+  box-shadow:2px 3px 0 rgba(57,28,53,.18);
+  transition:transform .18s cubic-bezier(.2,.7,.2,1);
+}
+.back:hover{transform:translateY(-2px)}
+
+.wrap{width:min(1120px,calc(100% - 32px));margin:0 auto}
+.hero{padding:28px 0 8px}
+.hero-card{
+  background:var(--paper);
+  border:1px solid var(--line-paper);
+  border-radius:24px 32px 24px 14px;
+  box-shadow:var(--shadow);
+  padding:22px 22px 18px;
+}
+.kick{
+  font-size:12.5px;
+  font-weight:650;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--ink2);
+  margin-bottom:8px;
+}
+h1{font-size:clamp(36px,6vw,64px);margin-bottom:6px}
+.sub{font-family:var(--display);font-weight:650;font-size:clamp(18px,2.4vw,26px);margin-bottom:10px}
+.lead{max-width:68ch;font-size:16.5px}
+.note{margin-top:8px;font-size:13.5px;color:var(--ink2)}
+
+.jumps{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  padding:14px 0 6px;
+  margin:0;
+  list-style:none;
+}
+.jumps::-webkit-scrollbar{display:none}
+.jumps a{
+  flex:none;
+  white-space:nowrap;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:650;
+  padding:6px 12px;
+  border-radius:999px;
+  background:var(--pink);
+  border:1px solid var(--line);
+  transition:transform .18s cubic-bezier(.2,.7,.2,1),background .18s;
+}
+.jumps a:hover{transform:translateY(-1px);background:var(--yellow);border-color:var(--yellow-line)}
+
+.gallery{display:grid;gap:18px;padding:8px 0 36px}
+.lane{
+  scroll-margin-top:78px;
+  background:var(--paper);
+  border:1px solid var(--line-paper);
+  border-radius:24px 32px 24px 14px;
+  box-shadow:var(--shadow);
+  padding:18px 18px 16px;
+}
+.lane-head{display:flex;gap:14px;align-items:flex-start}
+.num{
+  flex:none;
+  width:54px;
+  height:54px;
+  display:grid;
+  place-items:center;
+  border-radius:18px;
+  background:var(--yellow);
+  border:1px solid var(--yellow-line);
+  font-family:var(--display);
+  font-weight:650;
+  font-size:18px;
+  box-shadow:2px 3px 0 rgba(57,28,53,.12);
+}
+.lane:nth-child(2) .num{background:var(--pink);border-color:var(--line)}
+.lane:nth-child(3) .num{background:var(--lilac);border-color:#e4c4ef}
+.lane:nth-child(4) .num{background:var(--sky);border-color:#b7d7e6}
+.lane:nth-child(5) .num{background:var(--yellow);border-color:var(--yellow-line)}
+.lane:nth-child(6) .num{background:var(--pink);border-color:var(--line)}
+.lane:nth-child(7) .num{background:var(--lilac);border-color:#e4c4ef}
+.genre{
+  display:inline-block;
+  margin-bottom:6px;
+  font-size:12.5px;
+  font-weight:650;
+  padding:3px 10px;
+  border-radius:999px;
+  background:var(--yellow);
+  border:1px solid var(--yellow-line);
+}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:6px}
+.style{
+  font-family:var(--display);
+  font-weight:650;
+  font-size:16px;
+  color:var(--ink2);
+}
+.why{margin:12px 0 14px;max-width:85ch}
+
+.shots{
+  display:grid;
+  grid-template-columns:minmax(210px,300px) minmax(0,1fr);
+  gap:14px;
+  align-items:start;
+}
+.shot{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  min-width:0;
+  color:inherit;
+  text-decoration:none;
+}
+.shot-label{
+  display:flex;
+  justify-content:flex-start;
+  align-items:baseline;
+  gap:8px;
+  font-size:12.5px;
+  font-weight:650;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+.shot-label span:last-child{
+  font-weight:550;
+  letter-spacing:0;
+  text-transform:none;
+  color:var(--ink2);
+}
+.shot-label span:last-child::before{content:"· "}
+.frame{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:160px;
+  padding:8px;
+  background:#fff;
+  border:1px solid var(--line-paper);
+  border-radius:18px;
+  box-shadow:2px 3px 0 rgba(57,28,53,.08);
+  transition:transform .18s cubic-bezier(.2,.7,.2,1),box-shadow .18s;
+}
+.shot:hover .frame,.shot:focus-visible .frame{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-strong);
+}
+.frame img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:540px;
+  object-fit:contain;
+  border-radius:12px;
+  background:#fff7ef;
+}
+
+.cast-title{font-size:18px;margin:16px 0 8px}
+.people{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.people li{
+  background:#fff;
+  border:1px solid var(--line-paper);
+  border-radius:16px;
+  padding:10px 12px;
+}
+.people strong{
+  display:block;
+  font-family:var(--display);
+  font-weight:650;
+  font-size:15px;
+  margin-bottom:2px;
+}
+.people span{color:var(--ink2);font-size:14.5px}
+
+.foot{
+  padding:6px 0 28px;
+  text-align:center;
+  font-size:13.5px;
+}
+.foot a{font-weight:650}
+
+#lightbox{
+  border:0;
+  padding:0;
+  background:transparent;
+  width:100%;
+  max-width:100%;
+  height:100%;
+  max-height:100%;
+  margin:0;
+}
+#lightbox[open]{display:grid;place-items:center}
+#lightbox::backdrop{background:rgba(57,28,53,.82)}
+.lb{
+  width:min(1080px,calc(100vw - 28px));
+  max-height:calc(100vh - 28px);
+  display:grid;
+  grid-template-rows:auto auto auto;
+  justify-items:center;
+  gap:10px;
+}
+.lb img{
+  display:block;
+  max-width:100%;
+  max-height:calc(100vh - 150px);
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  background:var(--paper);
+  border:4px solid var(--paper);
+  border-radius:18px;
+  box-shadow:var(--shadow-strong);
+}
+.lb-cap{
+  margin:0;
+  color:#FFF7EF;
+  text-align:center;
+  font-family:var(--display);
+  font-weight:650;
+  font-size:16px;
+}
+.lb-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.lb-actions button{
+  cursor:pointer;
+  font-family:var(--display);
+  font-weight:650;
+  font-size:14px;
+  padding:8px 14px;
+  border-radius:999px;
+  border:1px solid var(--yellow-line);
+  background:var(--yellow);
+  box-shadow:2px 3px 0 rgba(57,28,53,.18);
+}
+.lb-actions button:hover{transform:translateY(-1px)}
+#lb-close{background:var(--pink);border-color:var(--line)}
+
+@media (max-width:800px){
+  .wrap{width:min(1120px,calc(100% - 20px))}
+  .shots,.people{grid-template-columns:minmax(0,1fr)}
+  .hero-card,.lane{padding:16px 14px}
+  .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important}
+}
+@media print{
+  body{background:#fff}
+  .bar,.jumps,.foot,#lightbox{display:none !important}
+  .lane,.hero-card{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="index.html">
+    <strong>Pretty Little Things</strong>
+    <span>Out of Colours</span>
+  </a>
+  <a class="back" href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="top">
+    <div class="hero-card">
+      <p class="kick">Out of Colours</p>
+      <h1>Styles &amp; Cast</h1>
+      <p class="sub">Seven animation directions</p>
+      <p class="lead">Each direction keeps its title, genre, animation style, and the reason for the look, together with a style poster, a cast sheet, and a full description of every character. Select any image to view it larger.</p>
+      <p class="note">Where a description says OOC, that is Out of Colours.</p>
+    </div>
+    <ul class="jumps" aria-label="Jump to a style">
+      <li><a href="#makeup-rangers">01 Makeup Rangers</a></li>
+      <li><a href="#vanity-island">02 Vanity Island</a></li>
+      <li><a href="#boss-cat">03 Boss Cat Cosmetics</a></li>
+      <li><a href="#pigment-family">04 The Pigment Family</a></li>
+      <li><a href="#forbidden-gloss">05 Forbidden Gloss</a></li>
+      <li><a href="#agent-shade">06 Agent Shade</a></li>
+      <li><a href="#blue-lip-test">07 The Blue-Lip Test</a></li>
+    </ul>
+  </section>
+
+  <div class="gallery">
+    <article class="lane" id="makeup-rangers">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">01</div>
+        <div>
+          <p class="genre">Chibi Action Comedy · Hybrid Code + Targeted Generation</p>
+          <h2>Out of Colours Makeup Rangers</h2>
+          <p class="style">Original Chibi Powerpuff Girls × Power Rangers + Lab-Coat Ape Gray-Jo</p>
+        </div>
+      </header>
+      <p class="why">Bold black comic outlines, chibi sentai diamond-chest suits with matching headbands, and huge monochrome ape villain Gray-Jo — built to pair code motion/halftones with targeted stills.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-01-locked.jpg" data-caption="Out of Colours Makeup Rangers — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-01-locked.jpg" width="420" height="640" alt=""></span>
+            <span class="sr-only">View larger: style poster for Out of Colours Makeup Rangers</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-01-chibi-ape.png" data-caption="Out of Colours Makeup Rangers — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-01-chibi-ape.png" width="1400" height="788" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for Out of Colours Makeup Rangers</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Cherry Ranger</strong><span>Sleek dark hair, red headband, red diamond-chest sentai suit; holds OOC Cherry Peptide Lip Tint + pink/lime-yellow Peel Off Cherry Crush.</span></li>
+        <li><strong>Yuzu Ranger</strong><span>Dark hair, yellow headband, yellow diamond-chest sentai suit; holds sunny yellow OOC Yuzu Lip Tint.</span></li>
+        <li><strong>Matcha Ranger</strong><span>High dark ponytail, green headband, green diamond-chest sentai suit; holds sage-green OOC Matcha Latte Lip Butter.</span></li>
+        <li><strong>Gummy Ranger</strong><span>Short bob, pink headband, pastel-pink diamond-chest sentai suit; holds pastel-pink OOC Gummy Bear Lip Butter.</span></li>
+        <li><strong>Gray-Jo</strong><span>Huge monochrome charcoal-grey ape villain in crisp white lab coat with arm-mounted grey Desaturation Cannon.</span></li>
+      </ul>
+    </article>
+
+    <article class="lane" id="vanity-island">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">02</div>
+        <div>
+          <p class="genre">Reality-TV Object Soap Opera on a Luxury Marble Counter</p>
+          <h2>Vanity Island</h2>
+          <p class="style">Layered Paper Theatre Cut-Outs with a 3D Tactile Diorama Touch</p>
+        </div>
+      </header>
+      <p class="why">Hand-painted thick matte cardstock cut-out characters &amp; layered set flats inside a sunlit miniature 3D marble vanity shadowbox with real paper edges &amp; depth shadows.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-02.jpg" data-caption="Vanity Island — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-02.jpg" width="768" height="1376" alt=""></span>
+            <span class="sr-only">View larger: style poster for Vanity Island</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-02.png" data-caption="Vanity Island — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-02.png" width="1400" height="788" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for Vanity Island</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Cherry Tint</strong><span>Glossy cherry-red OOC Peptide Lip Tint tube cutout with expressive painted eyes &amp; tiny silver clasp earring.</span></li>
+        <li><strong>Matcha Latte</strong><span>Sage-green OOC Lip Butter tube cutout with dry deadpan reality-confessional side-eye.</span></li>
+        <li><strong>Yuzu</strong><span>Sunny citrus-yellow OOC Peptide Lip Tint tube cutout with fierce reality-TV eyebrows.</span></li>
+        <li><strong>Gummy Bear</strong><span>Pastel-pink OOC Lip Butter tube cutout with wide innocent eyes &amp; bear icon.</span></li>
+        <li><strong>Cherry Crush (Bombshell)</strong><span>Hot-pink tube cutout with lime-yellow cap, dramatic smirk, dripping deep navy-blue stain.</span></li>
+      </ul>
+    </article>
+
+    <article class="lane" id="boss-cat">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">03</div>
+        <div>
+          <p class="genre">High-Drama Corporate Betrayal Cat Telenovela</p>
+          <h2>Boss Cat Cosmetics</h2>
+          <p class="style">Pixar-Style 3D Characters on a 2D Hand-Painted Background</p>
+        </div>
+      </header>
+      <p class="why">Lush Pixar-style 3D CGI suited cats with rich fur and fabric texture composited onto a flat 2D hand-painted rain-lit gouache boardroom world.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-03-pixar3d-on-2d.png" data-caption="Boss Cat Cosmetics — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-03-pixar3d-on-2d.png" width="788" height="1400" alt=""></span>
+            <span class="sr-only">View larger: style poster for Boss Cat Cosmetics</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-03-pixar3d-on-2d.png" data-caption="Boss Cat Cosmetics — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-03-pixar3d-on-2d.png" width="1400" height="788" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for Boss Cat Cosmetics</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Chairman Mochi</strong><span>Dignified 3D tuxedo cat CEO in tailored charcoal suit with crimson silk lining, clutching OOC Cherry Tint &amp; pink/lime-yellow Cherry Crush.</span></li>
+        <li><strong>Lady Velvet</strong><span>Glamorous 3D white Persian cat in pearl necklace and emerald silk dress with scheming smirk.</span></li>
+        <li><strong>Viper</strong><span>Sleek 3D black cat in dark pinstripe suit and gold tie with sly yellow eyes.</span></li>
+      </ul>
+    </article>
+
+    <article class="lane" id="pigment-family">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">04</div>
+        <div>
+          <p class="genre">1970s Goodfellas × Sopranos Makeup Mafia</p>
+          <h2>The Pigment Family</h2>
+          <p class="style">Laika-Style Stop-Motion Miniature Diorama</p>
+        </div>
+      </header>
+      <p class="why">Handcrafted miniature stop-motion puppets in a smoky red-velvet booth with real wool-felt fedoras, tungsten rim light, and practical macro depth of field.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-04.jpg" data-caption="The Pigment Family — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-04.jpg" width="768" height="1376" alt=""></span>
+            <span class="sr-only">View larger: style poster for The Pigment Family</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-04.png" data-caption="The Pigment Family — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-04.png" width="1400" height="788" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for The Pigment Family</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Don Cherry Tint</strong><span>OOC Cherry Peptide Lip Tint mob boss in miniature pinstripe wool-felt fedora &amp; silver clasp tie-pin.</span></li>
+        <li><strong>Matcha Enforcer</strong><span>Sage-green OOC Lip Butter bodyguard in miniature dark trenchcoat &amp; dark shades.</span></li>
+        <li><strong>Gummy Enforcer</strong><span>Pastel-pink OOC Lip Butter bodyguard in miniature dark trenchcoat.</span></li>
+        <li><strong>Cherry Crush 'The Peeler'</strong><span>Hot-pink tube with lime-yellow cap in mobster vest, dripping deep navy-blue stain.</span></li>
+        <li><strong>Beige Matte Knockoff</strong><span>Cracked, dusty beige imitation lipstick trembling nervously in the booth.</span></li>
+      </ul>
+    </article>
+
+    <article class="lane" id="forbidden-gloss">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">05</div>
+        <div>
+          <p class="genre">Melodramatic Romantic Telenovela Love Triangle</p>
+          <h2>Forbidden Gloss</h2>
+          <p class="style">Pixar / Feature-Film Stylized 3D CGI</p>
+        </div>
+      </header>
+      <p class="why">Lush subsurface-scattering gloss, cinematic golden-hour vs. rainy-window bokeh, and soulful feature-animation eyes on expressive OOC tubes.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-05.png" data-caption="Forbidden Gloss — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-05.png" width="1050" height="1400" alt=""></span>
+            <span class="sr-only">View larger: style poster for Forbidden Gloss</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-05.jpg" data-caption="Forbidden Gloss — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-05.jpg" width="1376" height="768" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for Forbidden Gloss</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Cherry Tint</strong><span>Radiant cherry-wine OOC tube with soulful sparkling eyes &amp; silver clasp accent, torn between two loves.</span></li>
+        <li><strong>Matcha Butter</strong><span>Warm sage-green OOC Lip Butter tube with gentle 'green flag' smile holding a tiny chamomile flower.</span></li>
+        <li><strong>Bad-Boy Cherry Crush</strong><span>Hot-pink tube with lime-yellow cap, moody wet-glass rim light, cool smirk &amp; single navy-blue drop.</span></li>
+      </ul>
+    </article>
+
+    <article class="lane" id="agent-shade">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">06</div>
+        <div>
+          <p class="genre">Mission Impossible × Carmen Sandiego Cosmetics-AI Heist</p>
+          <h2>Agent Shade</h2>
+          <p class="style">Spider-Verse / Graphic Risograph Spy-Noir Comic</p>
+        </div>
+      </header>
+      <p class="why">Bold graphic silhouettes, Ben-Day halftone dots, chromatic-aberration laser grids, and stark monochrome grey shattered by electric crimson &amp; neon OOC pigments.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-06.png" data-caption="Agent Shade — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-06.png" width="983" height="1400" alt=""></span>
+            <span class="sr-only">View larger: style poster for Agent Shade</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-06.png" data-caption="Agent Shade — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-06.png" width="1400" height="788" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for Agent Shade</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Agent Shade</strong><span>Sleek master thief in flowing crimson trenchcoat, wide-brimmed crimson fedora, dark shades, wielding glowing OOC Cherry Tint &amp; Cherry Crush.</span></li>
+        <li><strong>BeigeCorp AI Drone</strong><span>Cold sterile monochrome-beige floating security orb with single glowing red scanner eye.</span></li>
+        <li><strong>Mission Control Hologram</strong><span>Cyan wireframe geometric comic-panel earpiece communicator.</span></li>
+      </ul>
+    </article>
+
+    <article class="lane" id="blue-lip-test">
+      <header class="lane-head">
+        <div class="num" aria-hidden="true">07</div>
+        <div>
+          <p class="genre">High-Stakes Shanghai Duanju C-Beauty Revenge Drama</p>
+          <h2>The Blue-Lip Test</h2>
+          <p class="style">Modern Manhua / Luxury Fashion-Editorial Painted Webtoon</p>
+        </div>
+      </header>
+      <p class="why">Wong Kar-wai × High-Gloss Donghua ink-and-gouache editorial portraiture, sumptuous Shanghai banquet gold-and-emerald bokeh, and razor-sharp expressions.</p>
+      <div class="shots">
+        <a class="shot" href="posters/style-poster-07.png" data-caption="The Blue-Lip Test — style poster">
+            <span class="shot-label" aria-hidden="true"><span>Style poster</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/style-poster-07.png" width="788" height="1400" alt=""></span>
+            <span class="sr-only">View larger: style poster for The Blue-Lip Test</span>
+          </a>
+        <a class="shot" href="posters/cast-sheet-07.png" data-caption="The Blue-Lip Test — cast sheet">
+            <span class="shot-label" aria-hidden="true"><span>Cast sheet</span><span>View larger</span></span>
+            <span class="frame"><img src="posters/cast-sheet-07.png" width="1400" height="788" alt=""></span>
+            <span class="sr-only">View larger: cast sheet for The Blue-Lip Test</span>
+          </a>
+      </div>
+      <h3 class="cast-title">The cast</h3>
+      <ul class="people">
+        <li><strong>Lin</strong><span>Poised young C-beauty strategist in sleek black evening gown, bold deep navy-blue lip stain with subtle cherry-red peel corner, holding pink/lime-yellow Cherry Crush.</span></li>
+        <li><strong>Rival Vera</strong><span>Flashy rival in shimmering gold sequin gown holding a champagne flute with smug mocking sneer.</span></li>
+        <li><strong>CEO Chen</strong><span>Sharp silver-accented executive in tailored dark suit watching calmly.</span></li>
+      </ul>
+    </article>
+  </div>
+
+  <p class="foot"><a href="index.html">Back to Dashboard</a> · Pretty Little Things · Out of Colours</p>
+</main>
+
+<dialog id="lightbox" aria-label="Enlarged poster or cast sheet">
+  <div class="lb">
+    <img id="lb-img" alt="">
+    <p class="lb-cap" id="lb-cap" aria-live="polite"></p>
+    <div class="lb-actions">
+      <button type="button" id="lb-prev">Previous</button>
+      <button type="button" id="lb-next">Next</button>
+      <button type="button" id="lb-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  const shots = Array.prototype.slice.call(document.querySelectorAll("a.shot"));
+  const dialog = document.getElementById("lightbox");
+  const img = document.getElementById("lb-img");
+  const cap = document.getElementById("lb-cap");
+  let index = 0;
+
+  function show(next) {
+    const total = shots.length;
+    index = (next + total) % total;
+    const shot = shots[index];
+    const picture = shot.querySelector("img");
+    img.src = picture.currentSrc || picture.getAttribute("src");
+    img.alt = shot.getAttribute("data-caption") || "";
+    cap.textContent = img.alt + " · " + (index + 1) + " of " + total;
+    if (!dialog.open) dialog.showModal();
+  }
+
+  shots.forEach(function (shot, i) {
+    shot.addEventListener("click", function (event) {
+      event.preventDefault();
+      show(i);
+    });
+  });
+
+  document.getElementById("lb-prev").addEventListener("click", function () { show(index - 1); });
+  document.getElementById("lb-next").addEventListener("click", function () { show(index + 1); });
+  document.getElementById("lb-close").addEventListener("click", function () { dialog.close(); });
+
+  dialog.addEventListener("click", function (event) {
+    if (event.target === dialog) dialog.close();
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (!dialog.open) return;
+    if (event.key === "Escape") { dialog.close(); return; }
+    if (event.key === "ArrowRight") { event.preventDefault(); show(index + 1); }
+    else if (event.key === "ArrowLeft") { event.preventDefault(); show(index - 1); }
+  });
+})();
+</script>
+</body>
+</html>
