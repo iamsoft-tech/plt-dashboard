@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Fixture tests for the Refluencer live.json sync.
+"""Fixture tests for the Iamsoft ID live.json sync.
 
-The assertions follow the document index.html already reads: timestamp shape,
-account rows, per-account follower history, campaign posts, and release metrics.
+The assertions follow the document index.html already reads. Follower counts
+for a handle come from refluencer.list_accounts. The dashboard followers
+total is not copied onto @ooc.ceo.
 """
 
 from __future__ import annotations
@@ -25,9 +26,15 @@ import sync_live
 
 ROOT = Path(__file__).resolve().parents[1]
 NOW = datetime(2026, 11, 23, 7, 26, tzinfo=timezone.utc)  # 15:26 in Shanghai
+TODAY = "2026-11-23"
 PREVIEW_ID = "196fc66c-3469-5d04-8d5f-b2bcfe9addde"
 TOKEN = "rf_test_token_should_never_leak"
 OTHER_TOKEN = "rf_ooc_token_should_never_leak"
+OOC_ID = "11111111-1111-4111-8111-111111111111"
+OOC_STALE_ID = "33333333-3333-4333-8333-333333333333"
+IG_ID = "22222222-2222-4222-8222-222222222222"
+BRAND_TOTAL = 999999
+STALE_FOLLOWERS = 50000
 
 POST_KEYS = [
     "previewReady", "releases", "videoId", "title", "account", "platform",
@@ -39,119 +46,7 @@ RELEASE_KEYS = [
 ]
 ACCOUNT_KEYS = ["name", "platform", "followers", "netPeriods", "growth"]
 TOP_KEYS = ["updated", "total", "growth", "accounts", "posts", "accountHistory", "history", "growthLabel"]
-
-
-def named(handle, platform, account_id=""):
-    prefix = {"tiktok": "TikTok", "instagram": "Instagram"}.get(platform, platform)
-    return {"id": account_id, "platform": platform, "name": f"{prefix} @{handle}"}
-
-
-def alex_snapshot():
-    return {
-        "bootstrap": {"today": "2026-11-23", "settings": {"tz": "Asia/Shanghai", "accounts": [
-            named("alex.mei1212", "tiktok", "tt-alex"),
-            named("alex.mei.iamsoft", "instagram", "ig-alex"),
-        ]}},
-        "metrics": {
-            "fetchedAt": 1795418760000,
-            "followerSeries": [
-                {"date": "2026-11-16", "followers": 8},
-                {"date": "2026-11-22", "followers": 10},
-                {"date": "2026-11-23", "followers": 12},
-            ],
-            "posts": [
-                {
-                    "key": "caption-only",
-                    "title": "Shared reel",
-                    "date": "2026-11-20",
-                    "time": "12:00",
-                    "url": "https://www.tiktok.com/@alex.mei1212/video/111",
-                    "views": 133,
-                    "likes": 4,
-                    "comments": 1,
-                    "saves": 0,
-                    "follows": 2,
-                    "watch": 3350,
-                    "completionRate": 2.61,
-                    "retentionCurve": {"0": 1, "1": 0.5},
-                },
-                {
-                    "key": "same-video",
-                    "title": "A caption that is not the campaign title",
-                    "date": "2026-11-23",
-                    "time": "17:00",
-                    "url": "https://www.tiktok.com/@alex.mei1212/video/222?utm_source=x",
-                    "views": 10,
-                    "likes": 1,
-                    "comments": 0,
-                    "watch": 3.5,
-                    "follows": 1,
-                },
-            ],
-        },
-        "videos": {"videos": [
-            {
-                "id": 7,
-                "title": "Shared reel",
-                "date": "2026-11-23",
-                "time": "17:00",
-                "post": "scheduled",
-                "accounts": [named("alex.mei1212", "tiktok"), named("alex.mei.iamsoft", "instagram")],
-                "postUrl": "https://www.tiktok.com/@alex.mei1212/video/222",
-                "stats": {"views": 1, "likes": None},
-                "vs": [{"src": f"/media/{PREVIEW_ID}/preview.mp4"}],
-            },
-            {
-                "id": 8,
-                "title": "Still a draft",
-                "date": "2026-11-24",
-                "time": "09:00",
-                "post": "planned",
-                "accounts": [named("alex.mei1212", "tiktok")],
-            },
-        ]},
-    }
-
-
-def ooc_snapshot():
-    return {
-        "bootstrap": {"settings": {"accounts": [
-            named("ooc.ceo", "tiktok", "tt-ooc"),
-            named("myoutofcoloursceo", "instagram", "ig-ooc"),
-        ]}},
-        "metrics": {
-            "fetchedAt": "2026-11-23T07:26:00Z",
-            "followers": 105,
-            "followerSeries": [
-                {"date": "2026-11-22", "followers": 100},
-                {"date": "2026-11-23", "followers": 105},
-            ],
-            "posts": [{
-                "key": "ooc-only",
-                "title": "He left me.",
-                "date": "2026-11-13",
-                "time": "15:00",
-                "url": "https://www.tiktok.com/@ooc.ceo/video/7707547731115511047",
-                "views": 348,
-                "likes": 2,
-                "comments": 0,
-                "saves": 0,
-                "watch": 3.35,
-                "completion": 0.0261,
-            }],
-        },
-        "videos": {"videos": [{
-            "id": 9,
-            "title": "Shared reel",
-            "date": "2026-11-23",
-            "time": "17:00",
-            "post": "posted",
-            "accounts": [named("ooc.ceo", "tiktok"), named("myoutofcoloursceo", "instagram")],
-            "postUrl": "https://www.instagram.com/reel/Df1BjutjDB_/",
-            "stats": {"views": 186, "likes": 5, "comments": 1, "saves": 2, "watch": 4200, "completion": 0.12},
-            "vs": [{"src": "/media/aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee/preview.mp4"}],
-        }]},
-    }
+DEPRECATED_HOST = "refluencer.iamsoft.ai"
 
 
 def assert_schema(test, document):
@@ -199,6 +94,151 @@ def assert_schema(test, document):
             test.assertTrue(release["url"] == "" or release["url"].startswith("https://"))
 
 
+def accounts_payload():
+    return {
+        "accounts": [
+            {"id": OOC_STALE_ID, "platform": "tiktok", "handle": "ooc.ceo", "followers": STALE_FOLLOWERS, "state": "disconnected"},
+            {"id": OOC_ID, "platform": "tiktok", "handle": "@ooc.ceo", "followers": 10436, "state": "connected"},
+            {"id": IG_ID, "platform": "instagram", "handle": "myoutofcoloursceo", "followers": 3, "state": "connected"},
+        ],
+        "keys": {"label": "Posting", "items": [{"id": "abcd1234", "lastFour": "wxyz", "state": "valid"}]},
+    }
+
+
+def dashboard(start, values):
+    return {
+        "accounts": [
+            {"id": OOC_ID, "platform": "tiktok", "handle": "ooc.ceo"},
+            {"id": IG_ID, "platform": "instagram", "handle": "myoutofcoloursceo"},
+        ],
+        "period": {"from": start, "to": TODAY},
+        "followers": {"value": BRAND_TOTAL, "series": values},
+        "views": {"value": BRAND_TOTAL},
+    }
+
+
+def ooc_series():
+    return [10000, 10010, 10020, 10030, 10040, 10050, 10100, 10200]
+
+
+def posts_payload():
+    return {"posts": [
+        {
+            "id": "post-tt",
+            "title": "A caption that is not the campaign title",
+            "platform": "tiktok",
+            "postedAt": "2026-11-13T07:00:00Z",
+            "link": "https://www.tiktok.com/@ooc.ceo/video/7710021649801792788",
+            "day1": 20,
+            "day7": 287,
+            "saves": 1,
+        },
+        {
+            "id": "post-ig",
+            "title": "Instagram caption",
+            "platform": "instagram",
+            "postedAt": "2026-11-13T07:00:00Z",
+            "link": "https://www.instagram.com/reel/Df8NqfuHLEQ/",
+            "day1": 10,
+            "day7": 186,
+            "saves": 2,
+        },
+        {
+            "id": "post-one",
+            "title": "He left me.",
+            "platform": "tiktok",
+            "postedAt": "2026-11-13T07:00:00Z",
+            "link": "https://www.tiktok.com/@ooc.ceo/video/7707547731115511047",
+            "day7": 10,
+            "saves": 9,
+        },
+    ]}
+
+
+def calendar_payload():
+    return {"items": [
+        {
+            "postId": "cal-shared",
+            "videoId": "aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee",
+            "title": "Shared reel",
+            "day": "2026-11-20",
+            "time": "07:00",
+            "state": "posted",
+            "platforms": [
+                {"id": OOC_ID, "platform": "tiktok", "handle": "ooc.ceo"},
+                {"id": IG_ID, "platform": "instagram", "handle": "myoutofcoloursceo"},
+            ],
+            "links": [
+                "https://www.tiktok.com/@ooc.ceo/video/7710021649801792788",
+                "https://www.instagram.com/reel/Df8NqfuHLEQ/",
+            ],
+            "numbers": {"views": 9999, "likes": 50, "comments": 4, "saves": 7, "averageWatchSeconds": 9, "completion": 0.5},
+        },
+        {
+            "postId": "cal-one",
+            "videoId": "bbbbbbbb-bbbb-4ccc-8ddd-eeeeeeeeeeee",
+            "title": "He left me.",
+            "day": "2026-11-13",
+            "time": "15:00",
+            "state": "posted",
+            "platforms": [{"id": OOC_ID, "platform": "tiktok", "handle": "ooc.ceo"}],
+            "links": ["https://www.tiktok.com/@ooc.ceo/video/7707547731115511047"],
+            "numbers": {
+                "views": 348, "likes": 2, "comments": 0, "saves": 0,
+                "averageWatchSeconds": 3.35, "completion": 0.0261,
+            },
+        },
+        {
+            "postId": "cal-soon",
+            "videoId": PREVIEW_ID,
+            "title": "¥50 till payday",
+            "day": "2026-11-24",
+            "time": "17:00",
+            "state": "approved",
+            "platforms": [
+                {"id": OOC_ID, "platform": "tiktok", "handle": "ooc.ceo"},
+                {"id": IG_ID, "platform": "instagram", "handle": "myoutofcoloursceo"},
+            ],
+            "links": [],
+            "numbers": None,
+        },
+    ]}
+
+
+class Response:
+    def __init__(self, payload):
+        self.payload = payload
+
+    def read(self):
+        return json.dumps({"result": self.payload}).encode()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        return False
+
+
+def route(request):
+    body = json.loads(request.data.decode())
+    name = urllib.parse.urlsplit(request.full_url).path.rsplit("/", 1)[-1]
+    if name == "refluencer.list_accounts":
+        return accounts_payload()
+    if name == "refluencer.read_dashboard":
+        if body.get("account") == OOC_ID:
+            return dashboard("2026-11-16", ooc_series())
+        if body.get("account") == IG_ID:
+            return dashboard("2026-11-16", [3, 3, 3, 3, 3, 3, 3, 3])
+        if body.get("account") == "all":
+            return dashboard("2026-11-16", [BRAND_TOTAL] * 8)
+        raise AssertionError(f"unexpected dashboard account {body.get('account')}")
+    if name == "refluencer.list_posts":
+        return posts_payload()
+    if name == "refluencer.read_calendar":
+        return calendar_payload()
+    raise AssertionError(f"unexpected operation {name}")
+
+
 class SchemaTests(unittest.TestCase):
     def test_published_live_json_matches_the_page_schema(self):
         document = json.loads((ROOT / "live.json").read_text(encoding="utf-8"))
@@ -208,208 +248,189 @@ class SchemaTests(unittest.TestCase):
         self.assertEqual(document["history"]["2026-11-23"], document["total"])
 
 
+class SeriesTests(unittest.TestCase):
+    def test_today_uses_the_handle_count_and_ignores_the_dashboard_total(self):
+        points = sync_live.series_for_account(
+            dashboard("2026-11-16", ooc_series()), today=TODAY, followers=10436,
+        )
+        self.assertEqual(points[-1], {"date": TODAY, "followers": 10436})
+        self.assertEqual(points[-2], {"date": "2026-11-22", "followers": 10100})
+        self.assertNotIn(BRAND_TOTAL, [point["followers"] for point in points])
+
+
 class BuildTests(unittest.TestCase):
     def setUp(self):
         self.previews = Path(tempfile.mkdtemp())
         (self.previews / f"{PREVIEW_ID}.mp4").write_bytes(b"preview")
+        self.calls = []
+
+        def urlopen(request, timeout=0):
+            self.calls.append(request)
+            auth = request.get_header("Authorization") or ""
+            if auth != f"Bearer {TOKEN}":
+                raise AssertionError("bearer token was not the raw secret")
+            if TOKEN in request.full_url or OTHER_TOKEN in request.full_url:
+                raise AssertionError("token leaked into the url")
+            if DEPRECATED_HOST in request.full_url:
+                raise AssertionError("deprecated host")
+            return Response(route(request))
+
+        self.urlopen = urlopen
 
     def tearDown(self):
         shutil.rmtree(self.previews)
 
-    def build(self, snapshots):
-        return sync_live.build_live(snapshots, now=NOW, previews_dir=self.previews)
+    def document(self, token=TOKEN):
+        snapshot = sync_live.fetch_snapshot(token, now=NOW, urlopen=self.urlopen)
+        return sync_live.build_live(snapshot, now=NOW, previews_dir=self.previews)
 
-    def test_two_workspaces_merge_without_double_counting(self):
-        document = self.build([alex_snapshot(), ooc_snapshot()])
+    def test_ooc_ceo_followers_come_from_list_accounts(self):
+        document = self.document()
         assert_schema(self, document)
         self.assertEqual(document["updated"], "2026-11-23T15:26+08:00")
-        self.assertEqual([account["name"] for account in document["accounts"]], [
-            "alex.mei.iamsoft", "myoutofcoloursceo", "alex.mei1212", "ooc.ceo",
-        ])
+        self.assertEqual([account["name"] for account in document["accounts"]], ["myoutofcoloursceo", "ooc.ceo"])
         by_name = {account["name"]: account for account in document["accounts"]}
-        self.assertEqual(by_name["alex.mei1212"]["followers"], 12)
-        self.assertEqual(by_name["alex.mei1212"]["growth"], 2)
-        self.assertEqual(by_name["alex.mei1212"]["netPeriods"], {"7": 4})
-        self.assertEqual(by_name["alex.mei1212"]["platform"], "tiktok")
-        self.assertEqual(by_name["ooc.ceo"]["followers"], 105)
-        self.assertEqual(by_name["ooc.ceo"]["growth"], 5)
-        self.assertEqual(by_name["alex.mei.iamsoft"]["followers"], 0)
-        self.assertEqual(by_name["myoutofcoloursceo"]["followers"], 0)
-        self.assertEqual(by_name["alex.mei.iamsoft"]["netPeriods"], {})
+        self.assertEqual(by_name["ooc.ceo"]["platform"], "tiktok")
+        self.assertEqual(by_name["ooc.ceo"]["followers"], 10436)
+        self.assertEqual(by_name["ooc.ceo"]["growth"], 336)
+        self.assertEqual(by_name["ooc.ceo"]["netPeriods"], {"7": 436})
+        self.assertEqual(by_name["myoutofcoloursceo"]["followers"], 3)
         self.assertEqual(by_name["myoutofcoloursceo"]["growth"], 0)
-        self.assertEqual(document["total"], 117)
-        self.assertEqual(document["growth"], 7)
-        self.assertEqual(document["history"]["2026-11-16"], 8)
-        self.assertEqual(document["history"]["2026-11-22"], 110)
-        self.assertEqual(document["history"]["2026-11-23"], 117)
-        self.assertEqual(document["accountHistory"]["2026-11-22"], {"alex.mei1212": 10, "ooc.ceo": 100})
-        self.assertNotIn("Still a draft", [post["title"] for post in document["posts"]])
+        self.assertEqual(by_name["myoutofcoloursceo"]["netPeriods"], {"7": 0})
+        self.assertEqual(document["total"], 10439)
+        self.assertEqual(document["growth"], 336)
+        self.assertEqual(document["history"][TODAY], 10439)
+        self.assertEqual(document["accountHistory"]["2026-11-22"], {"myoutofcoloursceo": 3, "ooc.ceo": 10100})
+        self.assertEqual(document["accountHistory"][TODAY], {"myoutofcoloursceo": 3, "ooc.ceo": 10436})
 
-        shared = next(post for post in document["posts"] if post["title"] == "Shared reel" and post["date"] == "2026-11-23")
+        names = [urllib.parse.urlsplit(call.full_url).path.rsplit("/", 1)[-1] for call in self.calls]
+        self.assertEqual(names, [
+            "refluencer.list_accounts",
+            "refluencer.read_dashboard",
+            "refluencer.read_dashboard",
+            "refluencer.list_posts",
+            "refluencer.read_calendar",
+        ])
+        bodies = [json.loads(call.data.decode()) for call in self.calls]
+        self.assertEqual(bodies[0], {})
+        self.assertEqual(bodies[1], {"account": OOC_ID, "period": "90"})
+        self.assertEqual(bodies[2], {"account": IG_ID, "period": "90"})
+        self.assertEqual(bodies[3], {})
+        self.assertEqual(bodies[4], {
+            "from": sync_live._shift(TODAY, -sync_live.CALENDAR_PAST_DAYS),
+            "to": sync_live._shift(TODAY, sync_live.CALENDAR_FUTURE_DAYS),
+        })
+        self.assertNotIn("all", [body.get("account") for body in bodies])
+        for call in self.calls:
+            self.assertEqual(call.get_method(), "POST")
+            self.assertEqual(call.get_header("X-iamsoft-brand"), sync_live.BRAND_ID)
+            self.assertEqual(call.get_header("Content-type"), "application/json")
+            self.assertNotIn(DEPRECATED_HOST, call.full_url)
+            self.assertTrue(call.full_url.startswith("https://app.iamsoft.ai/api/v1/operations/"))
+
+        shared = next(post for post in document["posts"] if post["title"] == "Shared reel")
         self.assertEqual(shared["status"], "posted")
-        self.assertEqual(shared["videoId"], PREVIEW_ID)
-        self.assertTrue(shared["previewReady"])
-        self.assertEqual(shared["account"], "@alex.mei.iamsoft, @myoutofcoloursceo, @alex.mei1212, @ooc.ceo")
+        self.assertEqual(shared["date"], "2026-11-20")
+        self.assertEqual(shared["account"], "@myoutofcoloursceo, @ooc.ceo")
         self.assertEqual(shared["platform"], "instagram, tiktok")
-        self.assertEqual(shared["views"], 196)
-        self.assertEqual(shared["comments"], 1)
-        handles = [release["handle"] for release in shared["releases"]]
-        self.assertEqual(handles, ["myoutofcoloursceo", "alex.mei1212"])
-        alex = shared["releases"][1]
-        self.assertEqual(alex["url"], "https://www.tiktok.com/@alex.mei1212/video/222?utm_source=x")
-        self.assertEqual(alex["views"], 10)
-        self.assertEqual(alex["newFollowers"], 1)
-        self.assertEqual(alex["watch"], 3.5)
-        instagram = shared["releases"][0]
-        self.assertEqual(instagram["views"], 186)
-        self.assertEqual(instagram["watch"], 4.2)
-        self.assertEqual(instagram["completion"], 0.12)
-        self.assertEqual(instagram["likes"], 5)
-        self.assertTrue(instagram["url"].startswith("https://www.instagram.com/reel/"))
+        self.assertEqual(shared["views"], 473)
+        self.assertIsNone(shared["comments"])
+        self.assertEqual([release["handle"] for release in shared["releases"]], ["myoutofcoloursceo", "ooc.ceo"])
+        self.assertEqual(shared["releases"][0]["views"], 186)
+        self.assertEqual(shared["releases"][0]["saves"], 2)
+        self.assertIsNone(shared["releases"][0]["likes"])
+        self.assertEqual(shared["releases"][1]["views"], 287)
+        self.assertEqual(shared["releases"][1]["viewsAsOf"], "2026-11-20 00:00")
+        self.assertEqual(shared["releases"][1]["saves"], 1)
 
-        caption = next(post for post in document["posts"] if post["date"] == "2026-11-20")
-        release = caption["releases"][0]
+        single = next(post for post in document["posts"] if post["title"] == "He left me.")
+        release = single["releases"][0]
+        self.assertEqual(release["handle"], "ooc.ceo")
+        self.assertEqual(release["views"], 348)
+        self.assertEqual(release["likes"], 2)
+        self.assertEqual(release["comments"], 0)
+        self.assertEqual(release["saves"], 9)
         self.assertEqual(release["watch"], 3.35)
         self.assertEqual(release["completion"], 0.0261)
-        self.assertEqual(release["newFollowers"], 2)
-        self.assertEqual(release["retention"], [1, 0.5])
-        self.assertFalse(caption["previewReady"])
+        self.assertIsNone(release["viewsAsOf"])
+        self.assertEqual(single["views"], 348)
+        self.assertEqual(single["comments"], 0)
+
+        scheduled = next(post for post in document["posts"] if post["title"] == "¥50 till payday")
+        self.assertEqual(scheduled["status"], "scheduled")
+        self.assertEqual(scheduled["date"], "2026-11-24")
+        self.assertEqual(scheduled["videoId"], PREVIEW_ID)
+        self.assertTrue(scheduled["previewReady"])
+        self.assertEqual(scheduled["account"], "@myoutofcoloursceo, @ooc.ceo")
+        self.assertEqual(scheduled["releases"], [])
+
         dumped = json.dumps(document)
         self.assertNotIn(TOKEN, dumped)
         self.assertNotIn(OTHER_TOKEN, dumped)
+        self.assertNotIn("wxyz", dumped)
+        self.assertNotIn(str(BRAND_TOTAL), dumped)
+        self.assertNotIn(str(STALE_FOLLOWERS), dumped)
+        self.assertNotIn("9999", dumped)
 
-    def test_same_account_in_both_workspaces_is_not_summed(self):
-        first = ooc_snapshot()
-        second = ooc_snapshot()
-        second["metrics"]["followerSeries"] = [
-            {"date": "2026-11-22", "followers": 1000},
-            {"date": "2026-11-23", "followers": 1000},
-        ]
-        document = self.build([first, second])
-        ooc = next(account for account in document["accounts"] if account["name"] == "ooc.ceo")
-        self.assertEqual(ooc["followers"], 105)
-        self.assertEqual(document["total"], 105)
-
-    def test_summed_series_is_not_copied_onto_every_tiktok_account(self):
-        snapshot = {
-            "bootstrap": {"settings": {"accounts": [
-                named("ooc.ceo", "tiktok", "a"),
-                named("alex.mei1212", "tiktok", "b"),
-                named("myoutofcoloursceo", "instagram", "c"),
-            ]}},
-            "metrics": {"followerSeries": [
-                {"date": "2026-11-22", "followers": 100},
-                {"date": "2026-11-23", "followers": 110},
-            ], "posts": []},
-            "videos": {"videos": []},
-        }
-        document = self.build([snapshot])
-        followers = {account["name"]: account["followers"] for account in document["accounts"]}
-        self.assertEqual(followers, {"ooc.ceo": 0, "alex.mei1212": 0, "myoutofcoloursceo": 0})
-        self.assertEqual(document["total"], 110)
-        self.assertEqual(document["growth"], 10)
-        self.assertEqual(document["accountHistory"]["2026-11-23"], {})
-
-    def test_labeled_series_keeps_instagram_separate_from_tiktok(self):
-        snapshot = alex_snapshot()
-        snapshot["metrics"]["followerSeries"] = [
-            {"date": "2026-11-23", "followers": 4, "handle": "alex.mei.iamsoft", "platform": "instagram"},
-            {"date": "2026-11-22", "followers": 9, "username": "alex.mei1212"},
-            {"date": "2026-11-23", "followers": 11, "accountId": "tt-alex"},
-        ]
-        document = self.build([snapshot])
-        by_name = {account["name"]: account for account in document["accounts"]}
-        self.assertEqual(by_name["alex.mei.iamsoft"]["followers"], 4)
-        self.assertEqual(by_name["alex.mei1212"]["followers"], 11)
-        self.assertEqual(document["total"], 15)
-
-    def test_external_post_does_not_fan_out_to_every_account(self):
-        snapshot = ooc_snapshot()
-        snapshot["videos"]["videos"] = [{
-            "id": "ext-1",
-            "title": "Imported from TikTok",
-            "date": "2026-11-21",
-            "time": "07:03",
-            "post": "posted",
-            "external": True,
-            "accounts": None,
-            "postUrl": "https://www.tiktok.com/@ooc.ceo/video/999",
-            "stats": {"views": 40, "likes": 1, "comments": 0},
-        }]
-        document = self.build([snapshot])
-        post = next(item for item in document["posts"] if item["title"] == "Imported from TikTok")
-        self.assertEqual(post["account"], "@ooc.ceo")
-        self.assertEqual([release["handle"] for release in post["releases"]], ["ooc.ceo"])
-        self.assertEqual(post["views"], 40)
-
-
-class FetchTests(unittest.TestCase):
-    def test_requests_have_no_date_query_and_errors_hide_the_token(self):
-        seen = []
-
+    def test_requests_reject_without_leaking_the_token(self):
         def urlopen(request, timeout=0):
-            seen.append(request)
-            auth = request.get_header("Authorization")
-            if TOKEN not in (auth or ""):
+            if TOKEN not in (request.get_header("Authorization") or ""):
                 raise AssertionError("missing bearer token")
             raise urllib.error.HTTPError(request.full_url, 401, "Unauthorized", hdrs=None, fp=None)
 
         with self.assertRaises(sync_live.SyncError) as raised:
-            sync_live.fetch_workspace(TOKEN, urlopen=urlopen)
+            sync_live.fetch_snapshot(TOKEN, now=NOW, urlopen=urlopen)
         self.assertIn("HTTP 401", str(raised.exception))
         self.assertNotIn(TOKEN, str(raised.exception))
-        self.assertEqual(len(seen), 1)
-        parts = urllib.parse.urlsplit(seen[0].full_url)
-        self.assertEqual(parts.path, "/api/bootstrap")
-        self.assertEqual(parts.query, "")
-        self.assertNotIn(TOKEN, seen[0].full_url)
+        self.assertIn("refluencer.list_accounts", str(raised.exception))
 
-    def test_empty_secondary_token_is_ignored_and_both_workspaces_are_read(self):
-        calls = []
-
-        class Response:
-            def __init__(self, payload):
-                self.payload = payload
-
-            def read(self):
-                return json.dumps(self.payload).encode()
-
-            def __enter__(self):
-                return self
-
-            def __exit__(self, *args):
-                return False
-
-        payloads = {
-            "/api/bootstrap": {"settings": {"accounts": []}},
-            "/api/metrics": {"posts": [], "followerSeries": []},
-            "/api/videos": {"videos": []},
-        }
+    def test_bearer_prefix_in_the_env_is_not_doubled_and_the_old_second_token_is_unused(self):
+        env = {"REFLUENCER_API_TOKEN": f"Bearer {TOKEN}", "REFLUENCER_OOC_API_TOKEN": OTHER_TOKEN}
+        self.assertEqual(sync_live.configured_token(env), TOKEN)
+        seen = []
 
         def urlopen(request, timeout=0):
-            calls.append((request.full_url, request.get_header("Authorization")))
-            path = urllib.parse.urlsplit(request.full_url).path
-            return Response(payloads[path])
+            seen.append(request.get_header("Authorization"))
+            raise urllib.error.HTTPError(request.full_url, 403, "Forbidden", hdrs=None, fp=None)
 
-        env = {"REFLUENCER_API_TOKEN": TOKEN, "REFLUENCER_OOC_API_TOKEN": "  "}
-        self.assertEqual(sync_live.configured_tokens(env), [TOKEN])
-        self.assertEqual(sync_live.configured_tokens({"REFLUENCER_OOC_API_TOKEN": OTHER_TOKEN}), [OTHER_TOKEN])
-        env["REFLUENCER_OOC_API_TOKEN"] = OTHER_TOKEN
-        snapshots = sync_live.fetch_workspaces(sync_live.configured_tokens(env), urlopen=urlopen)
-        self.assertEqual(len(snapshots), 2)
-        self.assertEqual([auth for _url, auth in calls], [f"Bearer {TOKEN}"] * 3 + [f"Bearer {OTHER_TOKEN}"] * 3)
-        self.assertTrue(all(urllib.parse.urlsplit(url).query == "" for url, _auth in calls))
-        self.assertEqual([urllib.parse.urlsplit(url).path for url, _auth in calls], ["/api/bootstrap", "/api/metrics", "/api/videos"] * 2)
+        with self.assertRaises(sync_live.SyncError):
+            sync_live.fetch_snapshot(sync_live.configured_token(env), now=NOW, urlopen=urlopen)
+        self.assertEqual(seen, [f"Bearer {TOKEN}"])
 
-    def test_missing_tokens_fail_without_reading_a_secret_value(self):
+    def test_missing_token_fails_without_reading_a_secret_value(self):
         with self.assertRaises(sync_live.SyncError) as raised:
-            sync_live.configured_tokens({})
+            sync_live.configured_token({})
         self.assertNotIn("rf_", str(raised.exception))
+        self.assertIn("REFLUENCER_API_TOKEN", str(raised.exception))
+
+    def test_error_payload_hides_the_token(self):
+        def urlopen(request, timeout=0):
+            class Denied(Response):
+                def read(self):
+                    return json.dumps({"error": {"code": "forbidden", "message": TOKEN}}).encode()
+
+            return Denied({})
+
+        with self.assertRaises(sync_live.SyncError) as raised:
+            sync_live.call_operation("refluencer.list_accounts", {}, TOKEN, urlopen=urlopen)
+        self.assertIn("forbidden", str(raised.exception))
+        self.assertNotIn(TOKEN, str(raised.exception))
+
+
+class SourceTests(unittest.TestCase):
+    def test_refresh_files_do_not_name_the_deprecated_host(self):
+        paths = [
+            ROOT / "scripts" / "sync_live.py",
+            ROOT / "README.md",
+            ROOT / ".github" / "workflows" / "refresh-live.yml",
+        ]
+        for path in paths:
+            self.assertNotIn(DEPRECATED_HOST, path.read_text(encoding="utf-8"), path.name)
 
 
 class RenderTests(unittest.TestCase):
     def test_index_renders_generated_live_json(self):
-        chrome = shutil.which("google-chrome") or shutil.which("google-chrome-stable")
+        chrome = shutil.which("google-chrome") or shutil.which("google-chrome-stable") or shutil.which("chromium") or shutil.which("chromium-browser")
         node = shutil.which("node")
         if not chrome or not node:
             self.skipTest("chrome and node are required to render the page")
@@ -420,9 +441,13 @@ class RenderTests(unittest.TestCase):
         handle.close()
         try:
             (previews / f"{PREVIEW_ID}.mp4").write_bytes(b"preview")
+
+            def urlopen(request, timeout=0):
+                return Response(route(request))
+
             document = sync_live.build_live(
-                [alex_snapshot(), ooc_snapshot()],
-                now=datetime.now(timezone.utc),
+                sync_live.fetch_snapshot(TOKEN, now=NOW, urlopen=urlopen),
+                now=NOW,
                 previews_dir=previews,
             )
             (site / "live.json").write_text(json.dumps(document), encoding="utf-8")
@@ -452,15 +477,14 @@ class RenderTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr[-800:] or result.stdout[-800:])
             text = json.loads(result.stdout)["text"]
             self.assertIn("Shared reel", text)
-            self.assertIn("117\nTotal followers", text)
-            self.assertIn("Refluencer feed", text)
-            self.assertIn("@alex.mei1212", text)
+            self.assertIn("10,439", text)
+            self.assertIn("Total followers", text)
             self.assertIn("@ooc.ceo", text)
             self.assertIn("@myoutofcoloursceo", text)
-            self.assertIn("@alex.mei.iamsoft", text)
+            self.assertTrue("Refluencer feed" in text or "Last successful sync" in text)
             self.assertNotIn("Refresh unavailable", text)
             self.assertNotIn(TOKEN, text)
-            self.assertNotIn(OTHER_TOKEN, text)
+            self.assertNotIn(str(BRAND_TOTAL), text)
         finally:
             shutil.rmtree(previews, ignore_errors=True)
             shutil.rmtree(site, ignore_errors=True)

@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
-"""Rebuild live.json from the Refluencer API.
+"""Rebuild live.json from Iamsoft ID for Out of Colours.
 
-Reads one or two team API tokens from the environment and writes the static
-feed index.html already understands. Tokens are sent only as Authorization
-headers. They are never printed, logged, or written into live.json.
+POSTs to https://app.iamsoft.ai/api/v1/operations/<operation> with the raw
+REFLUENCER_API_TOKEN. The Bearer prefix is added on the request only. The
+token is never printed, logged, or written into live.json.
 
-  REFLUENCER_API_TOKEN       primary workspace (required unless the other is set)
-  REFLUENCER_OOC_API_TOKEN   optional second workspace
-
-Refluencer does not filter /api/metrics by date query parameters, so this
-script fetches each endpoint with no query string and aggregates locally.
-A workspace whose follower series is not labeled per account is the sum of
-that workspace's TikTok accounts (Instagram is left out of that sum). When
-the workspace has exactly one TikTok account, the sum is stored on that
-account. Otherwise it stays in the combined total and is not copied onto
-every account.
+Follower counts for each handle, including @ooc.ceo, come from
+refluencer.list_accounts. A dashboard read for every account on the brand
+adds those accounts together, so this script asks
+refluencer.read_dashboard for one account at a time and still uses the
+list_accounts count for today. refluencer.list_posts and
+refluencer.read_calendar fill the campaign posts the page already reads.
 """
 
 from __future__ import annotations
@@ -31,14 +27,13 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-API_BASE = "https://refluencer.iamsoft.ai"
-API_PATHS = ("/api/bootstrap", "/api/metrics", "/api/videos")
-TOKEN_ENVS = ("REFLUENCER_API_TOKEN", "REFLUENCER_OOC_API_TOKEN")
+API_BASE = "https://app.iamsoft.ai/api"
+BRAND_ID = "72b03da0-6ba1-4f3d-be1b-9b31470170f0"
+TOKEN_ENV = "REFLUENCER_API_TOKEN"
 SHANGHAI = timezone(timedelta(hours=8))
 ROOT = Path(__file__).resolve().parents[1]
 
-# Matches the account string order already published in live.json:
-# Instagram Alex, Instagram OOC, TikTok Alex, TikTok OOC.
+# Matches the account string order already published in live.json.
 HANDLE_ORDER = (
     "alex.mei.iamsoft",
     "myoutofcoloursceo",
@@ -47,152 +42,168 @@ HANDLE_ORDER = (
 )
 PLATFORM_ORDER = ("instagram", "tiktok", "youtube", "facebook")
 PERIODS = (7, 30, 90)
+DASHBOARD_PERIOD = "90"
+CALENDAR_PAST_DAYS = 180
+CALENDAR_FUTURE_DAYS = 60
 UUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
-MEDIA_RE = re.compile(r"/media/([0-9a-f-]{36})/", re.I)
-HANDLE_RE = re.compile(r"@([A-Za-z0-9._]+)")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 GROWTH_LABEL = "New followers (net since yesterday)"
+POSTED_STATES = {"posted"}
+SCHEDULED_STATES = {"scheduled", "late", "approved", "review", "notes", "draft"}
 
 
 class SyncError(RuntimeError):
     """A sync failure whose message is safe to print (no token)."""
 
 
-def configured_tokens(environ=None):
-    """Return the non-empty tokens, primary first. Duplicates are skipped."""
+def configured_token(environ=None):
+    """Return the raw token. A stored Bearer prefix is removed, then added by the request."""
     env = os.environ if environ is None else environ
-    found = []
-    for name in TOKEN_ENVS:
-        value = (env.get(name) or "").strip()
-        if value and value not in found:
-            found.append(value)
-    if not found:
-        raise SyncError(
-            "No Refluencer API token is configured. "
-            "Set REFLUENCER_API_TOKEN or REFLUENCER_OOC_API_TOKEN."
-        )
-    return found
+    value = (env.get(TOKEN_ENV) or "").strip()
+    if value.lower().startswith("bearer "):
+        value = value[7:].strip()
+    if not value:
+        raise SyncError("No Iamsoft ID API token is configured. Set REFLUENCER_API_TOKEN.")
+    return value
 
 
-def fetch_json(url, token, *, urlopen=None, timeout=60):
-    path = urllib.parse.urlparse(url).path or url
+def call_operation(name, body, token, *, base=API_BASE, brand=BRAND_ID, urlopen=None, timeout=60):
+    """POST one operation. Returns the result object. Never includes the token in an error."""
+    url = base.rstrip("/") + "/v1/operations/" + name
     opener = urlopen or urllib.request.urlopen
     request = urllib.request.Request(
         url,
+        data=json.dumps(body).encode("utf-8"),
         headers={
             "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
             "Accept": "application/json",
+            "x-iamsoft-brand": brand,
             "User-Agent": "plt-dashboard-sync",
         },
-        method="GET",
+        method="POST",
     )
     try:
         with opener(request, timeout=timeout) as response:
             raw = response.read()
     except urllib.error.HTTPError as exc:
-        raise SyncError(f"Refluencer GET {path} failed: HTTP {exc.code}") from None
+        raise SyncError(f"Iamsoft ID {name} failed: HTTP {exc.code}") from None
     except urllib.error.URLError as exc:
         reason = getattr(exc, "reason", None) or "request failed"
-        raise SyncError(f"Refluencer GET {path} failed: {reason}") from None
+        raise SyncError(f"Iamsoft ID {name} failed: {_public(reason, token)}") from None
     except TimeoutError:
-        raise SyncError(f"Refluencer GET {path} failed: timed out") from None
+        raise SyncError(f"Iamsoft ID {name} failed: timed out") from None
     try:
         data = json.loads(raw.decode("utf-8"))
     except (UnicodeDecodeError, json.JSONDecodeError):
-        raise SyncError(f"Refluencer GET {path} returned invalid JSON") from None
+        raise SyncError(f"Iamsoft ID {name} returned invalid JSON") from None
     if not isinstance(data, dict):
-        raise SyncError(f"Refluencer GET {path} returned an unexpected payload")
-    if set(data) == {"error"}:
-        raise SyncError(f"Refluencer GET {path} failed: {data.get('error') or 'request rejected'}")
-    return data
+        raise SyncError(f"Iamsoft ID {name} returned an unexpected payload")
+    if "result" not in data:
+        error = data.get("error") if isinstance(data.get("error"), dict) else {}
+        code = error.get("code") or "request rejected"
+        raise SyncError(f"Iamsoft ID {name} failed: {_public(code, token)}")
+    result = data["result"]
+    if not isinstance(result, dict):
+        raise SyncError(f"Iamsoft ID {name} returned an unexpected payload")
+    return result
 
 
-def fetch_workspace(token, *, base=API_BASE, urlopen=None, timeout=60):
-    """GET bootstrap, metrics, and videos. No date query parameters."""
-    root = base.rstrip("/")
-    snapshot = {}
-    for path in API_PATHS:
-        snapshot[path.rsplit("/", 1)[-1]] = fetch_json(
-            root + path, token, urlopen=urlopen, timeout=timeout
-        )
-    return snapshot
+def fetch_snapshot(token=None, *, now, base=API_BASE, brand=BRAND_ID, urlopen=None, timeout=60):
+    """Read accounts, each account's follower series, posts, and the calendar."""
+    token = configured_token() if token is None else token
+    if not token:
+        raise SyncError("No Iamsoft ID API token is configured. Set REFLUENCER_API_TOKEN.")
+    accounts_payload = call_operation(
+        "refluencer.list_accounts", {}, token, base=base, brand=brand, urlopen=urlopen, timeout=timeout
+    )
+    accounts = _dedupe_accounts(_account_rows(accounts_payload))
+    if not accounts:
+        raise SyncError("Iamsoft ID returned no accounts.")
+    today = _shanghai(now).strftime("%Y-%m-%d")
+    series = {}
+    for account in accounts:
+        # One account id per call. account "all" would add every handle on the brand.
+        if account["id"]:
+            dashboard = call_operation(
+                "refluencer.read_dashboard",
+                {"account": account["id"], "period": DASHBOARD_PERIOD},
+                token,
+                base=base,
+                brand=brand,
+                urlopen=urlopen,
+                timeout=timeout,
+            )
+        else:
+            dashboard = {}
+        series[account["handle"]] = series_for_account(dashboard, today=today, followers=account["followers"])
+    posts = call_operation(
+        "refluencer.list_posts", {}, token, base=base, brand=brand, urlopen=urlopen, timeout=timeout
+    )
+    calendar = call_operation(
+        "refluencer.read_calendar",
+        {"from": _shift(today, -CALENDAR_PAST_DAYS), "to": _shift(today, CALENDAR_FUTURE_DAYS)},
+        token,
+        base=base,
+        brand=brand,
+        urlopen=urlopen,
+        timeout=timeout,
+    )
+    return {"accounts": accounts, "series": series, "posts": posts, "calendar": calendar}
 
 
-def fetch_workspaces(tokens=None, *, base=API_BASE, urlopen=None, timeout=60):
-    tokens = configured_tokens() if tokens is None else tokens
-    if not tokens:
-        raise SyncError(
-            "No Refluencer API token is configured. "
-            "Set REFLUENCER_API_TOKEN or REFLUENCER_OOC_API_TOKEN."
-        )
-    return [fetch_workspace(token, base=base, urlopen=urlopen, timeout=timeout) for token in tokens]
+def series_for_account(dashboard, *, today, followers):
+    """Daily follower points for the one account this dashboard was requested for.
+
+    Today's count is the list_accounts figure for that handle. The dashboard's
+    followers.value is ignored: on an all-accounts read it is the brand total.
+    """
+    period = dashboard.get("period") if isinstance(dashboard, dict) else None
+    block = dashboard.get("followers") if isinstance(dashboard, dict) else None
+    start = _as_date(period.get("from")) if isinstance(period, dict) else ""
+    end = _as_date(period.get("to")) if isinstance(period, dict) else ""
+    raw = block.get("series") if isinstance(block, dict) else None
+    points = []
+    if start and end and isinstance(raw, list):
+        day = start
+        for value in raw:
+            if day > end:
+                break
+            count = _as_int(value)
+            if count is not None:
+                points.append({"date": day, "followers": count})
+            day = _shift(day, 1)
+    current = _as_int(followers)
+    if current is not None and today:
+        points = [point for point in points if point["date"] != today]
+        points.append({"date": today, "followers": current})
+    return _collapse(points)
 
 
-def build_live(snapshots, *, now, previews_dir):
-    """Merge workspace snapshots into the live.json document."""
+def build_live(snapshot, *, now, previews_dir):
+    """Map one Iamsoft ID snapshot into the live.json document."""
     local = _shanghai(now)
     today = local.strftime("%Y-%m-%d")
+    accounts = snapshot.get("accounts") or []
+    if not accounts:
+        raise SyncError("Iamsoft ID returned no accounts.")
+    series = snapshot.get("series") or {}
     previews = Path(previews_dir)
-
-    accounts = []
-    seen_handles = set()
-    series = {}
-    anonymous = []
-    video_drafts = []
-    metric_drafts = []
-
-    for snapshot in snapshots:
-        parsed_accounts = _accounts_from_snapshot(snapshot)
-        for account in parsed_accounts:
-            if account["handle"] in seen_handles:
-                existing = next(item for item in accounts if item["handle"] == account["handle"])
-                if existing.get("followers") is None and account.get("followers") is not None:
-                    existing["followers"] = account["followers"]
-                continue
-            seen_handles.add(account["handle"])
-            accounts.append(account)
-        attributed, anon = _series_from_metrics(snapshot.get("metrics") or {}, parsed_accounts)
-        for handle, points in attributed.items():
-            # The same account in two workspaces must not be added twice.
-            if handle not in series or len(points) > len(series[handle]):
-                series[handle] = points
-        if anon:
-            anonymous.append(anon)
-        fetched_at = (snapshot.get("metrics") or {}).get("fetchedAt")
-        for video in _video_rows(snapshot):
-            draft = _draft_from_video(video, parsed_accounts, fetched_at)
-            if draft:
-                video_drafts.append(draft)
-        for post in _metric_rows(snapshot):
-            draft = _draft_from_metric(post, parsed_accounts, fetched_at)
-            if draft:
-                metric_drafts.append(draft)
-
-    for draft in video_drafts + metric_drafts:
-        for handle, platform in draft["handles"].items():
-            if not handle or handle in seen_handles:
-                continue
-            seen_handles.add(handle)
-            accounts.append({"id": "", "platform": platform or "tiktok", "handle": handle, "followers": None})
-
+    live_accounts = []
     for account in accounts:
-        handle = account["handle"]
-        if handle not in series and account.get("followers") is not None:
-            series[handle] = [{"date": today, "followers": account["followers"]}]
-
-    posts = _merge_posts(video_drafts, metric_drafts, previews)
-    account_history, history = _histories(series, anonymous, today)
-    live_accounts = [_account_row(account, series.get(account["handle"]), today) for account in accounts]
+        points = series.get(account["handle"]) or []
+        if not points and account.get("followers") is not None:
+            points = [{"date": today, "followers": account["followers"]}]
+        live_accounts.append(_account_row(account, points, today))
     live_accounts.sort(key=lambda row: _handle_sort_key(row["name"], row["platform"]))
-
+    posts = _posts(snapshot, accounts, previews)
+    account_history, history = _histories(
+        {account["handle"]: series.get(account["handle"]) or _today_point(account, today) for account in accounts},
+        today,
+    )
     latest = history.get(today)
     growths = [row["growth"] for row in live_accounts if isinstance(row["growth"], int)]
-    for points in anonymous:
-        current = _carry(points, today)
-        yesterday = _carry(points, _shift(today, -1))
-        if current is not None and yesterday is not None:
-            growths.append(current - yesterday)
     return {
         "updated": local.strftime("%Y-%m-%dT%H:%M+08:00"),
         "total": latest if latest is not None else sum(row["followers"] for row in live_accounts),
@@ -214,13 +225,14 @@ def write_live(path, document):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Rebuild live.json from the Refluencer API.")
+    parser = argparse.ArgumentParser(description="Rebuild live.json from Iamsoft ID.")
     parser.add_argument("--out", default=str(ROOT / "live.json"), help="Path to write live.json")
     parser.add_argument("--previews", default=str(ROOT / "previews"), help="Directory of preview mp4 files")
     args = parser.parse_args(argv)
     try:
-        snapshots = fetch_workspaces()
-        document = build_live(snapshots, now=datetime.now(timezone.utc), previews_dir=args.previews)
+        now = datetime.now(timezone.utc)
+        snapshot = fetch_snapshot(now=now)
+        document = build_live(snapshot, now=now, previews_dir=args.previews)
         write_live(args.out, document)
     except SyncError as exc:
         print(f"sync failed: {exc}", file=sys.stderr)
@@ -229,375 +241,210 @@ def main(argv=None):
     return 0
 
 
-def _shanghai(now):
-    if now.tzinfo is None:
-        now = now.replace(tzinfo=timezone.utc)
-    return now.astimezone(SHANGHAI)
-
-
-def _accounts_from_snapshot(snapshot):
-    settings = (snapshot.get("bootstrap") or {}).get("settings") or {}
+def _account_rows(payload):
     rows = []
-    seen = set()
-    for raw in settings.get("accounts") or []:
-        account = _parse_account(raw)
-        if not account or account["handle"] in seen:
+    for raw in _list(payload, "accounts"):
+        if not isinstance(raw, dict):
             continue
-        seen.add(account["handle"])
-        rows.append(account)
+        platform = str(raw.get("platform") or "").strip().lower()
+        handle = str(raw.get("handle") or raw.get("username") or "").strip().lstrip("@").lower()
+        if not handle or not platform:
+            continue
+        rows.append({
+            "id": str(raw.get("id") or ""),
+            "platform": platform,
+            "handle": handle,
+            "followers": _as_int(raw.get("followers")),
+            "state": str(raw.get("state") or ""),
+        })
     return rows
 
 
-def _parse_account(raw):
-    if not isinstance(raw, dict):
-        return None
-    platform = str(raw.get("platform") or "").strip().lower()
-    handle = str(raw.get("username") or raw.get("handle") or "").strip().lstrip("@")
-    label = str(raw.get("name") or "")
-    if not handle:
-        match = HANDLE_RE.search(label)
-        handle = match.group(1) if match else ""
-    handle = handle.lower()
-    if platform not in PLATFORM_ORDER:
-        lowered = label.lower()
-        if "instagram" in lowered:
-            platform = "instagram"
-        elif "tiktok" in lowered:
-            platform = "tiktok"
-        elif "youtube" in lowered:
-            platform = "youtube"
-    if not handle or not platform:
-        return None
-    return {
-        "id": str(raw.get("id") or raw.get("_id") or ""),
-        "platform": platform,
-        "handle": handle,
-        "followers": _as_int(raw.get("followers")),
-    }
+def _dedupe_accounts(rows):
+    """One row per handle. A second connection of the same handle is not added on top."""
+    chosen = {}
+    for row in rows:
+        current = chosen.get(row["handle"])
+        if current is None or _prefer_account(row, current):
+            chosen[row["handle"]] = row
+    return list(chosen.values())
 
 
-def _series_from_metrics(metrics, accounts):
-    by_handle = {}
-    bare = []
-    id_to_handle = {account["id"]: account["handle"] for account in accounts if account["id"]}
-
-    def add(handle, date, followers):
-        if handle and date and followers is not None:
-            by_handle.setdefault(handle, []).append({"date": date, "followers": followers})
-
-    for point in metrics.get("followerSeries") or []:
-        if not isinstance(point, dict):
-            continue
-        date = _as_date(point.get("date"))
-        followers = _as_int(point.get("followers"))
-        handle = str(point.get("handle") or point.get("username") or "").strip().lstrip("@").lower()
-        if not handle and point.get("accountId") is not None:
-            handle = id_to_handle.get(str(point.get("accountId")), "")
-        if handle:
-            add(handle, date, followers)
-        elif date and followers is not None:
-            bare.append({"date": date, "followers": followers})
-
-    stats = metrics.get("followerStats") if isinstance(metrics.get("followerStats"), dict) else {}
-    raw_stats = stats.get("stats") if isinstance(stats.get("stats"), dict) else stats
-    meta = {}
-    for item in stats.get("accounts") or []:
-        if isinstance(item, dict):
-            meta[str(item.get("_id") or item.get("id") or "")] = item
-    if isinstance(raw_stats, dict):
-        for account_id, points in raw_stats.items():
-            if not isinstance(points, list):
-                continue
-            info = meta.get(str(account_id), {})
-            handle = id_to_handle.get(str(account_id), "")
-            if not handle:
-                parsed = _parse_account({
-                    "platform": info.get("platform"),
-                    "username": info.get("username") or info.get("name"),
-                    "name": info.get("name") or "",
-                })
-                handle = parsed["handle"] if parsed else ""
-            for point in points:
-                if not isinstance(point, dict):
-                    continue
-                add(handle, _as_date(point.get("date")), _as_int(point.get("followers")))
-
-    anonymous = []
-    if bare:
-        tiktoks = [account for account in accounts if account["platform"] == "tiktok"]
-        if len(tiktoks) == 1 and tiktoks[0]["handle"] not in by_handle:
-            by_handle.setdefault(tiktoks[0]["handle"], []).extend(bare)
-        else:
-            anonymous = bare
-    return {handle: _collapse(points) for handle, points in by_handle.items()}, _collapse(anonymous)
+def _prefer_account(new, old):
+    def rank(row):
+        return (row["state"] == "connected", row["followers"] is not None)
+    return rank(new) > rank(old)
 
 
-def _collapse(points):
-    by_date = {}
-    for point in points:
-        by_date[point["date"]] = point["followers"]
-    return [{"date": date, "followers": by_date[date]} for date in sorted(by_date)]
-
-
-def _video_rows(snapshot):
-    videos = snapshot.get("videos") or {}
-    rows = videos.get("videos") if isinstance(videos, dict) else None
-    return [row for row in rows or [] if isinstance(row, dict)]
-
-
-def _metric_rows(snapshot):
-    metrics = snapshot.get("metrics") or {}
-    return [row for row in metrics.get("posts") or [] if isinstance(row, dict)]
-
-
-def _draft_from_video(video, workspace_accounts, fetched_at):
-    status = _status(video.get("post") or video.get("status"))
-    date = _as_date(video.get("date"))
-    if not status or not date:
-        return None
-    targets = _video_targets(video, workspace_accounts)
-    url = video.get("postUrl") or video.get("url") or ""
-    url_handle, url_platform = _handle_from_url(url)
-    if not url_handle and url_platform:
-        matching = [account for account in targets if account["platform"] == url_platform]
-        if len(matching) == 1:
-            url_handle = matching[0]["handle"]
-    handles = {account["handle"]: account["platform"] for account in targets}
-    if url_handle and url_handle not in handles:
-        handles[url_handle] = url_platform or handles.get(url_handle) or "tiktok"
-    release_handle = url_handle if url_handle in handles else (url_handle or (targets[0]["handle"] if len(targets) == 1 else ""))
-    releases = {}
-    if release_handle and str(url).startswith("https://"):
-        platform = handles.get(release_handle) or url_platform or "tiktok"
-        handles.setdefault(release_handle, platform)
-        releases[(release_handle, _canonical_url(url))] = _release(release_handle, url, video, fetched_at)
-    return {
-        "title": _video_title(video),
-        "date": date,
-        "time": _as_time(video.get("time")),
-        "status": status,
-        "from_video": True,
-        "video_ids": _video_ids(video),
-        "handles": handles,
-        "releases": releases,
-    }
-
-
-def _draft_from_metric(post, workspace_accounts, fetched_at):
-    date = _as_date(post.get("date") or post.get("publishedAt"))
-    if not date:
-        return None
-    url = post.get("url") or post.get("platformPostUrl") or ""
-    handle, platform = _handle_from_url(url)
-    if not handle:
-        same_platform = [account for account in workspace_accounts if account["platform"] == platform] if platform else []
-        if len(same_platform) == 1:
-            handle = same_platform[0]["handle"]
-            platform = same_platform[0]["platform"]
-        elif len(workspace_accounts) == 1:
-            handle = workspace_accounts[0]["handle"]
-            platform = workspace_accounts[0]["platform"]
-    handles = {handle: platform} if handle else {}
-    releases = {}
-    if handle and str(url).startswith("https://"):
-        releases[(handle, _canonical_url(url))] = _release(handle, url, post, fetched_at)
-    elif str(url).startswith("https://"):
-        releases[("", _canonical_url(url))] = _release(handle, url, post, fetched_at)
-    title = str(post.get("title") or post.get("caption") or "Video").split("\n", 1)[0].strip()[:80] or "Video"
-    return {
-        "title": title,
-        "date": date,
-        "time": _as_time(post.get("time")),
-        "status": "posted",
-        "from_video": False,
-        "video_ids": [_metric_video_id(post)],
-        "handles": handles,
-        "releases": releases,
-    }
-
-
-def _video_targets(video, workspace_accounts):
-    raw = video.get("accounts")
-    if isinstance(raw, list) and raw:
-        parsed = [account for account in (_parse_account(item) for item in raw) if account]
-        return parsed or workspace_accounts
-    external = bool(video.get("external"))
-    url_handle, _platform = _handle_from_url(video.get("postUrl") or "")
-    if external or url_handle:
-        matched = [account for account in workspace_accounts if account["handle"] == url_handle]
-        if matched:
-            return matched
-        if url_handle:
-            return [{"id": "", "platform": _platform or "tiktok", "handle": url_handle, "followers": None}]
-        return []
-    return list(workspace_accounts)
-
-
-def _video_title(video):
-    title = str(video.get("title") or "").strip()
-    if title:
-        return title
-    for version in video.get("vs") or []:
-        caption = str(version.get("caption") or "").strip()
-        if caption:
-            return caption.split("\n", 1)[0][:80]
-    return "Video"
-
-
-def _video_ids(video):
-    found = []
-    for version in video.get("vs") or []:
-        if not isinstance(version, dict):
-            continue
-        for field in ("src", "poster"):
-            match = MEDIA_RE.search(str(version.get(field) or ""))
-            if match:
-                found.append(match.group(1).lower())
-    match = MEDIA_RE.search(str(video.get("poster") or ""))
-    if match:
-        found.append(match.group(1).lower())
-    video_id = str(video.get("id") or video.get("videoId") or "")
-    if video_id:
-        found.append(video_id)
-    # Preserve order, drop duplicates.
-    unique = []
-    for item in found:
-        if item not in unique:
-            unique.append(item)
-    return unique
-
-
-def _metric_video_id(post):
-    key = str(post.get("key") or post.get("id") or "")
-    if re.fullmatch(r"[A-Za-z0-9_-]{6,80}", key):
-        return key
-    basis = str(post.get("url") or post.get("title") or key)
-    return hashlib.sha256(basis.encode("utf-8")).hexdigest()[:16]
-
-
-def _release(handle, url, raw, fetched_at):
-    stats = raw.get("stats") if isinstance(raw.get("stats"), dict) else raw
-    views = _as_int(stats.get("views"))
-    return {
-        "handle": handle,
-        "url": url if str(url).startswith("https://") else "",
-        "views": views,
-        "viewsAsOf": _format_as_of(fetched_at) if views is not None else None,
-        "likes": _as_int(stats.get("likes")),
-        "comments": _as_int(stats.get("comments")),
-        "saves": _as_int(stats.get("saves")),
-        "newFollowers": _as_int(stats.get("newFollowers") if "newFollowers" in stats else stats.get("follows")),
-        "watch": _as_watch(stats.get("watch") if "watch" in stats else stats.get("igReelsAvgWatchTime")),
-        "completion": _as_completion(stats.get("completion") if "completion" in stats else stats.get("completionRate")),
-        "retention": _as_retention(stats.get("retention") if "retention" in stats else stats.get("retentionCurve")),
-    }
-
-
-def _merge_posts(video_drafts, metric_drafts, previews):
+def _posts(snapshot, accounts, previews):
+    performance = _perf_index(_list(snapshot.get("posts"), "posts"))
+    used = set()
     groups = []
-    by_title = {}
-    by_url = {}
-
-    def remember(group):
-        key = (group["date"], _norm_title(group["title"]))
-        if key[1]:
-            by_title[key] = group
-        for url in _draft_urls(group):
-            by_url[url] = group
-
-    for draft in video_drafts:
-        key = (draft["date"], _norm_title(draft["title"]))
-        group = by_title.get(key) if key[1] else None
-        if group is None:
-            groups.append(draft)
-            remember(draft)
-        else:
-            _combine(group, draft)
-            remember(group)
-
-    for draft in metric_drafts:
-        group = next((by_url[url] for url in _draft_urls(draft) if url in by_url), None)
-        if group is None:
-            key = (draft["date"], _norm_title(draft["title"]))
-            group = by_title.get(key) if key[1] else None
-        if group is None:
-            groups.append(draft)
-            remember(draft)
-        else:
-            _combine(group, draft)
-            remember(group)
-
+    for item in _list(snapshot.get("calendar"), "items"):
+        if not isinstance(item, dict):
+            continue
+        status = _calendar_status(item.get("state"))
+        date = _as_date(item.get("day"))
+        if not status or not date:
+            continue
+        group = _group_from_calendar(item, status, date, accounts, performance, used)
+        if group:
+            groups.append(group)
+    for url, post in performance.items():
+        if url in used:
+            continue
+        group = _group_from_performance(post, accounts)
+        if group:
+            groups.append(group)
+            used.add(url)
     posts = [_freeze_post(group, previews) for group in groups]
     posts.sort(key=lambda post: post["title"])
     posts.sort(key=lambda post: (post["date"], post["time"]), reverse=True)
     return posts
 
 
-def _combine(group, draft):
-    if draft["status"] == "posted":
-        group["status"] = "posted"
-    if draft.get("from_video") and not group.get("from_video"):
-        group["title"] = draft["title"]
-        group["from_video"] = True
-    elif draft.get("from_video") and group.get("from_video") and len(draft["title"]) > len(group["title"]):
-        group["title"] = draft["title"]
-    if draft["time"] and (not group["time"] or (draft["status"] == "posted" and group["status"] == "posted" and draft["time"] < group["time"])):
-        group["time"] = draft["time"]
-    group["handles"].update(draft["handles"])
-    for video_id in draft["video_ids"]:
-        if video_id not in group["video_ids"]:
-            group["video_ids"].append(video_id)
-    for key, release in draft["releases"].items():
-        current = group["releases"].get(key)
-        group["releases"][key] = release if current is None else _merge_release(current, release)
-
-
-def _merge_release(old, new):
-    merged = dict(old)
-    for field in ("views", "likes", "comments", "saves", "newFollowers", "watch", "completion"):
-        if new.get(field) is not None:
-            merged[field] = new[field]
-    if new.get("retention"):
-        merged["retention"] = new["retention"]
-    if new.get("url"):
-        merged["url"] = new["url"]
-    if new.get("views") is not None and new.get("viewsAsOf"):
-        merged["viewsAsOf"] = new["viewsAsOf"]
-    if merged.get("views") is None:
-        merged["viewsAsOf"] = None
-    return merged
-
-
-def _dedupe_releases(group):
-    by_url = {}
-    order = []
-    for release in group["releases"].values():
-        canon = _canonical_url(release["url"])
-        if not canon:
-            order.append(release)
+def _group_from_calendar(item, status, date, accounts, performance, used):
+    handles = {}
+    for raw in item.get("platforms") or []:
+        parsed = _platform_row(raw)
+        if parsed:
+            handles[parsed["handle"]] = parsed["platform"]
+    releases = {}
+    links = [url for url in item.get("links") or [] if isinstance(url, str) and url.startswith("https://")]
+    for url in links:
+        canon = _canonical_url(url)
+        if not canon or canon in releases:
             continue
-        current = by_url.get(canon)
-        if current is None:
-            by_url[canon] = dict(release)
-            order.append(by_url[canon])
+        handle, platform = _handle_from_url(url)
+        if not handle and platform:
+            matching = [item_handle for item_handle, item_platform in handles.items() if item_platform == platform]
+            if len(matching) == 1:
+                handle = matching[0]
+        if not handle and len(handles) == 1:
+            handle = next(iter(handles))
+            platform = handles[handle]
+        if handle:
+            handles.setdefault(handle, platform or "tiktok")
+        perf = performance.get(canon)
+        release = _release(handle, url, perf, item.get("numbers"), use_numbers=len(links) == 1)
+        releases[canon] = release
+        used.add(canon)
+    return {
+        "title": _title(item.get("title")),
+        "date": date,
+        "time": _as_time(item.get("time")),
+        "status": status,
+        "video_id": str(item.get("videoId") or ""),
+        "handles": handles,
+        "releases": releases,
+    }
+
+
+def _group_from_performance(post, accounts):
+    url = post.get("link") or ""
+    if not isinstance(url, str) or not url.startswith("https://"):
+        return None
+    posted_at = _parse_moment(post.get("postedAt"))
+    if posted_at is None:
+        return None
+    local = posted_at.astimezone(SHANGHAI)
+    handle, platform = _handle_from_url(url)
+    if not handle:
+        same = [account for account in accounts if account["platform"] == platform] if platform else []
+        if len(same) == 1:
+            handle = same[0]["handle"]
+            platform = same[0]["platform"]
+        elif len(accounts) == 1:
+            handle = accounts[0]["handle"]
+            platform = accounts[0]["platform"]
+    handles = {handle: platform} if handle else {}
+    if handle and not platform:
+        handles[handle] = "tiktok"
+    return {
+        "title": _title(post.get("title")),
+        "date": local.strftime("%Y-%m-%d"),
+        "time": local.strftime("%H:%M"),
+        "status": "posted",
+        "video_id": str(post.get("id") or ""),
+        "handles": handles,
+        "releases": {_canonical_url(url): _release(handle, url, post, None, use_numbers=False)},
+    }
+
+
+def _release(handle, url, perf, numbers, *, use_numbers):
+    views, views_as_of = _views(perf, numbers if use_numbers else None)
+    saves = _as_int(perf.get("saves")) if isinstance(perf, dict) else None
+    likes = comments = watch = completion = None
+    if use_numbers and isinstance(numbers, dict):
+        likes = _as_int(numbers.get("likes"))
+        comments = _as_int(numbers.get("comments"))
+        if saves is None:
+            saves = _as_int(numbers.get("saves"))
+        watch = _as_seconds(numbers.get("averageWatchSeconds"))
+        completion = _as_completion(numbers.get("completion"))
+    return {
+        "handle": handle or "",
+        "url": url if str(url).startswith("https://") else "",
+        "views": views,
+        "viewsAsOf": views_as_of,
+        "likes": likes,
+        "comments": comments,
+        "saves": saves,
+        "newFollowers": None,
+        "watch": watch,
+        "completion": completion,
+        "retention": None,
+    }
+
+
+def _views(perf, numbers):
+    """Best known view total for one release. Day-7 and day-1 counts are dated."""
+    candidates = []
+    if isinstance(perf, dict):
+        posted = _as_date(str(perf.get("postedAt") or "")[:10])
+        day7 = _as_int(perf.get("day7"))
+        day1 = _as_int(perf.get("day1"))
+        if day7 is not None and posted:
+            candidates.append((day7, _shift(posted, 7)))
+        elif day1 is not None and posted:
+            candidates.append((day1, _shift(posted, 1)))
+    if isinstance(numbers, dict):
+        stored = _as_int(numbers.get("views"))
+        if stored is not None:
+            candidates.append((stored, ""))
+    if not candidates:
+        return None, None
+    views, day = max(candidates, key=lambda item: (item[0], item[1] != ""))
+    return views, (f"{day} 00:00" if day else None)
+
+
+def _perf_index(posts):
+    found = {}
+    for post in posts:
+        if not isinstance(post, dict):
             continue
-        merged = _merge_release(current, release)
-        if release.get("handle") and not current.get("handle"):
-            merged["handle"] = release["handle"]
-        current.clear()
-        current.update(merged)
-    return order
+        url = _canonical_url(post.get("link") or "")
+        if not url:
+            continue
+        current = found.get(url)
+        if current is None or (_views_hint(current) is None and _views_hint(post) is not None):
+            found[url] = post
+    return found
+
+
+def _views_hint(post):
+    return _as_int(post.get("day7")) if _as_int(post.get("day7")) is not None else _as_int(post.get("day1"))
 
 
 def _freeze_post(group, previews):
-    video_id = _choose_video_id(group["video_ids"], previews)
+    video_id = _choose_video_id(group["video_id"], group["releases"])
     handles = sorted(group["handles"].items(), key=lambda item: _handle_sort_key(item[0], item[1]))
     platforms = []
     for _handle, platform in handles:
         if platform and platform not in platforms:
             platforms.append(platform)
     platforms.sort(key=lambda platform: (PLATFORM_ORDER.index(platform) if platform in PLATFORM_ORDER else len(PLATFORM_ORDER), platform))
-    releases = _dedupe_releases(group)
+    releases = list(group["releases"].values())
     releases.sort(key=lambda release: (_handle_sort_key(release["handle"], group["handles"].get(release["handle"], "")), release["url"]))
     urls = [release["url"] for release in releases if str(release["url"]).startswith("https://")]
     return {
@@ -617,17 +464,13 @@ def _freeze_post(group, previews):
     }
 
 
-def _choose_video_id(video_ids, previews):
-    uuids = [video_id for video_id in video_ids if UUID_RE.fullmatch(video_id or "")]
-    for video_id in uuids:
-        if _preview_ready(video_id, previews):
-            return video_id.lower()
-    if uuids:
-        return uuids[0].lower()
-    for video_id in video_ids:
-        if video_id:
-            return video_id
-    return hashlib.sha256("|".join(video_ids).encode("utf-8")).hexdigest()[:16]
+def _choose_video_id(video_id, releases):
+    if UUID_RE.fullmatch(video_id or ""):
+        return video_id.lower()
+    if video_id:
+        return video_id
+    basis = "|".join(release["url"] for release in releases.values()) if isinstance(releases, dict) else ""
+    return hashlib.sha256(basis.encode("utf-8")).hexdigest()[:16]
 
 
 def _preview_ready(video_id, previews):
@@ -636,14 +479,8 @@ def _preview_ready(video_id, previews):
     return (previews / f"{video_id}.mp4").is_file()
 
 
-def _draft_urls(draft):
-    return [url for (_handle, url) in draft["releases"] if url]
-
-
-def _histories(series, anonymous, today):
-    dated = []
-    for points in list(series.values()) + list(anonymous):
-        dated.extend(point["date"] for point in points)
+def _histories(series, today):
+    dated = [point["date"] for points in series.values() for point in points]
     if not dated:
         return {}, {}
     start = min(dated)
@@ -657,18 +494,18 @@ def _histories(series, anonymous, today):
             value = _carry(points, day)
             if value is not None:
                 row[handle] = value
-        anon_values = [_carry(points, day) for points in anonymous]
-        anon_values = [value for value in anon_values if value is not None]
-        ordered = dict(sorted(row.items(), key=lambda item: _handle_sort_key(item[0], "")))
-        if not ordered and not anon_values:
+        if not row:
             continue
+        ordered = dict(sorted(row.items(), key=lambda item: _handle_sort_key(item[0], "")))
         account_history[day] = ordered
-        history[day] = sum(ordered.values()) + sum(anon_values)
+        history[day] = sum(ordered.values())
     return account_history, history
 
 
 def _account_row(account, points, today):
     current = _carry(points or [], today)
+    if current is None:
+        current = _as_int(account.get("followers"))
     growth = None
     net_periods = {}
     if current is not None:
@@ -679,9 +516,6 @@ def _account_row(account, points, today):
             baseline = _carry(points or [], _shift(today, -days))
             if baseline is not None:
                 net_periods[str(days)] = current - baseline
-    # A missing count is stored as 0 so the page can still add up the accounts it
-    # does know. Net stays empty, and the comparison shows a dash instead of a
-    # made-up change. Refluencer's unlabeled follower series is TikTok-only.
     return {
         "name": account["handle"],
         "platform": account["platform"],
@@ -689,6 +523,37 @@ def _account_row(account, points, today):
         "netPeriods": net_periods,
         "growth": 0 if growth is None else growth,
     }
+
+
+def _today_point(account, today):
+    count = _as_int(account.get("followers"))
+    if count is None:
+        return []
+    return [{"date": today, "followers": count}]
+
+
+def _platform_row(raw):
+    if not isinstance(raw, dict):
+        return None
+    platform = str(raw.get("platform") or "").strip().lower()
+    handle = str(raw.get("handle") or "").strip().lstrip("@").lower()
+    if not handle or not platform:
+        return None
+    return {"platform": platform, "handle": handle}
+
+
+def _calendar_status(value):
+    text = str(value or "").lower()
+    if text in POSTED_STATES:
+        return "posted"
+    if text in SCHEDULED_STATES:
+        return "scheduled"
+    return ""
+
+
+def _title(value):
+    title = str(value or "").strip()
+    return title[:200] if title else "Video"
 
 
 def _carry(points, day):
@@ -699,6 +564,13 @@ def _carry(points, day):
         else:
             break
     return value
+
+
+def _collapse(points):
+    by_date = {}
+    for point in points:
+        by_date[point["date"]] = point["followers"]
+    return [{"date": date, "followers": by_date[date]} for date in sorted(by_date)]
 
 
 def _date_range(start, end):
@@ -718,19 +590,6 @@ def _handle_sort_key(handle, platform):
         return (HANDLE_ORDER.index(handle), handle)
     platform_rank = PLATFORM_ORDER.index(platform) if platform in PLATFORM_ORDER else len(PLATFORM_ORDER)
     return (len(HANDLE_ORDER) + platform_rank, handle or "~")
-
-
-def _norm_title(title):
-    return re.sub(r"\s+", " ", str(title or "").casefold()).strip()
-
-
-def _status(value):
-    text = str(value or "").lower()
-    if text in ("posted", "published", "live"):
-        return "posted"
-    if text == "scheduled":
-        return "scheduled"
-    return ""
 
 
 def _handle_from_url(url):
@@ -783,6 +642,8 @@ def _as_int(value):
         return value
     if isinstance(value, float) and value == value and value not in (float("inf"), float("-inf")):
         return int(round(value))
+    if isinstance(value, str) and re.fullmatch(r"-?\d+", value.strip()):
+        return int(value.strip())
     return None
 
 
@@ -794,14 +655,10 @@ def _as_float(value):
     return None
 
 
-def _as_watch(value):
+def _as_seconds(value):
     number = _as_float(value)
     if number is None or number < 0:
         return None
-    # Refluencer passes Zernio's igReelsAvgWatchTime through in milliseconds.
-    # The dashboard prints this field as seconds.
-    if number >= 1000:
-        number /= 1000
     return round(number, 2)
 
 
@@ -816,50 +673,35 @@ def _as_completion(value):
     return round(number, 4)
 
 
-def _as_retention(value):
-    if isinstance(value, list):
-        dense = []
-        for item in value[:60]:
-            point = _as_completion(item)
-            if point is None:
-                break
-            dense.append(point)
-        return dense or None
-    if isinstance(value, dict):
-        by_second = {}
-        for key, item in value.items():
-            try:
-                second = int(key)
-            except (TypeError, ValueError):
-                continue
-            point = _as_completion(item)
-            if point is None or second < 0 or second > 59:
-                continue
-            by_second[second] = point
-        dense = []
-        for second in range(60):
-            if second not in by_second:
-                break
-            dense.append(by_second[second])
-        return dense or None
-    return None
+def _parse_moment(value):
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment
 
 
-def _format_as_of(value):
-    if isinstance(value, bool) or value is None:
-        return None
-    if isinstance(value, (int, float)):
-        moment = datetime.fromtimestamp(value / 1000, tz=timezone.utc)
-    elif isinstance(value, str) and value:
-        try:
-            moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        except ValueError:
-            return None
-        if moment.tzinfo is None:
-            moment = moment.replace(tzinfo=timezone.utc)
-    else:
-        return None
-    return moment.astimezone(SHANGHAI).strftime("%Y-%m-%d %H:%M")
+def _list(payload, key):
+    if isinstance(payload, dict) and isinstance(payload.get(key), list):
+        return payload[key]
+    return []
+
+
+def _shanghai(now):
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    return now.astimezone(SHANGHAI)
+
+
+def _public(value, token):
+    text = str(value)
+    if token and token in text:
+        text = text.replace(token, "[redacted]")
+    return text[:200]
 
 
 def _sum_opt(values):
