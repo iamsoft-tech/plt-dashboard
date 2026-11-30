@@ -1,7 +1,8 @@
 name: Refresh live.json
 
-# Regenerates the static GitHub Pages feed from Refluencer. The token stays in
-# Actions secrets and is never written to the repository or the job log.
+# Regenerates live.json for the GitHub Pages board from Iamsoft ID
+# (Out of Colours). The token stays in Actions secrets and is never
+# written to the repository or the job log.
 on:
   schedule:
     - cron: "*/30 * * * *"
@@ -20,10 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Sync live.json from Refluencer
+      - name: Sync live.json from Iamsoft ID
         env:
           REFLUENCER_API_TOKEN: ${{ secrets.REFLUENCER_API_TOKEN }}
-          REFLUENCER_OOC_API_TOKEN: ${{ secrets.REFLUENCER_OOC_API_TOKEN }}
         run: python3 scripts/sync_live.py
 
       - name: Commit live.json when it changed
@@ -35,5 +35,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add live.json
-          git commit -m "Refresh Refluencer campaign feed"
+          git commit -m "Refresh live.json from Iamsoft ID"
           git push origin HEAD
