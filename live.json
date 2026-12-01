@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T07:37+08:00",
-  "total": 11033,
+  "updated": "2026-12-01T23:00+08:00",
+  "total": 10436,
   "growth": -18,
   "accounts": [
     {
@@ -40,13 +40,6 @@
         "30": -18
       },
       "growth": -18
-    },
-    {
-      "name": "where_is_onyie",
-      "platform": "instagram",
-      "followers": 597,
-      "netPeriods": {},
-      "growth": 0
     }
   ],
   "posts": [
@@ -263,6 +256,21 @@
     {
       "previewReady": false,
       "releases": [],
+      "videoId": "ede128da-fd16-5e3a-aa10-c46b8aab34b3",
+      "title": "Broke before payday",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "scheduled",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
       "videoId": "83a48487-ff93-5d6b-abbf-5164350c0c9d",
       "title": "Before China · Part 7: Gone",
       "account": "@myoutofcoloursceo, @ooc.ceo",
@@ -270,6 +278,21 @@
       "status": "scheduled",
       "date": "2026-12-02",
       "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "3adb2865-1581-5917-a640-5ee7b6c244f1",
+      "title": "Your first salary: where it goes",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "scheduled",
+      "date": "2026-12-02",
+      "time": "12:00",
       "views": null,
       "comments": null,
       "urls": [],
@@ -292,18 +315,141 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "cb49ca23-57d3-4837-b3ba-742acbe47e3c",
+      "title": "My car died at 7 a.m. My boyfriend was 'in a meeting.' Before China · Part 6. #BeforeChina #AlexMei #redflags #boyfriend",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-01",
+      "time": "18:02",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgZt_qwvNXg/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "55e6dec8-c512-51fd-a08d-c263f85ec44e",
       "title": "Before China · Part 6: Won't start",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-01",
       "time": "18:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DgZt_qwvNXg/"
+      ],
+      "url": "https://www.instagram.com/reel/DgZt_qwvNXg/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgZE8VXxtJ7/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714181206580923656",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "a9efab40-9749-5978-b8cf-eb73552b4f1c",
+      "title": "Wrong No",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "posted",
+      "date": "2026-12-01",
+      "time": "12:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DgZE8VXxtJ7/",
+        "https://www.tiktok.com/@ooc.ceo/video/7714181206580923656"
+      ],
+      "url": "https://www.instagram.com/reel/DgZE8VXxtJ7/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7714103757427985682?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 96,
+          "viewsAsOf": "2026-12-01 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "149f5c42-6ec7-40d8-bcb7-77ee70467dfe",
+      "title": "They said her colours made no sense. Then HE knelt. 👑 Follow for Ep 2. #OutOfColours #AlexMei #OutOfColours #AlexMei #V",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-01",
+      "time": "07:02",
+      "views": 96,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7714103757427985682?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7714103757427985682?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
     },
     {
       "previewReady": false,
@@ -311,11 +457,11 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgYisq1A_Sb/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 2107,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
-          "saves": null,
+          "saves": 5,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -324,11 +470,11 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714104209657859348",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 171,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
-          "saves": null,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -342,7 +488,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": null,
+      "views": 2278,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYisq1A_Sb/",
@@ -356,11 +502,11 @@
         {
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgYifz5uh7_/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 1174,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
-          "saves": null,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -387,7 +533,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": null,
+      "views": 1174,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYifz5uh7_/",
@@ -401,11 +547,11 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgXJTN7KbGY/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 123,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": 1,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -414,8 +560,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7713902692300524808",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 277,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -432,7 +578,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "18:00",
-      "views": null,
+      "views": 400,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgXJTN7KbGY/",
@@ -446,8 +592,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7713809429065436417?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 91,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -464,7 +610,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "12:02",
-      "views": null,
+      "views": 91,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7713809429065436417?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -477,8 +623,8 @@
         {
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgWgAzeAZEP/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 102,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -508,7 +654,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "12:00",
-      "views": null,
+      "views": 102,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgWgAzeAZEP/",
@@ -522,8 +668,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgWgA80s-am/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 147,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -535,8 +681,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7713809923896823047",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 179,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -553,7 +699,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "12:00",
-      "views": null,
+      "views": 326,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgWgA80s-am/",
@@ -960,7 +1106,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7711876880466578706?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
           "views": 112,
-          "viewsAsOf": "2026-11-25 00:00",
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -990,8 +1136,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7711876895893179668?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 106,
-          "viewsAsOf": "2026-11-25 00:00",
+          "views": 108,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1008,7 +1154,7 @@
       "status": "posted",
       "date": "2026-11-25",
       "time": "07:01",
-      "views": 106,
+      "views": 108,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7711876895893179668?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -1022,7 +1168,7 @@
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgJFkTSPUoT/",
           "views": 3,
-          "viewsAsOf": "2026-11-25 00:00",
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1052,8 +1198,8 @@
         {
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgJFm3DBlN6/",
-          "views": 186,
-          "viewsAsOf": "2026-11-25 00:00",
+          "views": 195,
+          "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -1070,7 +1216,7 @@
       "status": "posted",
       "date": "2026-11-25",
       "time": "07:00",
-      "views": 186,
+      "views": 195,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgJFm3DBlN6/"
@@ -2009,7 +2155,7 @@
           "viewsAsOf": "2026-11-24 00:00",
           "likes": null,
           "comments": null,
-          "saves": 3,
+          "saves": 4,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -4385,22 +4531,19 @@
       "alex.mei.iamsoft": 0,
       "myoutofcoloursceo": 4,
       "alex.mei1212": 0,
-      "ooc.ceo": 10448,
-      "where_is_onyie": 597
+      "ooc.ceo": 10448
     },
     "2026-11-30": {
       "alex.mei.iamsoft": 0,
       "myoutofcoloursceo": 4,
       "alex.mei1212": 0,
-      "ooc.ceo": 10450,
-      "where_is_onyie": 597
+      "ooc.ceo": 10450
     },
     "2026-12-01": {
       "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
-      "ooc.ceo": 10432,
-      "where_is_onyie": 597
+      "ooc.ceo": 10432
     }
   },
   "history": {
@@ -4447,9 +4590,9 @@
     "2026-11-26": 10450,
     "2026-11-27": 10448,
     "2026-11-28": 10450,
-    "2026-11-29": 11049,
-    "2026-11-30": 11051,
-    "2026-12-01": 11033
+    "2026-11-29": 10452,
+    "2026-11-30": 10454,
+    "2026-12-01": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
