@@ -1,16 +1,17 @@
 {
-  "updated": "2026-12-01T23:00+08:00",
+  "updated": "2026-12-02T21:13+08:00",
   "total": 10436,
-  "growth": -18,
+  "growth": -21,
   "accounts": [
     {
       "name": "alex.mei.iamsoft",
       "platform": "instagram",
       "followers": 1,
       "netPeriods": {
-        "7": 0
+        "7": 0,
+        "30": 1
       },
-      "growth": 1
+      "growth": 0
     },
     {
       "name": "myoutofcoloursceo",
@@ -20,24 +21,25 @@
         "7": 0,
         "30": 3
       },
-      "growth": -1
+      "growth": -2
     },
     {
       "name": "alex.mei1212",
       "platform": "tiktok",
       "followers": 0,
       "netPeriods": {
-        "7": 0
+        "7": 0,
+        "30": 0
       },
-      "growth": 0
+      "growth": -1
     },
     {
       "name": "ooc.ceo",
       "platform": "tiktok",
       "followers": 10432,
       "netPeriods": {
-        "7": -3,
-        "30": -18
+        "7": -11,
+        "30": -16
       },
       "growth": -18
     }
@@ -270,48 +272,155 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgcSoiVuSVq/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714644511560846593",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "83a48487-ff93-5d6b-abbf-5164350c0c9d",
       "title": "Before China · Part 7: Gone",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-02",
       "time": "18:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DgcSoiVuSVq/",
+        "https://www.tiktok.com/@ooc.ceo/video/7714644511560846593"
+      ],
+      "url": "https://www.instagram.com/reel/DgcSoiVuSVq/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714552166467341588?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "ac8a2a68-e823-4dcb-bb42-239e0c56e02c",
+      "title": "First salary? Give it a job before you spend it. Rent, savings, then one small treat 💸 #firstsalary #budgeting #moneyti",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-02",
+      "time": "12:02",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7714552166467341588?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7714552166467341588?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgbpoUgtDKa/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "3adb2865-1581-5917-a640-5ee7b6c244f1",
       "title": "Your first salary: where it goes",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-02",
       "time": "12:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DgbpoUgtDKa/"
+      ],
+      "url": "https://www.instagram.com/reel/DgbpoUgtDKa/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgbHduxumiu/",
+          "views": 153,
+          "viewsAsOf": "2026-12-02 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714475247382088961",
+          "views": 298,
+          "viewsAsOf": "2026-12-02 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "261bb2bb-0ae4-451c-968a-206a3712e09a",
       "title": "Agent Shade vs Beige Corp: Choose the Next Story",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-02",
       "time": "07:00",
-      "views": null,
+      "views": 451,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DgbHduxumiu/",
+        "https://www.tiktok.com/@ooc.ceo/video/7714475247382088961"
+      ],
+      "url": "https://www.instagram.com/reel/DgbHduxumiu/"
     },
     {
       "previewReady": false,
@@ -319,8 +428,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 292,
+          "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -337,7 +446,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "18:02",
-      "views": null,
+      "views": 292,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -350,8 +459,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgZt_qwvNXg/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 127,
+          "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -368,7 +477,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "18:00",
-      "views": null,
+      "views": 127,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgZt_qwvNXg/"
@@ -381,8 +490,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgZE8VXxtJ7/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 2273,
+          "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -394,8 +503,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714181206580923656",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 281,
+          "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -412,7 +521,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "12:00",
-      "views": null,
+      "views": 2554,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgZE8VXxtJ7/",
@@ -457,11 +566,11 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgYisq1A_Sb/",
-          "views": 2107,
+          "views": 2392,
           "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
-          "saves": 5,
+          "saves": 6,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -488,7 +597,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": 2278,
+      "views": 2563,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYisq1A_Sb/",
@@ -502,7 +611,7 @@
         {
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgYifz5uh7_/",
-          "views": 1174,
+          "views": 1179,
           "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
@@ -533,7 +642,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": 1174,
+      "views": 1179,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYifz5uh7_/",
@@ -668,7 +777,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgWgA80s-am/",
-          "views": 147,
+          "views": 159,
           "viewsAsOf": "2026-12-01 00:00",
           "likes": null,
           "comments": null,
@@ -699,7 +808,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "12:00",
-      "views": 326,
+      "views": 338,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgWgA80s-am/",
@@ -898,7 +1007,7 @@
           "viewsAsOf": "2026-11-28 00:00",
           "likes": null,
           "comments": null,
-          "saves": 10,
+          "saves": 11,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1060,8 +1169,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgLqfXPSkXg/",
-          "views": 1017,
-          "viewsAsOf": "2026-11-26 00:00",
+          "views": 1044,
+          "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 9,
@@ -1073,8 +1182,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7712248146272865542",
-          "views": 245,
-          "viewsAsOf": "2026-11-26 00:00",
+          "views": 246,
+          "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1091,7 +1200,7 @@
       "status": "posted",
       "date": "2026-11-26",
       "time": "07:00",
-      "views": 1262,
+      "views": 1290,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgLqfXPSkXg/",
@@ -2155,7 +2264,7 @@
           "viewsAsOf": "2026-11-24 00:00",
           "likes": null,
           "comments": null,
-          "saves": 4,
+          "saves": 5,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2352,7 +2461,7 @@
           "viewsAsOf": null,
           "likes": 3,
           "comments": 0,
-          "saves": 1,
+          "saves": 2,
           "newFollowers": null,
           "watch": 2810.0,
           "completion": 0.0,
@@ -4541,6 +4650,12 @@
     },
     "2026-12-01": {
       "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 5,
+      "alex.mei1212": 1,
+      "ooc.ceo": 10450
+    },
+    "2026-12-02": {
+      "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
       "ooc.ceo": 10432
@@ -4592,7 +4707,8 @@
     "2026-11-28": 10450,
     "2026-11-29": 10452,
     "2026-11-30": 10454,
-    "2026-12-01": 10436
+    "2026-12-01": 10457,
+    "2026-12-02": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
