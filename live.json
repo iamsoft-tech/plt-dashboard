@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T21:13+08:00",
+  "updated": "2026-12-04T00:00+08:00",
   "total": 10436,
-  "growth": -21,
+  "growth": -24,
   "accounts": [
     {
       "name": "alex.mei.iamsoft",
@@ -18,8 +18,8 @@
       "platform": "instagram",
       "followers": 3,
       "netPeriods": {
-        "7": 0,
-        "30": 3
+        "7": -1,
+        "30": 2
       },
       "growth": -2
     },
@@ -31,7 +31,7 @@
         "7": 0,
         "30": 0
       },
-      "growth": -1
+      "growth": -2
     },
     {
       "name": "ooc.ceo",
@@ -39,9 +39,9 @@
       "followers": 10432,
       "netPeriods": {
         "7": -11,
-        "30": -16
+        "30": -12
       },
-      "growth": -18
+      "growth": -20
     }
   ],
   "posts": [
@@ -242,40 +242,10 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "7f8c7d02-0cbe-5925-b1c7-961017444256",
-      "title": "Before China · Part 8: Pennies",
-      "account": "@myoutofcoloursceo, @ooc.ceo",
-      "platform": "instagram, tiktok",
-      "status": "scheduled",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "ede128da-fd16-5e3a-aa10-c46b8aab34b3",
-      "title": "Broke before payday",
-      "account": "@myoutofcoloursceo, @ooc.ceo",
-      "platform": "instagram, tiktok",
-      "status": "scheduled",
-      "date": "2026-12-03",
-      "time": "12:00",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
       "releases": [
         {
           "handle": "myoutofcoloursceo",
-          "url": "https://www.instagram.com/reel/DgcSoiVuSVq/",
+          "url": "https://www.instagram.com/reel/Dge3fqFvGGm/",
           "views": null,
           "viewsAsOf": null,
           "likes": null,
@@ -288,9 +258,189 @@
         },
         {
           "handle": "ooc.ceo",
-          "url": "https://www.tiktok.com/@ooc.ceo/video/7714644511560846593",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7715015719330532660",
           "views": null,
           "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7f8c7d02-0cbe-5925-b1c7-961017444256",
+      "title": "Before China · Part 8: Pennies",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "posted",
+      "date": "2026-12-03",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/Dge3fqFvGGm/",
+        "https://www.tiktok.com/@ooc.ceo/video/7715015719330532660"
+      ],
+      "url": "https://www.instagram.com/reel/Dge3fqFvGGm/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgeOZSgtcbl/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714922577222847796",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "ede128da-fd16-5e3a-aa10-c46b8aab34b3",
+      "title": "Broke before payday",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "posted",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DgeOZSgtcbl/",
+        "https://www.tiktok.com/@ooc.ceo/video/7714922577222847796"
+      ],
+      "url": "https://www.instagram.com/reel/DgeOZSgtcbl/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgeGFiMhUq0/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714904457259011335",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "1f747cb7-cdb0-4fcb-9534-10c6b3ced7b5",
+      "title": "Boss Cat Cosmetics - The Boss Is Back (English and Malay)",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "posted",
+      "date": "2026-12-03",
+      "time": "10:49",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DgeGFiMhUq0/",
+        "https://www.tiktok.com/@ooc.ceo/video/7714904457259011335"
+      ],
+      "url": "https://www.instagram.com/reel/DgeGFiMhUq0/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex.mei.iamsoft",
+          "url": "https://www.instagram.com/reel/DgeF2_Esj0L/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7714903979880090887",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 1,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "b8e5212b-7dc2-4174-8c5a-8e956ac7e022",
+      "title": "Boss Cat Cosmetics - The Boss Is Back",
+      "account": "@alex.mei.iamsoft, @alex.mei1212, @alex_mei_iamsoft",
+      "platform": "instagram, tiktok",
+      "status": "posted",
+      "date": "2026-12-03",
+      "time": "10:47",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DgeF2_Esj0L/",
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7714903979880090887"
+      ],
+      "url": "https://www.instagram.com/reel/DgeF2_Esj0L/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgcSoiVuSVq/",
+          "views": 118,
+          "viewsAsOf": "2026-12-03 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7714644511560846593",
+          "views": 377,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -307,7 +457,7 @@
       "status": "posted",
       "date": "2026-12-02",
       "time": "18:00",
-      "views": null,
+      "views": 495,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgcSoiVuSVq/",
@@ -321,8 +471,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714552166467341588?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 361,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -339,7 +489,7 @@
       "status": "posted",
       "date": "2026-12-02",
       "time": "12:02",
-      "views": null,
+      "views": 361,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7714552166467341588?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -352,8 +502,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgbpoUgtDKa/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 146,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -370,7 +520,7 @@
       "status": "posted",
       "date": "2026-12-02",
       "time": "12:00",
-      "views": null,
+      "views": 146,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgbpoUgtDKa/"
@@ -383,7 +533,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgbHduxumiu/",
-          "views": 153,
+          "views": 164,
           "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
@@ -396,7 +546,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714475247382088961",
-          "views": 298,
+          "views": 299,
           "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
@@ -414,7 +564,7 @@
       "status": "posted",
       "date": "2026-12-02",
       "time": "07:00",
-      "views": 451,
+      "views": 463,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgbHduxumiu/",
@@ -459,7 +609,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgZt_qwvNXg/",
-          "views": 127,
+          "views": 130,
           "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
@@ -477,7 +627,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "18:00",
-      "views": 127,
+      "views": 130,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgZt_qwvNXg/"
@@ -490,7 +640,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgZE8VXxtJ7/",
-          "views": 2273,
+          "views": 2277,
           "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
@@ -521,7 +671,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "12:00",
-      "views": 2554,
+      "views": 2558,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgZE8VXxtJ7/",
@@ -1048,8 +1198,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgNfQScBY96/",
-          "views": 146,
-          "viewsAsOf": "2026-11-27 00:00",
+          "views": 150,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1061,8 +1211,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7712511053699042581",
-          "views": 276,
-          "viewsAsOf": "2026-11-27 00:00",
+          "views": 358,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1079,7 +1229,7 @@
       "status": "posted",
       "date": "2026-11-27",
       "time": "00:00",
-      "views": 422,
+      "views": 508,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgNfQScBY96/",
@@ -1093,8 +1243,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgMMz2xytwU/",
-          "views": 2378,
-          "viewsAsOf": "2026-11-27 00:00",
+          "views": 2472,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 2,
@@ -1106,8 +1256,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7712325530422496520",
-          "views": 291,
-          "viewsAsOf": "2026-11-27 00:00",
+          "views": 293,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1124,7 +1274,7 @@
       "status": "posted",
       "date": "2026-11-26",
       "time": "12:00",
-      "views": 2669,
+      "views": 2765,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgMMz2xytwU/",
@@ -1138,8 +1288,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7712177394353786119?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 30,
-          "viewsAsOf": "2026-11-27 00:00",
+          "views": 31,
+          "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1156,7 +1306,7 @@
       "status": "posted",
       "date": "2026-11-26",
       "time": "10:10",
-      "views": 30,
+      "views": 31,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7712177394353786119?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -1808,7 +1958,7 @@
           "viewsAsOf": "2026-11-27 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 3,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1929,7 +2079,7 @@
           "viewsAsOf": "2026-11-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 5,
+          "saves": 7,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2013,7 +2163,7 @@
           "viewsAsOf": "2026-11-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 6,
+          "saves": 7,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -3081,7 +3231,7 @@
           "viewsAsOf": null,
           "likes": 27,
           "comments": 0,
-          "saves": 4,
+          "saves": 6,
           "newFollowers": null,
           "watch": 3980.0,
           "completion": 0.0192,
@@ -3267,7 +3417,7 @@
           "viewsAsOf": null,
           "likes": 32,
           "comments": 2,
-          "saves": 17,
+          "saves": 18,
           "newFollowers": null,
           "watch": 3790.0,
           "completion": 0.3593,
@@ -3344,7 +3494,7 @@
           "viewsAsOf": null,
           "likes": 35,
           "comments": 1,
-          "saves": 20,
+          "saves": 21,
           "newFollowers": null,
           "watch": 3890.0,
           "completion": 0.0558,
@@ -3375,7 +3525,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 12,
+          "saves": 13,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -4656,6 +4806,18 @@
     },
     "2026-12-02": {
       "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 5,
+      "alex.mei1212": 1,
+      "ooc.ceo": 10451
+    },
+    "2026-12-03": {
+      "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 5,
+      "alex.mei1212": 2,
+      "ooc.ceo": 10452
+    },
+    "2026-12-04": {
+      "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
       "ooc.ceo": 10432
@@ -4708,7 +4870,9 @@
     "2026-11-29": 10452,
     "2026-11-30": 10454,
     "2026-12-01": 10457,
-    "2026-12-02": 10436
+    "2026-12-02": 10458,
+    "2026-12-03": 10460,
+    "2026-12-04": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
