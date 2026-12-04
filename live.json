@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T16:59+08:00",
+  "updated": "2026-12-05T01:52+08:00",
   "total": 10436,
-  "growth": -24,
+  "growth": -29,
   "accounts": [
     {
       "name": "alex.mei.iamsoft",
@@ -19,7 +19,7 @@
       "followers": 3,
       "netPeriods": {
         "7": -1,
-        "30": 2
+        "30": 0
       },
       "growth": -2
     },
@@ -38,10 +38,10 @@
       "platform": "tiktok",
       "followers": 10432,
       "netPeriods": {
-        "7": -11,
-        "30": -12
+        "7": -13,
+        "30": -11
       },
-      "growth": -20
+      "growth": -25
     }
   ],
   "posts": [
@@ -227,18 +227,65 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DghcOw8zXPy/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "a3691d54-6a09-5936-8332-e65dbc186202",
       "title": "Before China · Part 9: The notice",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-04",
       "time": "18:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DghcOw8zXPy/"
+      ],
+      "url": "https://www.instagram.com/reel/DghcOw8zXPy/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7715386705934732545?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "d7dec455-b6d8-4202-878b-eb691ed1125d",
+      "title": "I delivered lunch to my old office. On the screen: my idea, with someone else's name. Before China · Part 9. #BeforeChin",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7715386705934732545?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7715386705934732545?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
     },
     {
       "previewReady": false,
@@ -1020,7 +1067,7 @@
           "viewsAsOf": "2026-11-30 00:00",
           "likes": null,
           "comments": null,
-          "saves": 1,
+          "saves": 2,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1076,11 +1123,11 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7712990729634712838",
-          "views": 366,
+          "views": 449,
           "viewsAsOf": "2026-12-04 00:00",
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": 1,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1094,7 +1141,7 @@
       "status": "posted",
       "date": "2026-11-28",
       "time": "07:00",
-      "views": 507,
+      "views": 590,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgQ0R8dOkTz/",
@@ -1121,7 +1168,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7712990300788051252",
-          "views": 474,
+          "views": 571,
           "viewsAsOf": "2026-12-04 00:00",
           "likes": null,
           "comments": null,
@@ -1139,7 +1186,7 @@
       "status": "posted",
       "date": "2026-11-28",
       "time": "07:00",
-      "views": 713,
+      "views": 810,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgQ0OuKyXnk/",
@@ -2079,7 +2126,7 @@
           "viewsAsOf": "2026-11-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 7,
+          "saves": 8,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2163,7 +2210,7 @@
           "viewsAsOf": "2026-11-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 7,
+          "saves": 8,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -4818,6 +4865,12 @@
     },
     "2026-12-04": {
       "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 5,
+      "alex.mei1212": 2,
+      "ooc.ceo": 10457
+    },
+    "2026-12-05": {
+      "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
       "ooc.ceo": 10432
@@ -4872,7 +4925,8 @@
     "2026-12-01": 10457,
     "2026-12-02": 10458,
     "2026-12-03": 10460,
-    "2026-12-04": 10436
+    "2026-12-04": 10465,
+    "2026-12-05": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
