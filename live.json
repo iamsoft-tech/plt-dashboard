@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05T16:52+08:00",
+  "updated": "2026-12-06T01:50+08:00",
   "total": 10436,
-  "growth": -29,
+  "growth": -30,
   "accounts": [
     {
       "name": "alex.mei.iamsoft",
       "platform": "instagram",
       "followers": 1,
       "netPeriods": {
-        "7": 0,
+        "7": 1,
         "30": 1
       },
       "growth": 0
@@ -38,10 +38,10 @@
       "platform": "tiktok",
       "followers": 10432,
       "netPeriods": {
-        "7": -13,
+        "7": -16,
         "30": -11
       },
-      "growth": -25
+      "growth": -26
     }
   ],
   "posts": [
@@ -212,18 +212,65 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7a7738aa-3c05-4757-9e00-1cd886fc2f21",
+      "title": "Night 1 of living in my car. I told my best friend I was staying 'with a friend.' Before China · Part 10. #BeforeChina #",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-05",
+      "time": "18:01",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgkBEyJhSmg/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "cc87ea3f-1fbf-5795-ac3a-f5f91332f752",
       "title": "Before China · Part 10: The car is home now",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-05",
       "time": "18:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DgkBEyJhSmg/"
+      ],
+      "url": "https://www.instagram.com/reel/DgkBEyJhSmg/"
     },
     {
       "previewReady": false,
@@ -231,7 +278,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DghcOw8zXPy/",
-          "views": 116,
+          "views": 119,
           "viewsAsOf": "2026-12-05 00:00",
           "likes": null,
           "comments": null,
@@ -249,7 +296,7 @@
       "status": "posted",
       "date": "2026-12-04",
       "time": "18:00",
-      "views": 116,
+      "views": 119,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DghcOw8zXPy/"
@@ -262,7 +309,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7715386705934732545?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 287,
+          "views": 288,
           "viewsAsOf": "2026-12-05 00:00",
           "likes": null,
           "comments": null,
@@ -280,7 +327,7 @@
       "status": "posted",
       "date": "2026-12-04",
       "time": "18:00",
-      "views": 287,
+      "views": 288,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7715386705934732545?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -4871,6 +4918,12 @@
     },
     "2026-12-05": {
       "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 5,
+      "alex.mei1212": 2,
+      "ooc.ceo": 10458
+    },
+    "2026-12-06": {
+      "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
       "ooc.ceo": 10432
@@ -4926,7 +4979,8 @@
     "2026-12-02": 10458,
     "2026-12-03": 10460,
     "2026-12-04": 10465,
-    "2026-12-05": 10436
+    "2026-12-05": 10466,
+    "2026-12-06": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
