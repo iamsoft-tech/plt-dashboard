@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:45+08:00",
+  "updated": "2026-12-05T16:52+08:00",
   "total": 10436,
   "growth": -29,
   "accounts": [
@@ -2658,7 +2658,7 @@
           "viewsAsOf": null,
           "likes": 3,
           "comments": 0,
-          "saves": 0,
+          "saves": 2,
           "newFollowers": null,
           "watch": 2810.0,
           "completion": 0.0,
@@ -2782,7 +2782,7 @@
           "viewsAsOf": null,
           "likes": 2,
           "comments": 0,
-          "saves": 1,
+          "saves": 2,
           "newFollowers": null,
           "watch": 3350.0,
           "completion": 0.0261,
