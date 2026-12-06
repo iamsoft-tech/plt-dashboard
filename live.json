@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T14:33+08:00",
+  "updated": "2026-12-07T00:13+08:00",
   "total": 10436,
-  "growth": -30,
+  "growth": -38,
   "accounts": [
     {
       "name": "alex.mei.iamsoft",
@@ -21,7 +21,7 @@
         "7": -1,
         "30": 0
       },
-      "growth": -2
+      "growth": -3
     },
     {
       "name": "alex.mei1212",
@@ -38,10 +38,10 @@
       "platform": "tiktok",
       "followers": 10432,
       "netPeriods": {
-        "7": -16,
-        "30": -11
+        "7": -18,
+        "30": -10
       },
-      "growth": -26
+      "growth": -33
     }
   ],
   "posts": [
@@ -197,18 +197,48 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/Dgml5lXz8YS/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7716129055694720263",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "0a32bbf2-f39b-5559-a870-31c840f8d5e1",
       "title": "Before China · Part 11: Ten dollars a month",
       "account": "@myoutofcoloursceo, @ooc.ceo",
       "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-06",
       "time": "18:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/Dgml5lXz8YS/",
+        "https://www.tiktok.com/@ooc.ceo/video/7716129055694720263"
+      ],
+      "url": "https://www.instagram.com/reel/Dgml5lXz8YS/"
     },
     {
       "previewReady": false,
@@ -216,7 +246,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 308,
+          "views": 309,
           "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
@@ -234,7 +264,7 @@
       "status": "posted",
       "date": "2026-12-05",
       "time": "18:01",
-      "views": 308,
+      "views": 309,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -247,7 +277,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgkBEyJhSmg/",
-          "views": 120,
+          "views": 123,
           "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
@@ -265,7 +295,7 @@
       "status": "posted",
       "date": "2026-12-05",
       "time": "18:00",
-      "views": 120,
+      "views": 123,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgkBEyJhSmg/"
@@ -2446,7 +2476,7 @@
           "viewsAsOf": "2026-11-24 00:00",
           "likes": null,
           "comments": null,
-          "saves": 4,
+          "saves": 5,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2508,7 +2538,7 @@
           "viewsAsOf": "2026-11-24 00:00",
           "likes": null,
           "comments": null,
-          "saves": 5,
+          "saves": 6,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -4924,6 +4954,12 @@
     },
     "2026-12-06": {
       "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 6,
+      "alex.mei1212": 2,
+      "ooc.ceo": 10465
+    },
+    "2026-12-07": {
+      "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
       "ooc.ceo": 10432
@@ -4980,7 +5016,8 @@
     "2026-12-03": 10460,
     "2026-12-04": 10465,
     "2026-12-05": 10466,
-    "2026-12-06": 10436
+    "2026-12-06": 10474,
+    "2026-12-07": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
