@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:54+08:00",
+  "updated": "2026-12-06T14:33+08:00",
   "total": 10436,
   "growth": -30,
   "accounts": [
@@ -216,8 +216,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 308,
+          "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -234,7 +234,7 @@
       "status": "posted",
       "date": "2026-12-05",
       "time": "18:01",
-      "views": null,
+      "views": 308,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -247,8 +247,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgkBEyJhSmg/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 120,
+          "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -265,7 +265,7 @@
       "status": "posted",
       "date": "2026-12-05",
       "time": "18:00",
-      "views": null,
+      "views": 120,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgkBEyJhSmg/"
@@ -1067,7 +1067,7 @@
           "handle": "",
           "url": "https://www.instagram.com/reel/DgUB9pgzzkB/",
           "views": 352,
-          "viewsAsOf": "2026-11-30 00:00",
+          "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1097,8 +1097,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgT7JCrxqUE/",
-          "views": 1575,
-          "viewsAsOf": "2026-11-30 00:00",
+          "views": 1582,
+          "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
           "saves": 2,
@@ -1110,8 +1110,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7713438682937576724",
-          "views": 309,
-          "viewsAsOf": "2026-11-30 00:00",
+          "views": 929,
+          "viewsAsOf": "2026-12-06 00:00",
           "likes": null,
           "comments": null,
           "saves": 2,
@@ -1128,7 +1128,7 @@
       "status": "posted",
       "date": "2026-11-29",
       "time": "12:00",
-      "views": 1884,
+      "views": 2511,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgT7JCrxqUE/",
@@ -2128,7 +2128,7 @@
           "viewsAsOf": "2026-11-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 3,
           "newFollowers": null,
           "watch": null,
           "completion": null,
