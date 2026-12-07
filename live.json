@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:52+08:00",
+  "updated": "2026-12-07T12:05+08:00",
   "total": 10436,
   "growth": -38,
   "accounts": [
@@ -201,8 +201,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dgml5lXz8YS/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 193,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -214,8 +214,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7716129055694720263",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 278,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -232,7 +232,7 @@
       "status": "posted",
       "date": "2026-12-06",
       "time": "18:00",
-      "views": null,
+      "views": 471,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dgml5lXz8YS/",
@@ -809,8 +809,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7714103757427985682?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 96,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 97,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -827,7 +827,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:02",
-      "views": 96,
+      "views": 97,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7714103757427985682?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -840,8 +840,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgYisq1A_Sb/",
-          "views": 2392,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 2468,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 6,
@@ -853,8 +853,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714104209657859348",
-          "views": 171,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 2833,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -871,7 +871,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": 2563,
+      "views": 5301,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYisq1A_Sb/",
@@ -885,8 +885,8 @@
         {
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgYifz5uh7_/",
-          "views": 1179,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 1185,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -916,7 +916,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": 1179,
+      "views": 1185,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYifz5uh7_/",
@@ -930,8 +930,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgXJTN7KbGY/",
-          "views": 123,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 125,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -943,8 +943,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7713902692300524808",
-          "views": 277,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 1402,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -961,7 +961,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "18:00",
-      "views": 400,
+      "views": 1527,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgXJTN7KbGY/",
@@ -976,7 +976,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7713809429065436417?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
           "views": 91,
-          "viewsAsOf": "2026-12-01 00:00",
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -1007,7 +1007,7 @@
           "handle": "alex.mei.iamsoft",
           "url": "https://www.instagram.com/reel/DgWgAzeAZEP/",
           "views": 102,
-          "viewsAsOf": "2026-12-01 00:00",
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1051,8 +1051,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgWgA80s-am/",
-          "views": 159,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 176,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -1064,8 +1064,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7713809923896823047",
-          "views": 179,
-          "viewsAsOf": "2026-12-01 00:00",
+          "views": 923,
+          "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1082,7 +1082,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "12:00",
-      "views": 338,
+      "views": 1099,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgWgA80s-am/",
@@ -2158,7 +2158,7 @@
           "viewsAsOf": "2026-11-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 3,
+          "saves": 4,
           "newFollowers": null,
           "watch": null,
           "completion": null,
