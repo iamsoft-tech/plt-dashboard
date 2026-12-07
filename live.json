@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-07T12:05+08:00",
+  "updated": "2026-12-08T00:00+08:00",
   "total": 10436,
-  "growth": -38,
+  "growth": -42,
   "accounts": [
     {
       "name": "alex.mei.iamsoft",
       "platform": "instagram",
       "followers": 1,
       "netPeriods": {
-        "7": 1,
+        "7": 0,
         "30": 1
       },
       "growth": 0
@@ -18,7 +18,7 @@
       "platform": "instagram",
       "followers": 3,
       "netPeriods": {
-        "7": -1,
+        "7": -2,
         "30": 0
       },
       "growth": -3
@@ -28,7 +28,7 @@
       "platform": "tiktok",
       "followers": 0,
       "netPeriods": {
-        "7": 0,
+        "7": -1,
         "30": 0
       },
       "growth": -2
@@ -39,9 +39,9 @@
       "followers": 10432,
       "netPeriods": {
         "7": -18,
-        "30": -10
+        "30": -9
       },
-      "growth": -33
+      "growth": -37
     }
   ],
   "posts": [
@@ -182,18 +182,65 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "e1da2f6e-4212-50a7-8637-80d08cdd3b90",
-      "title": "Before China · Part 12: You can't sleep here",
-      "account": "@myoutofcoloursceo, @ooc.ceo",
-      "platform": "instagram, tiktok",
-      "status": "scheduled",
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7716500005955144966?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "52129f0e-fd3f-4c56-8e19-5ede7e05e976",
+      "title": "A day in my life living in my car. The night guard was the only one who knew. Before China · Part 12. #BeforeChina #Alex",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-07",
       "time": "18:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7716500005955144966?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7716500005955144966?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DgpKraQORUO/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "e1da2f6e-4212-50a7-8637-80d08cdd3b90",
+      "title": "Before China · Part 12: You can't sleep here",
+      "account": "@myoutofcoloursceo, @ooc.ceo",
+      "platform": "instagram, tiktok",
+      "status": "posted",
+      "date": "2026-12-07",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DgpKraQORUO/"
+      ],
+      "url": "https://www.instagram.com/reel/DgpKraQORUO/"
     },
     {
       "previewReady": false,
@@ -201,7 +248,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dgml5lXz8YS/",
-          "views": 193,
+          "views": 198,
           "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
@@ -214,7 +261,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7716129055694720263",
-          "views": 278,
+          "views": 279,
           "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
@@ -232,7 +279,7 @@
       "status": "posted",
       "date": "2026-12-06",
       "time": "18:00",
-      "views": 471,
+      "views": 477,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dgml5lXz8YS/",
@@ -781,7 +828,7 @@
           "viewsAsOf": "2026-12-02 00:00",
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": 1,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -853,7 +900,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714104209657859348",
-          "views": 2833,
+          "views": 3274,
           "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
@@ -871,7 +918,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": 5301,
+      "views": 5742,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYisq1A_Sb/",
@@ -943,7 +990,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7713902692300524808",
-          "views": 1402,
+          "views": 1488,
           "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
@@ -961,7 +1008,7 @@
       "status": "posted",
       "date": "2026-11-30",
       "time": "18:00",
-      "views": 1527,
+      "views": 1613,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgXJTN7KbGY/",
@@ -2735,7 +2782,7 @@
           "viewsAsOf": null,
           "likes": 3,
           "comments": 0,
-          "saves": 2,
+          "saves": 3,
           "newFollowers": null,
           "watch": 2810.0,
           "completion": 0.0,
@@ -4960,6 +5007,12 @@
     },
     "2026-12-07": {
       "alex.mei.iamsoft": 1,
+      "myoutofcoloursceo": 6,
+      "alex.mei1212": 2,
+      "ooc.ceo": 10469
+    },
+    "2026-12-08": {
+      "alex.mei.iamsoft": 1,
       "myoutofcoloursceo": 3,
       "alex.mei1212": 0,
       "ooc.ceo": 10432
@@ -5017,7 +5070,8 @@
     "2026-12-04": 10465,
     "2026-12-05": 10466,
     "2026-12-06": 10474,
-    "2026-12-07": 10436
+    "2026-12-07": 10478,
+    "2026-12-08": 10436
   },
   "growthLabel": "New followers (net since yesterday)"
 }
