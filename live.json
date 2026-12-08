@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:00+08:00",
+  "updated": "2026-12-08T13:19+08:00",
   "total": 10436,
   "growth": -42,
   "accounts": [
@@ -186,8 +186,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7716500005955144966?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 284,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -204,7 +204,7 @@
       "status": "posted",
       "date": "2026-12-07",
       "time": "18:00",
-      "views": null,
+      "views": 284,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7716500005955144966?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -217,8 +217,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgpKraQORUO/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 26,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -235,7 +235,7 @@
       "status": "posted",
       "date": "2026-12-07",
       "time": "18:00",
-      "views": null,
+      "views": 26,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgpKraQORUO/"
@@ -704,8 +704,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgbHduxumiu/",
-          "views": 164,
-          "viewsAsOf": "2026-12-02 00:00",
+          "views": 171,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -717,8 +717,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714475247382088961",
-          "views": 299,
-          "viewsAsOf": "2026-12-02 00:00",
+          "views": 1624,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -735,7 +735,7 @@
       "status": "posted",
       "date": "2026-12-02",
       "time": "07:00",
-      "views": 463,
+      "views": 1795,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgbHduxumiu/",
@@ -749,8 +749,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 292,
-          "viewsAsOf": "2026-12-02 00:00",
+          "views": 1704,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -767,7 +767,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "18:02",
-      "views": 292,
+      "views": 1704,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7714273796194094357?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -781,7 +781,7 @@
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgZt_qwvNXg/",
           "views": 130,
-          "viewsAsOf": "2026-12-02 00:00",
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -811,8 +811,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DgZE8VXxtJ7/",
-          "views": 2277,
-          "viewsAsOf": "2026-12-02 00:00",
+          "views": 2279,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -824,8 +824,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714181206580923656",
-          "views": 281,
-          "viewsAsOf": "2026-12-02 00:00",
+          "views": 2773,
+          "viewsAsOf": "2026-12-08 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -842,7 +842,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "12:00",
-      "views": 2558,
+      "views": 5052,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgZE8VXxtJ7/",
@@ -900,7 +900,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714104209657859348",
-          "views": 3274,
+          "views": 3416,
           "viewsAsOf": "2026-12-07 00:00",
           "likes": null,
           "comments": null,
@@ -918,7 +918,7 @@
       "status": "posted",
       "date": "2026-12-01",
       "time": "07:00",
-      "views": 5742,
+      "views": 5884,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgYisq1A_Sb/",
@@ -1418,7 +1418,7 @@
           "viewsAsOf": "2026-12-03 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 3,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -3588,7 +3588,7 @@
           "viewsAsOf": null,
           "likes": 32,
           "comments": 2,
-          "saves": 19,
+          "saves": 20,
           "newFollowers": null,
           "watch": 3790.0,
           "completion": 0.3593,
@@ -3665,7 +3665,7 @@
           "viewsAsOf": null,
           "likes": 35,
           "comments": 1,
-          "saves": 28,
+          "saves": 29,
           "newFollowers": null,
           "watch": 3890.0,
           "completion": 0.0558,
@@ -3696,7 +3696,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 16,
+          "saves": 17,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -3789,7 +3789,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 3,
           "newFollowers": null,
           "watch": null,
           "completion": null,
