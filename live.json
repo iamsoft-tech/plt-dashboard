@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:07+08:00",
+  "updated": "2026-12-10T14:22+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -154,6 +154,99 @@
     },
     {
       "previewReady": false,
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049/video/7717489359062174997",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "30762cc3-eb00-4166-be55-0db2215cabcc",
+      "title": "<p>Be honest… which one did you ignore? 🚩</p><p></p><p>We all saw at least one of these at the start and said \"it's fin",
+      "account": "@mia.santos049",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049/video/7717489359062174997"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049/video/7717489359062174997"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7717489351562677512",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "e3c10842-7b9f-4a50-b1b9-c07ce5ff2dc7",
+      "title": "<p>Be honest… which one did you ignore? 🚩</p><p></p><p>We all saw at least one of these at the start and said \"it's fin",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7717489351562677512"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7717489351562677512"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7717489325931351302",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "f75a36aa-0a3c-4631-9475-e4036089382a",
+      "title": "<p>Be honest… which one did you ignore? 🚩</p><p></p><p>We all saw at least one of these at the start and said \"it's fin",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7717489325931351302"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7717489325931351302"
+    },
+    {
+      "previewReady": false,
       "releases": [],
       "videoId": "54cc4d3e-6c4c-5408-b92a-be5a441c8c06",
       "title": "Before China · Part 14: Mom",
@@ -173,8 +266,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717118297883282696",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 65,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -191,7 +284,7 @@
       "status": "posted",
       "date": "2026-12-09",
       "time": "10:00",
-      "views": null,
+      "views": 65,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717118297883282696"
@@ -204,8 +297,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7717118242652785927",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 156,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -222,7 +315,7 @@
       "status": "posted",
       "date": "2026-12-09",
       "time": "10:00",
-      "views": null,
+      "views": 156,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7717118242652785927"
@@ -235,11 +328,11 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DgtdOB2ha12/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 0,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
-          "saves": 4,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -253,7 +346,7 @@
       "status": "posted",
       "date": "2026-12-09",
       "time": "10:00",
-      "views": null,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgtdOB2ha12/"
@@ -266,8 +359,8 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7717118294959983893",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 92,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -284,7 +377,7 @@
       "status": "posted",
       "date": "2026-12-09",
       "time": "10:00",
-      "views": null,
+      "views": 92,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7717118294959983893"
@@ -573,8 +666,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7715015719330532660",
-          "views": 283,
-          "viewsAsOf": "2026-12-04 00:00",
+          "views": 284,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -586,8 +679,8 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/Dge3fqFvGGm/",
-          "views": 162,
-          "viewsAsOf": "2026-12-04 00:00",
+          "views": 164,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -604,7 +697,7 @@
       "status": "posted",
       "date": "2026-12-03",
       "time": "18:00",
-      "views": 445,
+      "views": 448,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7715015719330532660",
@@ -618,8 +711,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714922577222847796",
-          "views": 274,
-          "viewsAsOf": "2026-12-04 00:00",
+          "views": 277,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -632,7 +725,7 @@
           "handle": "",
           "url": "https://www.instagram.com/reel/DgeOZSgtcbl/",
           "views": 191,
-          "viewsAsOf": "2026-12-04 00:00",
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -649,7 +742,7 @@
       "status": "posted",
       "date": "2026-12-03",
       "time": "12:00",
-      "views": 465,
+      "views": 468,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7714922577222847796",
@@ -663,8 +756,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7714904457259011335",
-          "views": 56,
-          "viewsAsOf": "2026-12-04 00:00",
+          "views": 60,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -676,8 +769,8 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DgeGFiMhUq0/",
-          "views": 145,
-          "viewsAsOf": "2026-12-04 00:00",
+          "views": 147,
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -694,7 +787,7 @@
       "status": "posted",
       "date": "2026-12-03",
       "time": "10:49",
-      "views": 201,
+      "views": 207,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7714904457259011335",
@@ -709,7 +802,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7714903979880090887",
           "views": 132,
-          "viewsAsOf": "2026-12-04 00:00",
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -722,7 +815,7 @@
           "handle": "",
           "url": "https://www.instagram.com/reel/DgeF2_Esj0L/",
           "views": 259,
-          "viewsAsOf": "2026-12-04 00:00",
+          "viewsAsOf": "2026-12-10 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
