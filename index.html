@@ -472,7 +472,7 @@ function card(g,day){const active=day===sel&&g.key===selectedVideo;return '<butt
 function accountLinks(p){
  if(p.status==="posted")return deliveries(p);
  return handles(p).filter(h=>h&&(!scope()||scope()===h)).map(handle=>{
- const platform=(DATA?.accounts||[]).find(a=>a.name===handle)?.platform;
+ const platform=boardPlatform((DATA?.accounts||[]).find(a=>a.name===handle)?.platform);
  return {handle,url:platform==="instagram"?"https://www.instagram.com/"+encodeURIComponent(handle)+"/":"https://www.tiktok.com/@"+encodeURIComponent(handle)};
  });
 }
@@ -560,14 +560,31 @@ if(MEDIA.genVid)$("#genbox").outerHTML='<video src="'+MEDIA.genVid+'" muted loop
 if(MEDIA.direction){$("#s4 .in").insertAdjacentHTML("beforeend",'<div id="dirfilm"></div>');$("#dirfilm").innerHTML='<video src="'+MEDIA.direction+'" controls playsinline style="width:220px;aspect-ratio:9/16;border-radius:14px;background:#1d0f1b;margin-top:8px"></video>'}
 // ============================================================ live feed from Refluencer
 let DATA=null;
+const ACCOUNT_LABELS={"ooc.ceo":"OOC · TikTok","myoutofcoloursceo":"OOC · Instagram","alex.mei1212":"Alex Mei · TikTok","alex.mei.iamsoft":"Alex Mei · Instagram"};
+function boardPlatform(p){const t=String(p||"").toLowerCase();if(t.startsWith("tiktok"))return"tiktok";if(t.startsWith("instagram"))return"instagram";if(t.startsWith("linkedin"))return"linkedin";if(t==="fb"||t.startsWith("facebook"))return"facebook";if(t==="twitter"||t==="x")return"x";return t}
+function platformLabel(p){return{tiktok:"TikTok",instagram:"Instagram",youtube:"YouTube",facebook:"Facebook",linkedin:"LinkedIn",x:"X"}[boardPlatform(p)]||String(p||"").toUpperCase()}
+function plainTitle(value){const text=String(value||"Video").replace(/<[^>]+>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").replace(/\s+/g," ").trim();return text||"Video"}
+function fixRelease(r){return {...r,watch:Number.isFinite(r.watch)&&r.watch>=1000?r.watch/1000:r.watch}}
+function fillAccounts(){
+ const sel=$("#accountScope");if(!sel)return;
+ const current=sel.value,seen=new Set();
+ const rows=(DATA?.accounts||[]).length?DATA.accounts:[
+  {name:"ooc.ceo",platform:"tiktok"},{name:"myoutofcoloursceo",platform:"instagram"},
+  {name:"alex.mei1212",platform:"tiktok"},{name:"alex.mei.iamsoft",platform:"instagram"}];
+ sel.replaceChildren();
+ const all=document.createElement("option");all.value="";all.textContent="All accounts";sel.appendChild(all);
+ for(const a of rows){if(!a?.name||seen.has(a.name))continue;seen.add(a.name);
+  const opt=document.createElement("option");opt.value=a.name;opt.textContent=ACCOUNT_LABELS[a.name]||("@"+a.name+" · "+platformLabel(a.platform));sel.appendChild(opt)}
+ if([...sel.options].some(o=>o.value===current))sel.value=current;
+}
 function feedLine(){
  const stamp=DATA?.updated, age=stamp?Date.now()-Date.parse(stamp):Infinity;
  const text=stamp?(age>45*60000?"Last successful sync":"Refluencer feed")+" | "+new Date(stamp).toLocaleString("en-GB",{timeZone:"Asia/Shanghai"})+" Shanghai time":"Connecting to Refluencer...";
  $("#feedline").textContent=$("#dataline").textContent=feedState==="none"?text+" | Refresh unavailable":text;
 }
 async function loadFeed(u){feedState="loading";feedLine();try{const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json(),a=Array.isArray(j)?j:(j.posts||[]);posted={};
-  a.forEach(p=>{const d=String(p.date||p.postedAt||p.goLive||"").slice(0,10);if(!/^\d{4}-\d\d-\d\d$/.test(d))return;(posted[d]=posted[d]||[]).push({previewReady:!!p.previewReady,releases:(p.releases||[]).filter(r=>typeof r.url==="string"&&r.url.startsWith("https://")),time:p.time||"",videoId:p.videoId,comments:Number.isFinite(p.comments)?p.comments:null,urls:(p.urls||[p.url]).filter(u=>typeof u==="string"&&u.startsWith("https://")),platform:String(p.platform||""),title:String(p.title||"Video"),where:String(p.account||p.platform||""),style:String(p.style||""),views:Number.isFinite(p.views)?p.views:null,status:String(p.status||"posted"),url:/^https:\/\//.test(String(p.url||""))?String(p.url):""})});
-  DATA=Array.isArray(j)?{}:j;feedState="on";feedTime=String(DATA.updated||new Date().toLocaleString()).slice(0,40)}catch(e){feedState="none"}feedLine();draw();show();today();vidfb()}
+  a.forEach(p=>{const d=String(p.date||p.postedAt||p.goLive||"").slice(0,10);if(!/^\d{4}-\d\d-\d\d$/.test(d))return;(posted[d]=posted[d]||[]).push({previewReady:!!p.previewReady,releases:(p.releases||[]).filter(r=>typeof r.url==="string"&&r.url.startsWith("https://")).map(fixRelease),time:p.time||"",videoId:p.videoId,comments:Number.isFinite(p.comments)?p.comments:null,urls:(p.urls||[p.url]).filter(u=>typeof u==="string"&&u.startsWith("https://")),platform:boardPlatform(p.platform),title:plainTitle(p.title),where:String(p.account||p.platform||""),style:String(p.style||""),views:Number.isFinite(p.views)?p.views:null,status:String(p.status||"posted"),url:/^https:\/\//.test(String(p.url||""))?String(p.url):""})});
+  DATA=Array.isArray(j)?{}:j;if(Array.isArray(DATA.accounts))DATA.accounts=DATA.accounts.map(a=>({...a,platform:boardPlatform(a.platform)}));if(Array.isArray(DATA.posts))DATA.posts=DATA.posts.map(p=>({...p,platform:String(p.platform||"").split(",").map(part=>boardPlatform(part.trim())).filter(Boolean).join(", "),title:plainTitle(p.title),releases:(p.releases||[]).map(fixRelease)}));feedState="on";feedTime=String(DATA.updated||new Date().toLocaleString()).slice(0,40)}catch(e){feedState="none"}fillAccounts();feedLine();draw();show();today();vidfb()}
 // ============================================================ today
 const finite=Number.isFinite;
 function summary(records){
@@ -603,7 +620,7 @@ function retentionPlot(platform,rows){
 }
 function analytics(){
  const end=new Date(Date.now()+8*3600000).toISOString().slice(0,10),days=Number($("#period").value),start=addDays(end,1-days);
- const accounts=(DATA?.accounts||[]).filter(a=>!scope()||a.name===scope()),baseline=DATA?.accountHistory?.[addDays(start,-1)]||{};
+ const accounts=(DATA?.accounts||[]).map(a=>({...a,platform:boardPlatform(a.platform)})).filter(a=>!scope()||a.name===scope()),baseline=DATA?.accountHistory?.[addDays(start,-1)]||{};
  const net=a=>finite(a.netPeriods?.[days])?a.netPeriods[days]:finite(a.followers)&&finite(baseline[a.name])?a.followers-baseline[a.name]:null;
  const rows=[],seen=new Set();
  for(const post of DATA?.posts||[]){if(post.status!=="posted"||post.date<start||post.date>end)continue;
@@ -615,7 +632,8 @@ function analytics(){
  $("#glance").innerHTML=stats.map(([k,v])=>"<div><b>"+v+"</b>"+k+"</div>").join("");
  $("#periodNote").textContent=start+" to "+end+" · Lifetime metrics for videos released in this window. Totals include reported values. Watch time is weighted by views; completion averages the reported release percentages. A dash means unavailable.";
  const plots=[],comparison=[];
- for(const platform of ["tiktok","instagram"]){const group=accounts.filter(a=>a.platform===platform);if(!group.length)continue;
+ const platformOrder=["tiktok","instagram","youtube","facebook","linkedin","x"];
+ for(const platform of [...new Set(accounts.map(a=>a.platform))].sort((a,b)=>(platformOrder.indexOf(a)+1||99)-(platformOrder.indexOf(b)+1||99))){const group=accounts.filter(a=>a.platform===platform);if(!group.length)continue;
  for(const a of group){const subset=rows.filter(r=>r.handle===a.name),v=summary(subset);
  comparison.push('<article><b>@'+esc(a.name)+'</b><small>'+esc(platform.toUpperCase())+' · '+subset.length+' releases</small><p>'+signed(net(a))+' net followers · '+num(v.views)+' views<br>'+num(v.likes)+' likes · '+num(v.comments)+' comments<br>'+seconds(v.watch)+' avg watch · '+percent(v.completion)+' finished'+(platform==="instagram"?'<br>'+num(v.saves)+' saves':'')+'</p></article>');}
  plots.push(retentionPlot(platform,rows.filter(r=>group.some(a=>a.name===r.handle))));}
