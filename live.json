@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:13+08:00",
+  "updated": "2026-12-12T14:02+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -56,63 +56,451 @@
   "posts": [
     {
       "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/Dg1jB7kiwmg/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "14b23a15-3e50-4d47-a223-84c1403f8cb9",
+      "title": "Vanity High Ep 2 - Pretending to Be Royal - OOC Instagram A EN",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "13:25",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/Dg1jB7kiwmg/"
+      ],
+      "url": "https://www.instagram.com/reel/Dg1jB7kiwmg/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "5cc3ee37-a534-4833-b2ff-50653a4f149b",
+      "title": "A princess rumour takes over Vanity High. Then Yuzu catches Cherry Crush peeling her lip stain. Would you keep her secre",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "11:20",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "5e0f3147-6dcf-4ec2-a51e-d6404cabbcee",
+      "title": "Vanity High Ep 2 - Pretending to Be Royal - OOC TikTok B EN",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "11:20",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
       "releases": [],
+      "videoId": "a190cf7b-202f-4698-86f0-0ab55168752a",
+      "title": "Vanity High Ep 2 - Pretending to Be Royal - Happy Wan B EN - Alex Mei Instagram",
+      "account": "@alex.mei.iamsoft",
+      "platform": "instagram-standalone",
+      "status": "scheduled",
+      "date": "2026-12-12",
+      "time": "09:15",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "7a8fe0c5-1f1b-4251-92fd-533ebec2e323",
+      "title": "Before China · Part 20: Plan G (English)",
+      "account": "@alex.mei.iamsoft",
+      "platform": "instagram-standalone",
+      "status": "scheduled",
+      "date": "2026-12-12",
+      "time": "09:11",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "9df14b39-08af-4962-8882-b75ec2fd7561",
+      "title": "Before China · Part 19: The couch (English)",
+      "account": "@alex.mei.iamsoft",
+      "platform": "instagram-standalone",
+      "status": "scheduled",
+      "date": "2026-12-12",
+      "time": "09:07",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718187132489075975",
+          "views": 0,
+          "viewsAsOf": "2026-12-12 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "b94b62e1-cc50-421c-83e2-aec4d84069e1",
+      "title": "Cushion had one job: keep Crush’s secret. Who would you trust with yours? #VanityHigh #PrettyLittleThings #SchoolDrama",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "07:08",
+      "views": 0,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7718187132489075975"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718187132489075975"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "958cc67e-d7dc-421d-ba8b-7595763cb7a7",
+      "title": "Vanity High Ep 2 - Pretending to Be Royal - Happy Wan A EN - Alex Mei TikTok",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "07:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "d2afcbea-7a46-42b2-85c0-487c4828924a",
       "title": "Before China · Part 20: Plan G (English + Malay, v2)",
       "account": "@ooc.ceo",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-12",
       "time": "07:04",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "be9a8119-1943-46c3-ba9b-2be0de4e653d",
       "title": "Before China · Part 20: Plan G (English)",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-12",
       "time": "07:04",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718187044639362310",
+          "views": 35,
+          "viewsAsOf": "2026-12-12 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "74ffa2a3-f613-4c04-92ad-037dfcc33b5b",
+      "title": "Plan A was a startup. Plan B was him. Plan G was my grandma. Before China · Part 20.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "07:04",
+      "views": 35,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7718187044639362310"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718187044639362310"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718186188728798471",
+          "views": 327,
+          "viewsAsOf": "2026-12-12 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7727d9fa-34c0-4d76-a8c5-1da8f48b85e8",
+      "title": "Plan A was a startup. Plan B was him. Plan G was my grandma. Before China · Part 20.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "07:04",
+      "views": 327,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718186188728798471"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718186188728798471"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718186031866006805",
+          "views": 59,
+          "viewsAsOf": "2026-12-12 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "c842d2a2-90bd-4ff8-8b2a-cff1e8a7f721",
+      "title": "After 4 months in my car, I made the hardest call of my life. Before China · Part 19.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "07:00",
+      "views": 59,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7718186031866006805"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718186031866006805"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "07ad3d5f-cebe-420a-b740-4e2c5904d014",
       "title": "Before China · Part 19: The couch",
       "account": "@ooc.ceo",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-12",
       "time": "07:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "1947590f-25ee-4c9f-9e51-4d24425f7127",
       "title": "Before China · Part 19: The couch (English)",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-12",
       "time": "07:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718185162005253396",
+          "views": 308,
+          "viewsAsOf": "2026-12-12 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "90c64ab8-1cd6-4cb1-b70b-6072e80d3acd",
+      "title": "The hardest call I ever made: asking for help. Before China · Part 19: The couch. #BeforeChina #AlexMei #healing #storyt",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-12",
+      "time": "07:00",
+      "views": 308,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718185162005253396"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718185162005253396"
     },
     {
       "previewReady": false,
@@ -244,8 +632,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717984478022405394",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 291,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -262,7 +650,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": null,
+      "views": 291,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717984478022405394"
@@ -275,8 +663,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7717984639935253780",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 35,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -293,7 +681,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": null,
+      "views": 35,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7717984639935253780"
@@ -306,8 +694,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7717994828147035444",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 108,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -324,7 +712,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": null,
+      "views": 108,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7717994828147035444"
@@ -399,8 +787,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717994885307026694",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 337,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -417,7 +805,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": null,
+      "views": 337,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717994885307026694"
@@ -430,8 +818,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7717994849089113351",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 111,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -448,7 +836,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": null,
+      "views": 111,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7717994849089113351"
@@ -461,8 +849,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717994844328791304",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 89,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -479,7 +867,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": null,
+      "views": 89,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717994844328791304"
@@ -492,8 +880,8 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/p/DgywQQkFx7N/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 10,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -510,7 +898,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "11:22",
-      "views": null,
+      "views": 10,
       "comments": null,
       "urls": [
         "https://www.instagram.com/p/DgywQQkFx7N/"
@@ -523,8 +911,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/photo/7717879744938691861",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 0,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -541,7 +929,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "11:15",
-      "views": null,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/photo/7717879744938691861"
@@ -554,8 +942,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/photo/7717879735958719751",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 127,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -572,7 +960,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "11:15",
-      "views": null,
+      "views": 127,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/photo/7717879735958719751"
@@ -585,8 +973,8 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/photo/7717879756741577991",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 67,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -603,7 +991,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "11:15",
-      "views": null,
+      "views": 67,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/photo/7717879756741577991"
@@ -985,8 +1373,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 309,
-          "viewsAsOf": "2026-12-06 00:00",
+          "views": 310,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1003,7 +1391,7 @@
       "status": "posted",
       "date": "2026-12-05",
       "time": "18:01",
-      "views": 309,
+      "views": 310,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7715757891386363144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
@@ -1016,8 +1404,8 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DgkBEyJhSmg/",
-          "views": 123,
-          "viewsAsOf": "2026-12-06 00:00",
+          "views": 124,
+          "viewsAsOf": "2026-12-12 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1034,7 +1422,7 @@
       "status": "posted",
       "date": "2026-12-05",
       "time": "18:00",
-      "views": 123,
+      "views": 124,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DgkBEyJhSmg/"
