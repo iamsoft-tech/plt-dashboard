@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:56+08:00",
+  "updated": "2026-12-14T09:40+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -101,104 +101,200 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "13b851c8-4964-41c7-8df5-a84960608b98",
-      "title": "Never Our Plan v6 | Part 1 | Alex Mei TikTok",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718961243570048257",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "13ed2260-a622-407a-b71f-2dc3402a4fbc",
+      "title": "I thought I could rehearse my way into the life I wanted. Here’s where that year started. Follow my story into Part 2. #",
       "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-14",
       "time": "09:12",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7718961243570048257"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718961243570048257"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "bd21303f-f644-42f0-b17f-f6daead707bb",
-      "title": "Never Our Plan v6 | Part 2 | Alex Mei TikTok",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "13b851c8-4964-41c7-8df5-a84960608b98",
+      "title": "Never Our Plan v6 | Part 1 | Alex Mei TikTok",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "09:12",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718960193261882676",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "5d25bc08-8f40-47cf-9172-57cf07bdbc9d",
+      "title": "I signed every line. I’d tell my past self to read them again. Watch Part 1 on my page and follow for the finale. #Alexs",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-14",
       "time": "09:08",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7718960193261882676"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718960193261882676"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "7f626a48-49f4-4a60-bd9f-f9ddcd25be3a",
-      "title": "Never Our Plan v6 | Part 3 | Alex Mei TikTok",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "bd21303f-f644-42f0-b17f-f6daead707bb",
+      "title": "Never Our Plan v6 | Part 2 | Alex Mei TikTok",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "09:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718959266077396276",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "747ebb33-a94c-4a53-b3b9-2ea1594c5983",
+      "title": "I could still write down Grandma, Nia and a window seat. Then I added one more thing. Catch the first two parts on my pa",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-14",
       "time": "09:04",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7718959266077396276"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718959266077396276"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "0e36d025-2a6c-40da-ab97-e4f0ec10fad8",
-      "title": "Never Our Plan v6 | Part 1 | OOC TikTok",
-      "account": "@ooc.ceo",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7f626a48-49f4-4a60-bd9f-f9ddcd25be3a",
+      "title": "Never Our Plan v6 | Part 3 | Alex Mei TikTok",
+      "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-14",
-      "time": "07:12",
+      "time": "09:04",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
     },
     {
       "previewReady": false,
       "releases": [],
-      "videoId": "80145033-703a-41d2-81a1-002f6cf113ae",
-      "title": "Never Our Plan v6 | Part 2 | OOC TikTok",
-      "account": "@ooc.ceo",
+      "videoId": "dec7c4c3-c319-4721-9e89-e4ee4fed80c8",
+      "title": "Alex Mei · Bad Day · English v7",
+      "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
       "status": "scheduled",
       "date": "2026-12-14",
-      "time": "07:08",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "d4132db5-6936-4b97-8f49-9001cb2844d1",
-      "title": "Never Our Plan v6 | Part 3 | OOC TikTok",
-      "account": "@ooc.ceo",
-      "platform": "tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-14",
-      "time": "07:04",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "ce2355bf-1317-41a3-acd4-585f0b923c76",
-      "title": "Never Our Plan v6 | Full MV | OOC TikTok",
-      "account": "@ooc.ceo",
-      "platform": "tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-14",
-      "time": "07:00",
+      "time": "09:00",
       "views": null,
       "comments": null,
       "urls": [],
@@ -208,10 +304,258 @@
       "previewReady": false,
       "releases": [
         {
-          "handle": "myoutofcoloursceo",
-          "url": "https://www.instagram.com/reel/Dg4PCD1uyDR/",
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
           "views": null,
           "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "0e36d025-2a6c-40da-ab97-e4f0ec10fad8",
+      "title": "Never Our Plan v6 | Part 1 | OOC TikTok",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:12",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718930337459408180",
+          "views": 31,
+          "viewsAsOf": "2026-12-14 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "b61dde34-c35b-4eb8-a36e-185645e8df2a",
+      "title": "She rehearsed the pitch. She even put on a brave face. Watch how Alex’s year began, then follow for Part 2. #NeverOurPla",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:12",
+      "views": 31,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718930337459408180"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718930337459408180"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "80145033-703a-41d2-81a1-002f6cf113ae",
+      "title": "Never Our Plan v6 | Part 2 | OOC TikTok",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718929293786582278",
+          "views": 40,
+          "viewsAsOf": "2026-12-14 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "31c6d906-9360-4f1d-bbca-6079a9c10d2c",
+      "title": "She put her trust, and her card, in someone else’s hands. Missed Part 1? It’s on our page. Follow for the finale. #Never",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:08",
+      "views": 40,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718929293786582278"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718929293786582278"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "d4132db5-6936-4b97-8f49-9001cb2844d1",
+      "title": "Never Our Plan v6 | Part 3 | OOC TikTok",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:04",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718928351632624914",
+          "views": 34,
+          "viewsAsOf": "2026-12-14 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "c160f2eb-d7a9-4cd8-8705-249f15ba9fd1",
+      "title": "Then Grandma called. Catch Parts 1 and 2 on our page, then follow Alex into Act One in China. Which show should she make",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:04",
+      "views": 34,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718928351632624914"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718928351632624914"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "ce2355bf-1317-41a3-acd4-585f0b923c76",
+      "title": "Never Our Plan v6 | Full MV | OOC TikTok",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7718927732012240129",
+          "views": 33,
+          "viewsAsOf": "2026-12-14 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "f355602c-5921-4503-bdba-0bbf85f7380a",
+      "title": "She had a pitch, a plan and a year she thought she could control. Then life rewrote it. Never Our Plan, an original musi",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-14",
+      "time": "07:00",
+      "views": 33,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7718927732012240129"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7718927732012240129"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/Dg4PCD1uyDR/",
+          "views": 125,
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -228,7 +572,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "14:28",
-      "views": null,
+      "views": 125,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg4PCD1uyDR/"
@@ -241,8 +585,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg4OKNVBAyV/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 175,
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -259,7 +603,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "14:20",
-      "views": null,
+      "views": 175,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg4OKNVBAyV/"
@@ -272,8 +616,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718638100796230913",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 56,
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -290,7 +634,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "12:18",
-      "views": null,
+      "views": 56,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7718638100796230913"
@@ -365,8 +709,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7718636069637328149",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 57,
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -383,7 +727,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "12:10",
-      "views": null,
+      "views": 57,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7718636069637328149"
@@ -396,8 +740,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718604598239300885",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 265,
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -414,7 +758,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "10:08",
-      "views": null,
+      "views": 265,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718604598239300885"
@@ -489,8 +833,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718603000125590785",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 261,
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -507,7 +851,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "10:00",
-      "views": null,
+      "views": 261,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718603000125590785"
@@ -520,7 +864,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg2Qt_oh4DW/",
-          "views": 155,
+          "views": 156,
           "viewsAsOf": "2026-12-13 00:00",
           "likes": null,
           "comments": null,
@@ -538,7 +882,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "20:04",
-      "views": 155,
+      "views": 156,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg2Qt_oh4DW/"
@@ -551,7 +895,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg2QZI-PEmI/",
-          "views": 135,
+          "views": 141,
           "viewsAsOf": "2026-12-13 00:00",
           "likes": null,
           "comments": null,
@@ -569,7 +913,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "20:00",
-      "views": 135,
+      "views": 141,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg2QZI-PEmI/"
@@ -1759,7 +2103,7 @@
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7716500005955144966?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
           "views": 284,
-          "viewsAsOf": "2026-12-08 00:00",
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1790,7 +2134,7 @@
           "handle": "",
           "url": "https://www.instagram.com/reel/DgpKraQORUO/",
           "views": 29,
-          "viewsAsOf": "2026-12-08 00:00",
+          "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
