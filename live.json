@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:40+08:00",
+  "updated": "2026-12-15T01:00+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -56,48 +56,96 @@
   "posts": [
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/Dg6dc1EuV_4/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "a4c7c9ca-43d9-43fc-8f01-6c9249cd842f",
       "title": "Never Our Plan v6 | Part 1 | OOC Instagram (90-second cut)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-14",
       "time": "11:12",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/Dg6dc1EuV_4/"
+      ],
+      "url": "https://www.instagram.com/reel/Dg6dc1EuV_4/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/Dg6c70DtYZu/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "d1838ab9-9cc6-442e-ae74-1e3f30014fcd",
       "title": "Never Our Plan v6 | Part 2 | OOC Instagram",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-14",
       "time": "11:08",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/Dg6c70DtYZu/"
+      ],
+      "url": "https://www.instagram.com/reel/Dg6c70DtYZu/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/Dg6cfeHqqZ0/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "5b2bc17a-857f-48a4-b6da-635084ac46e8",
       "title": "Never Our Plan v6 | Part 3 | OOC Instagram (90-second cut)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-14",
       "time": "11:04",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/Dg6cfeHqqZ0/"
+      ],
+      "url": "https://www.instagram.com/reel/Dg6cfeHqqZ0/"
     },
     {
       "previewReady": false,
@@ -337,7 +385,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718930337459408180",
-          "views": 31,
+          "views": 321,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -355,7 +403,7 @@
       "status": "posted",
       "date": "2026-12-14",
       "time": "07:12",
-      "views": 31,
+      "views": 321,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718930337459408180"
@@ -399,7 +447,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718929293786582278",
-          "views": 40,
+          "views": 359,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -417,7 +465,7 @@
       "status": "posted",
       "date": "2026-12-14",
       "time": "07:08",
-      "views": 40,
+      "views": 359,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718929293786582278"
@@ -461,7 +509,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718928351632624914",
-          "views": 34,
+          "views": 290,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -479,7 +527,7 @@
       "status": "posted",
       "date": "2026-12-14",
       "time": "07:04",
-      "views": 34,
+      "views": 290,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718928351632624914"
@@ -523,7 +571,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718927732012240129",
-          "views": 33,
+          "views": 313,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -541,7 +589,7 @@
       "status": "posted",
       "date": "2026-12-14",
       "time": "07:00",
-      "views": 33,
+      "views": 313,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718927732012240129"
@@ -554,7 +602,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg4PCD1uyDR/",
-          "views": 125,
+          "views": 126,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -572,7 +620,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "14:28",
-      "views": 125,
+      "views": 126,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg4PCD1uyDR/"
@@ -585,7 +633,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg4OKNVBAyV/",
-          "views": 175,
+          "views": 179,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -603,7 +651,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "14:20",
-      "views": 175,
+      "views": 179,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg4OKNVBAyV/"
@@ -740,7 +788,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718604598239300885",
-          "views": 265,
+          "views": 266,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -758,7 +806,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "10:08",
-      "views": 265,
+      "views": 266,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718604598239300885"
@@ -833,7 +881,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718603000125590785",
-          "views": 261,
+          "views": 263,
           "viewsAsOf": "2026-12-14 00:00",
           "likes": null,
           "comments": null,
@@ -851,7 +899,7 @@
       "status": "posted",
       "date": "2026-12-13",
       "time": "10:00",
-      "views": 261,
+      "views": 263,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718603000125590785"
