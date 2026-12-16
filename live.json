@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:45+08:00",
+  "updated": "2026-12-17T01:50+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -58,9 +58,474 @@
       "previewReady": false,
       "releases": [
         {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7719841584505834773",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "6cefe55f-8985-468a-9ce9-5be5a8c5d812",
+      "title": "She walked in looking for Tint and walked straight into Vanity High's front door.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7719841584505834773"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7719841584505834773"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719841557951630610",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "445d841d-62c9-4ec5-a079-91dd3d6dd020",
+      "title": "Three suspects, one missing Tint, and a Vanity High invite nobody warned us about.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7719841557951630610"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719841557951630610"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "a3fba90c-8f37-481b-b133-b6b4f2d45fcd",
+      "title": "Vanity High Ep 3 · Where Is Tint? (Alex TikTok B)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhAWl-Jyf37/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 1,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "1258765f-82f9-4575-a29d-dd697cd6a6bc",
+      "title": "Vanity High Ep 3 · Where Is Tint? (OOC IG)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DhAWl-Jyf37/"
+      ],
+      "url": "https://www.instagram.com/reel/DhAWl-Jyf37/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "0f56ebaf-4575-4fb1-80b2-f1b6abd13950",
+      "title": "Vanity High Ep 3 · Where Is Tint? (OOC TikTok A)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:08",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "a989c9dc-cb4f-43af-a2fa-419c0c33b59e",
+      "title": "Alex Mei · Act 1 Ep 2 · A Little Longer (Alex TikTok B)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:04",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhAWIurh6_G/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7ba3a91b-734b-46e0-bd9c-ed8129f8c60f",
+      "title": "Alex Mei · Act 1 Ep 2 · A Little Longer (OOC IG)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:04",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DhAWIurh6_G/"
+      ],
+      "url": "https://www.instagram.com/reel/DhAWIurh6_G/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7a25141d-cbb3-4921-97cd-5bd825eb6bf6",
+      "title": "Alex Mei · Act 1 Ep 2 · A Little Longer (OOC TikTok A)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:04",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7719840539486473493",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "7c621aef-7a4c-43f1-a56d-49f294bab2ca",
+      "title": "Eight minutes before a casting call, Alex went out to make a friend and got a performance review.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:04",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7719840539486473493"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7719840539486473493"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719840553004698900",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "ac98ac80-2a8c-41c3-af40-178d0e109b3f",
+      "title": "I typed “Can you talk for a bit?” Deleted it. Sent “All good here.” Then a girl with a pumpkin asked me to take her pict",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:04",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7719840553004698900"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719840553004698900"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719839589615013140",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "a063d034-6b4e-46a1-abc5-68b3560b30e7",
+      "title": "He asked about my dream and I ended up confessing the coffee-shop credit card disaster. Can I start over?",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7719839589615013140"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719839589615013140"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7719839561773239604",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "ca9fdcc7-dd3a-4464-80ee-54b8d7a57b8d",
+      "title": "Her old boss stopped her on slide four. Would you let Alex finish the pitch?",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7719839561773239604"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7719839561773239604"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "e253f81e-8039-415f-8c27-d60ae2f37a78",
+      "title": "The Interview #2 · Slide Five (Alex TikTok B)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhAVwAOha18/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "634178e1-111a-458b-a6ca-496c759031a6",
+      "title": "The Interview #2 · Slide Five (OOC IG)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DhAVwAOha18/"
+      ],
+      "url": "https://www.instagram.com/reel/DhAVwAOha18/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "0b5887a0-79d4-4fb8-b23e-3eee2636acdb",
+      "title": "The Interview #2 · Slide Five (OOC TikTok A)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7719506071483682054",
-          "views": 21,
+          "views": 53,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -78,7 +543,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "20:26",
-      "views": 21,
+      "views": 53,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7719506071483682054"
@@ -122,7 +587,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg9z39xhd_8/",
-          "views": 1517,
+          "views": 1531,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -140,7 +605,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "18:26",
-      "views": 1517,
+      "views": 1531,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg9z39xhd_8/"
@@ -184,7 +649,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7719443986858970388",
-          "views": 267,
+          "views": 268,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -202,7 +667,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "16:25",
-      "views": 267,
+      "views": 268,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7719443986858970388"
@@ -246,7 +711,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg9TKbyBr_h/",
-          "views": 774,
+          "views": 789,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -264,7 +729,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "13:40",
-      "views": 774,
+      "views": 789,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg9TKbyBr_h/"
@@ -308,7 +773,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7719401263351237909",
-          "views": 288,
+          "views": 289,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -326,7 +791,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "13:39",
-      "views": 288,
+      "views": 289,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7719401263351237909"
@@ -370,7 +835,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7719376920651009298",
-          "views": 249,
+          "views": 250,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -388,7 +853,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "12:05",
-      "views": 249,
+      "views": 250,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7719376920651009298"
@@ -401,7 +866,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg9IQYYp4Or/",
-          "views": 118,
+          "views": 119,
           "viewsAsOf": "2026-12-16 00:00",
           "likes": null,
           "comments": null,
@@ -419,7 +884,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "12:05",
-      "views": 118,
+      "views": 119,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg9IQYYp4Or/"
