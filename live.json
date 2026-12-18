@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:15+08:00",
+  "updated": "2026-12-19T03:11+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -281,18 +281,34 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhF-OsZRBjC/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 2,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "54c14803-6918-4188-b9ec-481b68c1a3d2",
       "title": "Vanity High Ep 4 Pt 1 · The Apology Party (OOC IG A-ig)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-18",
       "time": "22:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhF-OsZRBjC/"
+      ],
+      "url": "https://www.instagram.com/reel/DhF-OsZRBjC/"
     },
     {
       "previewReady": false,
@@ -2779,7 +2795,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718186188728798471",
-          "views": 335,
+          "views": 336,
           "viewsAsOf": "2026-12-18 00:00",
           "likes": null,
           "comments": null,
@@ -2797,7 +2813,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "07:04",
-      "views": 335,
+      "views": 336,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718186188728798471"
@@ -2903,7 +2919,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718185162005253396",
-          "views": 310,
+          "views": 311,
           "viewsAsOf": "2026-12-18 00:00",
           "likes": null,
           "comments": null,
@@ -2921,7 +2937,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "07:00",
-      "views": 310,
+      "views": 311,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718185162005253396"
@@ -3058,7 +3074,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717984478022405394",
-          "views": 295,
+          "views": 296,
           "viewsAsOf": "2026-12-18 00:00",
           "likes": null,
           "comments": null,
@@ -3076,7 +3092,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": 295,
+      "views": 296,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717984478022405394"
@@ -3213,7 +3229,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717994885307026694",
-          "views": 341,
+          "views": 342,
           "viewsAsOf": "2026-12-18 00:00",
           "likes": null,
           "comments": null,
@@ -3231,7 +3247,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": 341,
+      "views": 342,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717994885307026694"
@@ -3275,7 +3291,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7717994844328791304",
-          "views": 103,
+          "views": 104,
           "viewsAsOf": "2026-12-18 00:00",
           "likes": null,
           "comments": null,
@@ -3293,7 +3309,7 @@
       "status": "posted",
       "date": "2026-12-11",
       "time": "18:00",
-      "views": 103,
+      "views": 104,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7717994844328791304"
