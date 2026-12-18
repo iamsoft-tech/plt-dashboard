@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:00+08:00",
+  "updated": "2026-12-18T22:15+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -54,6 +54,96 @@
     }
   ],
   "posts": [
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "1d79acc0-de93-439c-90d7-913e334b9baa",
+      "title": "Vanity High Ep 5 · The Outsider (OOC IG A-ig v2)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "scheduled",
+      "date": "2026-12-21",
+      "time": "22:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "e33a64fd-7217-4599-9de5-9fb33c1156c6",
+      "title": "Vanity High Ep 5 · The Blue Gate (Alex TikTok B v2)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-21",
+      "time": "20:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "29e9f693-ac9b-42bd-8193-4c7ebeb04e46",
+      "title": "Vanity High Ep 5 · The Outsider (OOC TikTok A v2)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-21",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "9b3739ab-b93a-4b41-b2c3-b8fb84479f08",
+      "title": "Vanity High Ep 4 Pt 3 · Roll Call & The Raid (OOC IG A-ig v2)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "scheduled",
+      "date": "2026-12-20",
+      "time": "22:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "4d449b87-9d3d-498d-8157-77d58b24aa63",
+      "title": "Vanity High Ep 4 Pt 3 · The Raid (Alex TikTok B v2)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-20",
+      "time": "20:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "2674fef1-c2aa-4c79-a9b5-05537b725bac",
+      "title": "Vanity High Ep 4 Pt 3 · Roll Call & The Raid (OOC TikTok A v2)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-20",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
     {
       "previewReady": false,
       "releases": [],
@@ -132,6 +222,21 @@
     {
       "previewReady": false,
       "releases": [],
+      "videoId": "676f661f-2bb5-408f-9a1d-ff94ef827e95",
+      "title": "The Interview Ep 4 · Industry Code (OOC IG A-IG v3)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "scheduled",
+      "date": "2026-12-19",
+      "time": "16:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
       "videoId": "ae29a54f-f7d5-40b2-a53e-2a44f31f0c81",
       "title": "Alex Mei · Act 1 Ep 4 · Shame (OOC TikTok A v4)",
       "account": "@ooc.ceo",
@@ -139,6 +244,36 @@
       "status": "scheduled",
       "date": "2026-12-19",
       "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "77d391d4-e425-46d8-8ac9-eb28756663f3",
+      "title": "The Interview Ep 4 · Don't Post This (Alex TikTok B-TT v3)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-19",
+      "time": "14:30",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "ece93b54-116f-4ed1-8688-c459b67ec511",
+      "title": "The Interview Ep 4 · One Lie = Zero (OOC TikTok A-TT v3)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-19",
+      "time": "12:30",
       "views": null,
       "comments": null,
       "urls": [],
@@ -161,93 +296,34 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "9c8f0f46-b334-494f-843e-fca4aca1360d",
-      "title": "Vanity High Ep 4 Pt 1 · The Apology Party (Alex TikTok B)",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720620352610602247",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "dba4bc8b-d283-44ce-804b-5560ae7480da",
+      "title": "Rule #1 of surviving a makeup-girl house party: never volunteer for the dance floor.",
       "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-18",
       "time": "20:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "c8436df3-8838-47a0-b702-54599b9ccd61",
-      "title": "Alex's Stories · Act 1 Ep 3 · The House (OOC IG A v4)",
-      "account": "@myoutofcoloursceo",
-      "platform": "instagram-standalone",
-      "status": "scheduled",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "04db54d0-049f-4af0-ab39-efe4802566a6",
-      "title": "Vanity High Ep 4 Pt 1 · The Apology Party (OOC TikTok A)",
-      "account": "@ooc.ceo",
-      "platform": "tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-18",
-      "time": "18:30",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "ca2ad4b4-30b9-409e-8d49-8a459fdfa165",
-      "title": "Alex's Stories · Act 1 Ep 3 · The House (Alex TikTok B v4)",
-      "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-18",
-      "time": "17:30",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "aee4f71d-1021-4e13-aa14-75572fb9f79b",
-      "title": "The Interview #3 · Make Made in China Proud (OOC IG A v4)",
-      "account": "@myoutofcoloursceo",
-      "platform": "instagram-standalone",
-      "status": "scheduled",
-      "date": "2026-12-18",
-      "time": "16:30",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
-      "releases": [],
-      "videoId": "4a589adc-3196-491a-93a1-e98be4f48f05",
-      "title": "Alex's Stories · Act 1 Ep 3 · The House (OOC TikTok A v4)",
-      "account": "@ooc.ceo",
-      "platform": "tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-18",
-      "time": "15:30",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7720620352610602247"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720620352610602247"
     },
     {
       "previewReady": false,
@@ -259,7 +335,286 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "9c8f0f46-b334-494f-843e-fca4aca1360d",
+      "title": "Vanity High Ep 4 Pt 1 · The Apology Party (Alex TikTok B)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhFposxItA6/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
           "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "c8436df3-8838-47a0-b702-54599b9ccd61",
+      "title": "Alex's Stories · Act 1 Ep 3 · The House (OOC IG A v4)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DhFposxItA6/"
+      ],
+      "url": "https://www.instagram.com/reel/DhFposxItA6/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "04db54d0-049f-4af0-ab39-efe4802566a6",
+      "title": "Vanity High Ep 4 Pt 1 · The Apology Party (OOC TikTok A)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7720589444377758996",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "6a34a194-5ba9-452d-aea6-96e5d8f059e7",
+      "title": "When the mean girls owe you an apology party and nobody knows how to act normal.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7720589444377758996"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7720589444377758996"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "ca2ad4b4-30b9-409e-8d49-8a459fdfa165",
+      "title": "Alex's Stories · Act 1 Ep 3 · The House (Alex TikTok B v4)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "17:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720573939025579282",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "0c6c1445-f35d-4415-b632-82c05a651d51",
+      "title": "I translated for my dad at seven — reading routing numbers to the bank while the grownups played mahjong.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "17:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7720573939025579282"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720573939025579282"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhFVA7LBw89/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "aee4f71d-1021-4e13-aa14-75572fb9f79b",
+      "title": "The Interview #3 · Make Made in China Proud (OOC IG A v4)",
+      "account": "@myoutofcoloursceo",
+      "platform": "instagram-standalone",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "16:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DhFVA7LBw89/"
+      ],
+      "url": "https://www.instagram.com/reel/DhFVA7LBw89/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "4a589adc-3196-491a-93a1-e98be4f48f05",
+      "title": "Alex's Stories · Act 1 Ep 3 · The House (OOC TikTok A v4)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7720542972340669714",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "f5fe4eb0-b991-4a0c-86f0-987030fffdbd",
+      "title": "Dad left with one suitcase. I came with one.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7720542972340669714"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7720542972340669714"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -279,6 +634,37 @@
         "https://www.tiktok.com/@alex_mei_iamsoft"
       ],
       "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720527520491162900",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "8ce5ff01-c940-4512-aab6-486ad19f37da",
+      "title": "Why turn down Silicon Valley? When I got to China I couldn't even read the signs.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-18",
+      "time": "14:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7720527520491162900"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720527520491162900"
     },
     {
       "previewReady": false,
@@ -414,7 +800,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -507,7 +893,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -724,7 +1110,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -848,7 +1234,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -972,7 +1358,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1344,7 +1730,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1406,7 +1792,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1468,7 +1854,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1855,7 +2241,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1886,7 +2272,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2273,7 +2659,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2335,7 +2721,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2490,7 +2876,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2583,7 +2969,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2645,7 +3031,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2800,7 +3186,7 @@
           "viewsAsOf": null,
           "likes": null,
           "comments": null,
-          "saves": 0,
+          "saves": null,
           "newFollowers": null,
           "watch": null,
           "completion": null,
