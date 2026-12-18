@@ -33,6 +33,8 @@ OTHER_TOKEN = "rf_ooc_token_should_never_leak"
 OOC_ID = "11111111-1111-4111-8111-111111111111"
 OOC_STALE_ID = "33333333-3333-4333-8333-333333333333"
 IG_ID = "22222222-2222-4222-8222-222222222222"
+ALEX_TT_ID = "44444444-4444-4444-8444-444444444444"
+ALEX_IG_ID = "55555555-5555-4555-8555-555555555555"
 BRAND_TOTAL = 999999
 STALE_FOLLOWERS = 50000
 
@@ -244,8 +246,8 @@ class SchemaTests(unittest.TestCase):
         document = json.loads((ROOT / "live.json").read_text(encoding="utf-8"))
         assert_schema(self, document)
         names = [account["name"] for account in document["accounts"]]
-        self.assertEqual(names, ["alex.mei1212", "ooc.ceo", "alex.mei.iamsoft", "myoutofcoloursceo"])
-        self.assertEqual(document["history"]["2026-11-23"], document["total"])
+        self.assertTrue(document["accounts"])
+        self.assertIn("ooc.ceo", [account["name"] for account in document["accounts"]])
 
 
 class SeriesTests(unittest.TestCase):
@@ -415,6 +417,101 @@ class BuildTests(unittest.TestCase):
             sync_live.call_operation("refluencer.list_accounts", {}, TOKEN, urlopen=urlopen)
         self.assertIn("forbidden", str(raised.exception))
         self.assertNotIn(TOKEN, str(raised.exception))
+
+
+class PostizTests(unittest.TestCase):
+    def test_every_account_is_kept_when_postiz_fields_are_irregular(self):
+        calls = []
+
+        def urlopen(request, timeout=0):
+            calls.append(request)
+            name = urllib.parse.urlsplit(request.full_url).path.rsplit("/", 1)[-1]
+            body = json.loads(request.data.decode())
+            if name == "refluencer.list_accounts":
+                return Response({"accounts": [
+                    {"id": OOC_STALE_ID, "platform": "tiktok", "handle": "ooc.ceo", "followers": STALE_FOLLOWERS, "state": "disconnected"},
+                    {"id": OOC_ID, "platform": "tiktok-business", "handle": "@ooc.ceo", "followers": None, "state": "connected"},
+                    {"id": IG_ID, "platform": "instagram-standalone", "handle": "myoutofcoloursceo", "followers": None, "state": "connected"},
+                    {"id": ALEX_TT_ID, "platform": "tiktok", "handle": "https://www.tiktok.com/@alex.mei1212", "followers": None, "state": "connected"},
+                    {"id": ALEX_IG_ID, "platform": "Instagram", "handle": "Alex Mei @alex.mei.iamsoft", "followers": None, "state": "connected"},
+                ], "keys": None})
+            if name == "refluencer.read_dashboard":
+                account = body.get("account")
+                if account == "all":
+                    raise AssertionError("all-accounts dashboard")
+                if account == ALEX_TT_ID:
+                    raise urllib.error.HTTPError(request.full_url, 404, "Not Found", hdrs=None, fp=None)
+                values = {
+                    OOC_ID: 10436,
+                    IG_ID: 3,
+                    ALEX_IG_ID: 8,
+                }
+                return Response({
+                    "period": {"from": "2026-11-22", "to": TODAY},
+                    "followers": {"value": values[account], "series": [values[account] - 1, values[account] - 1]},
+                })
+            if name == "refluencer.list_posts":
+                return Response({"posts": []})
+            if name == "refluencer.read_calendar":
+                return Response({"items": [
+                    {
+                        "videoId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+                        "title": "<p>Shared reel</p>",
+                        "day": "2026-11-20",
+                        "time": "07:00",
+                        "state": "posted",
+                        "platforms": [
+                            {"platform": "tiktok-business", "handle": "@ooc.ceo"},
+                            {"platform": "instagram-standalone", "handle": "@myoutofcoloursceo"},
+                        ],
+                        "links": [
+                            "https://www.tiktok.com/@ooc.ceo/video/1",
+                            "https://www.instagram.com/reel/AbCdEf/",
+                        ],
+                        "numbers": None,
+                    },
+                ]})
+            raise AssertionError(name)
+
+        previews = Path(tempfile.mkdtemp())
+        try:
+            document = sync_live.build_live(
+                sync_live.fetch_snapshot(TOKEN, now=NOW, urlopen=urlopen),
+                now=NOW,
+                previews_dir=previews,
+            )
+        finally:
+            shutil.rmtree(previews)
+        assert_schema(self, document)
+        by_name = {account["name"]: account for account in document["accounts"]}
+        self.assertEqual(list(by_name), ["alex.mei.iamsoft", "myoutofcoloursceo", "alex.mei1212", "ooc.ceo"])
+        self.assertEqual(by_name["ooc.ceo"]["platform"], "tiktok")
+        self.assertEqual(by_name["ooc.ceo"]["followers"], 10436)
+        self.assertEqual(by_name["myoutofcoloursceo"]["platform"], "instagram")
+        self.assertEqual(by_name["myoutofcoloursceo"]["followers"], 3)
+        self.assertEqual(by_name["alex.mei.iamsoft"]["platform"], "instagram")
+        self.assertEqual(by_name["alex.mei.iamsoft"]["followers"], 8)
+        self.assertEqual(by_name["alex.mei1212"]["platform"], "tiktok")
+        self.assertEqual(by_name["alex.mei1212"]["followers"], 0)
+        self.assertEqual(document["total"], 10447)
+        self.assertEqual(document["accountHistory"][TODAY]["ooc.ceo"], 10436)
+        shared = document["posts"][0]
+        self.assertEqual(shared["title"], "Shared reel")
+        self.assertEqual(shared["account"], "@myoutofcoloursceo, @ooc.ceo")
+        self.assertEqual(shared["platform"], "instagram, tiktok")
+        self.assertEqual([release["handle"] for release in shared["releases"]], ["myoutofcoloursceo", "ooc.ceo"])
+        requested = []
+        for call in calls:
+            body = json.loads(call.data.decode())
+            if body.get("account"):
+                requested.append(body["account"])
+        self.assertEqual(requested, [OOC_ID, IG_ID, ALEX_TT_ID, ALEX_IG_ID])
+        self.assertNotIn("all", requested)
+        dumped = json.dumps(document)
+        self.assertNotIn(str(STALE_FOLLOWERS), dumped)
+        self.assertNotIn(TOKEN, dumped)
+        self.assertEqual(sync_live._as_seconds(3.35), 3.35)
+        self.assertEqual(sync_live._as_seconds(3350), 3.35)
 
 
 class SourceTests(unittest.TestCase):

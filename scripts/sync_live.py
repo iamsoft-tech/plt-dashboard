@@ -5,11 +5,14 @@ POSTs to https://app.iamsoft.ai/api/v1/operations/<operation> with the raw
 REFLUENCER_API_TOKEN. The Bearer prefix is added on the request only. The
 token is never printed, logged, or written into live.json.
 
-Follower counts for each handle, including @ooc.ceo, come from
-refluencer.list_accounts. A dashboard read for every account on the brand
-adds those accounts together, so this script asks
-refluencer.read_dashboard for one account at a time and still uses the
-list_accounts count for today. refluencer.list_posts and
+Every account list_accounts returns is written. Postiz names platforms
+tiktok-business and instagram-standalone and often leaves followers empty,
+so those names are read as TikTok and Instagram, and a missing count uses
+that account's own dashboard figure. A dashboard read for every account on
+the brand adds those accounts together, so this script asks
+refluencer.read_dashboard for one account at a time. One account whose
+history call fails stays in the file with the counts it does have; the
+other accounts still refresh. refluencer.list_posts and
 refluencer.read_calendar fill the campaign posts the page already reads.
 """
 
@@ -41,6 +44,21 @@ HANDLE_ORDER = (
     "ooc.ceo",
 )
 PLATFORM_ORDER = ("instagram", "tiktok", "youtube", "facebook")
+# Postiz identifiers, plus the names already on the board.
+PLATFORM_ALIASES = {
+    "instagram": "instagram",
+    "instagram-standalone": "instagram",
+    "ig": "instagram",
+    "tiktok": "tiktok",
+    "tiktok-business": "tiktok",
+    "youtube": "youtube",
+    "facebook": "facebook",
+    "fb": "facebook",
+    "x": "x",
+    "twitter": "x",
+    "linkedin": "linkedin",
+    "linkedin-page": "linkedin",
+}
 PERIODS = (7, 30, 90)
 DASHBOARD_PERIOD = "90"
 CALENDAR_PAST_DAYS = 180
@@ -124,20 +142,22 @@ def fetch_snapshot(token=None, *, now, base=API_BASE, brand=BRAND_ID, urlopen=No
     today = _shanghai(now).strftime("%Y-%m-%d")
     series = {}
     for account in accounts:
+        dashboard = {}
         # One account id per call. account "all" would add every handle on the brand.
-        if account["id"]:
-            dashboard = call_operation(
-                "refluencer.read_dashboard",
-                {"account": account["id"], "period": DASHBOARD_PERIOD},
-                token,
-                base=base,
-                brand=brand,
-                urlopen=urlopen,
-                timeout=timeout,
-            )
-        else:
-            dashboard = {}
-        series[account["handle"]] = series_for_account(dashboard, today=today, followers=account["followers"])
+        if account["id"] and account["id"] != "all":
+            try:
+                dashboard = call_operation(
+                    "refluencer.read_dashboard",
+                    {"account": account["id"], "period": DASHBOARD_PERIOD},
+                    token,
+                    base=base,
+                    brand=brand,
+                    urlopen=urlopen,
+                    timeout=timeout,
+                )
+            except SyncError:
+                dashboard = {}
+        series[_series_key(account)] = series_for_account(dashboard, today=today, followers=account["followers"])
     posts = call_operation(
         "refluencer.list_posts", {}, token, base=base, brand=brand, urlopen=urlopen, timeout=timeout
     )
@@ -175,6 +195,10 @@ def series_for_account(dashboard, *, today, followers):
                 points.append({"date": day, "followers": count})
             day = _shift(day, 1)
     current = _as_int(followers)
+    if current is None and isinstance(block, dict):
+        # list_accounts left the count empty (Postiz does this). This dashboard
+        # was requested for one account, so its value is that handle's count.
+        current = _as_int(block.get("value"))
     if current is not None and today:
         points = [point for point in points if point["date"] != today]
         points.append({"date": today, "followers": current})
@@ -191,17 +215,14 @@ def build_live(snapshot, *, now, previews_dir):
     series = snapshot.get("series") or {}
     previews = Path(previews_dir)
     live_accounts = []
+    history_rows = []
     for account in accounts:
-        points = series.get(account["handle"]) or []
-        if not points and account.get("followers") is not None:
-            points = [{"date": today, "followers": account["followers"]}]
+        points = _points_for(account, series, today)
         live_accounts.append(_account_row(account, points, today))
+        history_rows.append((account["handle"], points))
     live_accounts.sort(key=lambda row: _handle_sort_key(row["name"], row["platform"]))
     posts = _posts(snapshot, accounts, previews)
-    account_history, history = _histories(
-        {account["handle"]: series.get(account["handle"]) or _today_point(account, today) for account in accounts},
-        today,
-    )
+    account_history, history = _histories(history_rows, today)
     latest = history.get(today)
     growths = [row["growth"] for row in live_accounts if isinstance(row["growth"], int)]
     return {
@@ -246,27 +267,32 @@ def _account_rows(payload):
     for raw in _list(payload, "accounts"):
         if not isinstance(raw, dict):
             continue
-        platform = str(raw.get("platform") or "").strip().lower()
-        handle = str(raw.get("handle") or raw.get("username") or "").strip().lstrip("@").lower()
+        platform = _normalize_platform(raw.get("platform"))
+        handle = _normalize_handle(raw.get("handle") or raw.get("username") or raw.get("profile") or raw.get("name"))
         if not handle or not platform:
             continue
         rows.append({
             "id": str(raw.get("id") or ""),
             "platform": platform,
             "handle": handle,
-            "followers": _as_int(raw.get("followers")),
+            "followers": _account_followers(raw),
             "state": str(raw.get("state") or ""),
         })
     return rows
 
 
 def _dedupe_accounts(rows):
-    """One row per handle. A second connection of the same handle is not added on top."""
+    """One row per handle on a platform. TikTok and Instagram both stay.
+
+    A second connection of the same handle on the same platform (an old key
+    left beside the Postiz one) is not added on top.
+    """
     chosen = {}
     for row in rows:
-        current = chosen.get(row["handle"])
+        key = (row["handle"], row["platform"])
+        current = chosen.get(key)
         if current is None or _prefer_account(row, current):
-            chosen[row["handle"]] = row
+            chosen[key] = row
     return list(chosen.values())
 
 
@@ -349,6 +375,8 @@ def _group_from_performance(post, accounts):
         return None
     local = posted_at.astimezone(SHANGHAI)
     handle, platform = _handle_from_url(url)
+    if not platform:
+        platform = _normalize_platform(post.get("platform"))
     if not handle:
         same = [account for account in accounts if account["platform"] == platform] if platform else []
         if len(same) == 1:
@@ -479,8 +507,8 @@ def _preview_ready(video_id, previews):
     return (previews / f"{video_id}.mp4").is_file()
 
 
-def _histories(series, today):
-    dated = [point["date"] for points in series.values() for point in points]
+def _histories(rows, today):
+    dated = [point["date"] for _handle, points in rows for point in points]
     if not dated:
         return {}, {}
     start = min(dated)
@@ -490,10 +518,12 @@ def _histories(series, today):
     history = {}
     for day in _date_range(start, today):
         row = {}
-        for handle, points in series.items():
+        for handle, points in rows:
             value = _carry(points, day)
-            if value is not None:
-                row[handle] = value
+            if value is None:
+                continue
+            # Two platforms can share a handle. Each kept account adds its own count.
+            row[handle] = value if handle not in row else row[handle] + value
         if not row:
             continue
         ordered = dict(sorted(row.items(), key=lambda item: _handle_sort_key(item[0], "")))
@@ -532,11 +562,56 @@ def _today_point(account, today):
     return [{"date": today, "followers": count}]
 
 
+def _series_key(account):
+    return account["id"] or f"{account['platform']}:{account['handle']}"
+
+
+def _points_for(account, series, today):
+    points = series.get(_series_key(account)) or series.get(account["handle"]) or []
+    if not points and account.get("followers") is not None:
+        return [{"date": today, "followers": account["followers"]}]
+    return points
+
+
+def _account_followers(raw):
+    followers = raw.get("followers")
+    if followers is None and isinstance(raw.get("stats"), dict):
+        followers = raw["stats"].get("followers")
+    if followers is None:
+        followers = raw.get("followerCount")
+    return _as_int(followers)
+
+
+def _normalize_platform(value):
+    text = str(value or "").strip().lower().replace("_", "-").replace(" ", "-")
+    if text in PLATFORM_ALIASES:
+        return PLATFORM_ALIASES[text]
+    if text.startswith("tiktok"):
+        return "tiktok"
+    if text.startswith("instagram"):
+        return "instagram"
+    if text.startswith("linkedin"):
+        return "linkedin"
+    return text
+
+
+def _normalize_handle(value):
+    text = str(value or "").strip()
+    if text.lower().startswith("http"):
+        handle, _platform = _handle_from_url(text)
+        if handle:
+            return handle
+    match = re.search(r"@([A-Za-z0-9._]+)", text)
+    if match and (text.startswith("@") or " " in text or "/" in text):
+        return match.group(1).lower()
+    return text.lstrip("@").strip().lower()
+
+
 def _platform_row(raw):
     if not isinstance(raw, dict):
         return None
-    platform = str(raw.get("platform") or "").strip().lower()
-    handle = str(raw.get("handle") or "").strip().lstrip("@").lower()
+    platform = _normalize_platform(raw.get("platform"))
+    handle = _normalize_handle(raw.get("handle") or raw.get("username") or "")
     if not handle or not platform:
         return None
     return {"platform": platform, "handle": handle}
@@ -552,7 +627,9 @@ def _calendar_status(value):
 
 
 def _title(value):
-    title = str(value or "").strip()
+    title = re.sub(r"<[^>]+>", " ", str(value or ""))
+    title = title.replace("&amp;", "&").replace("&nbsp;", " ")
+    title = re.sub(r"\s+", " ", title).strip()
     return title[:200] if title else "Video"
 
 
@@ -659,6 +736,9 @@ def _as_seconds(value):
     number = _as_float(value)
     if number is None or number < 0:
         return None
+    # Postiz sometimes reports a few seconds of watch time in milliseconds.
+    if number >= 1000:
+        number /= 1000
     return round(number, 2)
 
 
