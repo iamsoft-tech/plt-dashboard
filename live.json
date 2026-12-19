@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:55+08:00",
+  "updated": "2026-12-20T02:10+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -461,18 +461,34 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhIjCf5xCpj/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 2,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "5bb95cda-9be3-42eb-b56d-62f099d4c72e",
       "title": "Vanity High Ep 4 Pt 2 · Apology Circle (OOC IG A-ig v2)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-19",
       "time": "22:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhIjCf5xCpj/"
+      ],
+      "url": "https://www.instagram.com/reel/DhIjCf5xCpj/"
     },
     {
       "previewReady": false,
@@ -945,7 +961,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhF-OsZRBjC/",
-          "views": 1348,
+          "views": 1353,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -963,7 +979,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "22:30",
-      "views": 1348,
+      "views": 1353,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhF-OsZRBjC/"
@@ -1038,7 +1054,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhFposxItA6/",
-          "views": 166,
+          "views": 167,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -1056,7 +1072,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "19:30",
-      "views": 166,
+      "views": 167,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhFposxItA6/"
@@ -1193,7 +1209,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhFVA7LBw89/",
-          "views": 137,
+          "views": 140,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -1211,7 +1227,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "16:30",
-      "views": 137,
+      "views": 140,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhFVA7LBw89/"
@@ -1255,7 +1271,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7720542972340669714",
-          "views": 103,
+          "views": 104,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -1273,7 +1289,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "15:30",
-      "views": 103,
+      "views": 104,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7720542972340669714"
@@ -3130,7 +3146,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg2Qt_oh4DW/",
-          "views": 156,
+          "views": 157,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -3148,7 +3164,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "20:04",
-      "views": 156,
+      "views": 157,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg2Qt_oh4DW/"
@@ -3161,7 +3177,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg2QZI-PEmI/",
-          "views": 141,
+          "views": 143,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -3179,7 +3195,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "20:00",
-      "views": 141,
+      "views": 143,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg2QZI-PEmI/"
@@ -3207,7 +3223,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/Dg1jB7kiwmg/",
-          "views": 1559,
+          "views": 1561,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -3225,7 +3241,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "13:25",
-      "views": 1559,
+      "views": 1561,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dg1jB7kiwmg/"
@@ -3238,7 +3254,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468",
-          "views": 1789,
+          "views": 1917,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -3256,7 +3272,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "11:20",
-      "views": 1789,
+      "views": 1917,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468"
