@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:44+08:00",
+  "updated": "2026-12-19T21:55+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -476,78 +476,251 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "4b4b4b35-0bd1-4da9-9a45-3e7582bd15df",
-      "title": "Vanity High Ep 4 Pt 2 · Blue Lip Rule (Alex TikTok B v2)",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720991492319300916",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "865c4705-4ed7-4b1b-be79-479ee854e0f4",
+      "title": "She's not allowed to peel off the blue... so why did Tint freeze when she heard the rule?!",
       "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-19",
       "time": "20:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7720991492319300916"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720991492319300916"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "4b4b4b35-0bd1-4da9-9a45-3e7582bd15df",
+      "title": "Vanity High Ep 4 Pt 2 · Blue Lip Rule (Alex TikTok B v2)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhIOc7nzsZL/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "7a4ec868-667c-4178-b1d0-3794aeaf29e0",
       "title": "Alex Mei · Act 1 Ep 4 · Shame (OOC IG A-ig v4)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-19",
       "time": "19:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhIOc7nzsZL/"
+      ],
+      "url": "https://www.instagram.com/reel/DhIOc7nzsZL/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "5d56a18c-b7b9-4bc2-b5f5-9c038a204696",
       "title": "Vanity High Ep 4 Pt 2 · Apology Circle (OOC TikTok A v2)",
       "account": "@ooc.ceo",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-19",
       "time": "18:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7720960502095973653",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "adfa73b0-ea2a-4da5-aead-aa75a740ccb0",
+      "title": "When the mean girls turn an apology circle into a hostage video—and somebody eats all four plates of dumplings.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7720960502095973653"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7720960502095973653"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "4288f0c9-c791-48e1-86da-615b70718916",
       "title": "Alex Mei · Act 1 Ep 4 · Shame (Alex TikTok B v4)",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-19",
       "time": "17:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720945112355720456",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "f50af458-db59-4a77-b77f-86baa348dfb7",
+      "title": "Ever been too broke to say yes to coffee? I deleted two fake voice notes before telling the truth.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7720945112355720456"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720945112355720456"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhH5xIsyBX9/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 1,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "676f661f-2bb5-408f-9a1d-ff94ef827e95",
       "title": "The Interview Ep 4 · Industry Code (OOC IG A-IG v3)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-19",
       "time": "16:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhH5xIsyBX9/"
+      ],
+      "url": "https://www.instagram.com/reel/DhH5xIsyBX9/"
     },
     {
       "previewReady": false,
@@ -579,6 +752,37 @@
         "https://www.tiktok.com/@ooc.ceo"
       ],
       "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7720914085075832065",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "0cb8c774-743e-4aca-95d5-47456e71352d",
+      "title": "When you're too broke to go out, you still type yeah.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7720914085075832065"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7720914085075832065"
     },
     {
       "previewReady": false,
@@ -741,7 +945,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhF-OsZRBjC/",
-          "views": 1347,
+          "views": 1348,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -759,7 +963,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "22:30",
-      "views": 1347,
+      "views": 1348,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhF-OsZRBjC/"
@@ -772,7 +976,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720620352610602247",
-          "views": 149,
+          "views": 150,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -790,7 +994,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "20:30",
-      "views": 149,
+      "views": 150,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7720620352610602247"
@@ -834,7 +1038,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhFposxItA6/",
-          "views": 165,
+          "views": 166,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -852,7 +1056,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "19:30",
-      "views": 165,
+      "views": 166,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhFposxItA6/"
@@ -896,7 +1100,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7720589444377758996",
-          "views": 105,
+          "views": 106,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -914,7 +1118,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "18:30",
-      "views": 105,
+      "views": 106,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7720589444377758996"
@@ -958,7 +1162,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720573939025579282",
-          "views": 90,
+          "views": 91,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -976,7 +1180,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "17:30",
-      "views": 90,
+      "views": 91,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7720573939025579282"
@@ -1113,7 +1317,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7720527520491162900",
-          "views": 72,
+          "views": 73,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -1131,7 +1335,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "14:30",
-      "views": 72,
+      "views": 73,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7720527520491162900"
@@ -1175,7 +1379,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7720496583678233874",
-          "views": 288,
+          "views": 289,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -1193,7 +1397,7 @@
       "status": "posted",
       "date": "2026-12-18",
       "time": "12:30",
-      "views": 288,
+      "views": 289,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7720496583678233874"
@@ -3034,7 +3238,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468",
-          "views": 1505,
+          "views": 1789,
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
@@ -3052,7 +3256,7 @@
       "status": "posted",
       "date": "2026-12-12",
       "time": "11:20",
-      "views": 1505,
+      "views": 1789,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7718252069764828468"
