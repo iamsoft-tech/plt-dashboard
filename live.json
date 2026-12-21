@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:04+08:00",
+  "updated": "2026-12-21T23:58+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -191,153 +191,499 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhNsnoHh80m/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "1d79acc0-de93-439c-90d7-913e334b9baa",
       "title": "Vanity High Ep 5 · The Outsider (OOC IG A-ig v2)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "22:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhNsnoHh80m/"
+      ],
+      "url": "https://www.instagram.com/reel/DhNsnoHh80m/"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "e33a64fd-7217-4599-9de5-9fb33c1156c6",
-      "title": "Vanity High Ep 5 · The Blue Gate (Alex TikTok B v2)",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721736736069569799",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "15aa8e7d-dd1f-4721-9d96-9ff58882487b",
+      "title": "There were three of us—so who was neatly cut out of Crush's childhood locker photo?",
       "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "20:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7721736736069569799"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721736736069569799"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "e33a64fd-7217-4599-9de5-9fb33c1156c6",
+      "title": "Vanity High Ep 5 · The Blue Gate (Alex TikTok B v2)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "20:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049/video/7721718369874889990",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "2b95003c-ec91-4289-a1e4-cd6dd92f3e3b",
+      "title": "\"I love how natural you look bare-faced.\" Bestie that took 17 products and a miracle. Tag someone who'd fall for it. #17",
+      "account": "@mia.santos049",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049/video/7721718369874889990"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049/video/7721718369874889990"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhNYGB_hVjQ/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "97e6f1fc-e660-47d6-b3a4-a60da32f2d6e",
       "title": "Alex Mei · Act 1 Ep 6 · Grandma's Tea (OOC IG C)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhNYGB_hVjQ/"
+      ],
+      "url": "https://www.instagram.com/reel/DhNYGB_hVjQ/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "492d5578-43ca-4335-94e7-057ad70bd3d9",
       "title": "Vanity High · He Has No Idea I'm Wearing 17 Products | @mia.santos049",
       "account": "@mia.santos049",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "29e9f693-ac9b-42bd-8193-4c7ebeb04e46",
-      "title": "Vanity High Ep 5 · The Outsider (OOC TikTok A v2)",
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "32a39e6c-0d81-4fd1-be36-4588919a156f",
+      "title": "Never jump two teens in front of Cushion's dad—especially when the Men in Black drop a cassette clue in the school lot.",
       "account": "@ooc.ceo",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "18:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "29e9f693-ac9b-42bd-8193-4c7ebeb04e46",
+      "title": "Vanity High Ep 5 · The Outsider (OOC TikTok A v2)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "5fbc7d46-0e27-417b-9bf0-2c3274b473c6",
       "title": "Alex Mei · Act 1 Ep 6 · Not Chinese Enough (Alex TikTok B)",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "17:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "1a3298e1-2e2f-42c5-84c0-16730096e8e7",
+      "title": "Too Chinese there, not Chinese enough here—until Grandma slid a warm mug of tea onto the balcony rail.",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "17:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhNDXtYIYwH/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "b519ac56-f858-423e-8f50-88b2eef6a048",
       "title": "The Interview Ep 6 · Autonomy Over Top-Down (OOC IG A-IG v1)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "16:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhNDXtYIYwH/"
+      ],
+      "url": "https://www.instagram.com/reel/DhNDXtYIYwH/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "df266782-b1e0-4c3f-9929-a12dfce58bf7",
       "title": "Alex Mei · Act 1 Ep 6 · Fourth Seat (OOC TikTok A)",
       "account": "@ooc.ceo",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "15:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "e8710e03-eb50-4468-b236-ba072ac9bffe",
       "title": "Out of Colours · Screenshot Your Shade Red Flag | @mia.santos049",
       "account": "@mia.santos049",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "15:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049/video/7721656281320246548",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "c8b30da7-d1e0-4123-8393-acbc163516fb",
+      "title": "Screenshot once and accept your fate. Which Out of Colours character red flag did you land on? No cheating! #RedFlag #Sc",
+      "account": "@mia.santos049",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049/video/7721656281320246548"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049/video/7721656281320246548"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "25f45cde-c1e4-4d39-a953-d9aaef0c2475",
+      "title": "Three seats full, one empty chair at the mahjong table—and Dad still told me to watch first. Have you ever felt like a g",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721640802295811334",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "3f002fc3-aa5d-4146-aaf6-6900cd05e08e",
       "title": "The Interview Ep 6 · Bigger Plate (Alex TikTok B-TT v1)",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "14:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7721640802295811334"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721640802295811334"
     },
     {
       "previewReady": false,
@@ -469,7 +815,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhLH0WKAYss/",
-          "views": 1296,
+          "views": 1299,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -487,7 +833,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "22:30",
-      "views": 1296,
+      "views": 1299,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhLH0WKAYss/"
@@ -500,7 +846,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721362573177802005",
-          "views": 122,
+          "views": 140,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -518,7 +864,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "20:30",
-      "views": 122,
+      "views": 140,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721362573177802005"
@@ -562,7 +908,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhKzK5hhdyd/",
-          "views": 131,
+          "views": 132,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -580,7 +926,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "19:30",
-      "views": 131,
+      "views": 132,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhKzK5hhdyd/"
@@ -593,7 +939,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721347156589677845",
-          "views": 86,
+          "views": 92,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -611,7 +957,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "19:30",
-      "views": 86,
+      "views": 92,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721347156589677845"
@@ -748,7 +1094,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721316158732815617",
-          "views": 141,
+          "views": 150,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -766,7 +1112,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "17:30",
-      "views": 141,
+      "views": 150,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721316158732815617"
@@ -779,7 +1125,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhKej94M9H8/",
-          "views": 114,
+          "views": 116,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -797,7 +1143,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "16:30",
-      "views": 114,
+      "views": 116,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhKej94M9H8/"
@@ -810,7 +1156,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721285164483104052",
-          "views": 61,
+          "views": 66,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -828,7 +1174,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "15:30",
-      "views": 61,
+      "views": 66,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721285164483104052"
@@ -934,7 +1280,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721269684082904328",
-          "views": 107,
+          "views": 118,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -952,7 +1298,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "14:30",
-      "views": 107,
+      "views": 118,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721269684082904328"
