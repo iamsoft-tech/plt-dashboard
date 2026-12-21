@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:16+08:00",
+  "updated": "2026-12-21T14:04+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -341,33 +341,127 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "08834ff5-5996-4dd8-abda-ba419279c15c",
       "title": "The Interview Ep 6 · AI Micro Jobs & Autonomy (OOC TikTok A-TT v1)",
       "account": "@ooc.ceo",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "12:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "777c366b-7b62-4d51-864a-04e90a21edc6",
-      "title": "Out of Colours · Factory Price vs Luxury Ad ($4 vs $48) | @mia.santos049",
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "f2c14a9b-82c4-4518-b46b-70fd4ada0027",
+      "title": "Will AI replace your team? Patrick says AI will replace micro jobs—so he hires versatile people and gives them real auto",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "12:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049/video/7721594408763723026",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "9bde4d1b-ff60-4c51-83fb-68a911223c29",
+      "title": "Luxury makeup ad price vs same factory lab price. Where does that extra $44 actually go? Would you still pay $48? Illust",
       "account": "@mia.santos049",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-21",
       "time": "11:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049/video/7721594408763723026"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049/video/7721594408763723026"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "mia.santos049",
+          "url": "https://www.tiktok.com/@mia.santos049",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "777c366b-7b62-4d51-864a-04e90a21edc6",
+      "title": "Out of Colours · Factory Price vs Luxury Ad ($4 vs $48) | @mia.santos049",
+      "account": "@mia.santos049",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-21",
+      "time": "11:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@mia.santos049"
+      ],
+      "url": "https://www.tiktok.com/@mia.santos049"
     },
     {
       "previewReady": false,
@@ -375,7 +469,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhLH0WKAYss/",
-          "views": 1278,
+          "views": 1296,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -393,7 +487,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "22:30",
-      "views": 1278,
+      "views": 1296,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhLH0WKAYss/"
@@ -406,7 +500,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721362573177802005",
-          "views": 88,
+          "views": 122,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -424,7 +518,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "20:30",
-      "views": 88,
+      "views": 122,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721362573177802005"
@@ -468,7 +562,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhKzK5hhdyd/",
-          "views": 127,
+          "views": 131,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -486,7 +580,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "19:30",
-      "views": 127,
+      "views": 131,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhKzK5hhdyd/"
@@ -499,7 +593,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721347156589677845",
-          "views": 74,
+          "views": 86,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -517,7 +611,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "19:30",
-      "views": 74,
+      "views": 86,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721347156589677845"
@@ -561,7 +655,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721331563966909702",
-          "views": 296,
+          "views": 297,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -579,7 +673,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "18:30",
-      "views": 296,
+      "views": 297,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721331563966909702"
@@ -654,7 +748,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721316158732815617",
-          "views": 112,
+          "views": 141,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -672,7 +766,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "17:30",
-      "views": 112,
+      "views": 141,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721316158732815617"
@@ -685,7 +779,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhKej94M9H8/",
-          "views": 113,
+          "views": 114,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -703,7 +797,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "16:30",
-      "views": 113,
+      "views": 114,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhKej94M9H8/"
@@ -716,7 +810,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721285164483104052",
-          "views": 18,
+          "views": 61,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -734,7 +828,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "15:30",
-      "views": 18,
+      "views": 61,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721285164483104052"
@@ -840,7 +934,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721269684082904328",
-          "views": 101,
+          "views": 107,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -858,7 +952,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "14:30",
-      "views": 101,
+      "views": 107,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721269684082904328"
@@ -995,7 +1089,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721223274545302792",
-          "views": 62,
+          "views": 63,
           "viewsAsOf": "2026-12-21 00:00",
           "likes": null,
           "comments": null,
@@ -1013,7 +1107,7 @@
       "status": "posted",
       "date": "2026-12-20",
       "time": "11:30",
-      "views": 62,
+      "views": 63,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721223274545302792"
