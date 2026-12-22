@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:44+08:00",
+  "updated": "2026-12-22T19:08+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -101,93 +101,344 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "16c62788-1654-4f13-8e53-629fc35e97bb",
-      "title": "Vanity High Ep 6 · Detention Lockdown (OOC TikTok A v2)",
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "d1c42549-2552-4664-8c4c-8001f4278633",
+      "title": "Operation Ring Light at the gate—while Crush and Tint get locked inside and finally drop the masks.",
       "account": "@ooc.ceo",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "18:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "16c62788-1654-4f13-8e53-629fc35e97bb",
+      "title": "Vanity High Ep 6 · Detention Lockdown (OOC TikTok A v2)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "46851e3b-e0c7-4249-bc91-f9733c156039",
       "title": "Alex Mei · Act 1 Ep 7 · Leave the Resume (Alex TikTok B)",
       "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "17:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722058255761034514",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "9608cc0b-6d58-43ad-980b-9b366bd416fb",
+      "title": "Fourteen rejections, one folded resume pushed across a sunlit cafe table, and four words that changed my whole year: Tel",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7722058255761034514"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722058255761034514"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhPoNNEh6_K/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "1fccb179-7bdc-471c-9bed-9cfc29919d21",
       "title": "The Interview Ep 7 · See You on Set (OOC IG A-IG v1)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "16:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhPoNNEh6_K/"
+      ],
+      "url": "https://www.instagram.com/reel/DhPoNNEh6_K/"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "fbe94400-fb72-42a4-9adb-20b822d7ba74",
       "title": "Alex Mei · Act 1 Ep 7 · Tell Me Your Story (OOC TikTok A)",
       "account": "@ooc.ceo",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "15:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "3e50fccf-be94-4605-8381-4cabd4a614a0",
-      "title": "The Interview Ep 7 · Did She Get the Job? (Alex TikTok B-TT v1)",
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7722027406634142982",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "15a28157-7912-41ae-b458-f50a2ab7c8a5",
+      "title": "The Cherry Peptide Lip Tint on her phone got her noticed—then Ony pushed her resume aside and asked for her real story.",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-22",
+      "time": "15:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7722027406634142982"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7722027406634142982"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722011883548462356",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "aa8c46c1-7065-459a-b4fe-8b9250517357",
+      "title": "Seven episodes of sweating through this interview, and Patrick finally handed me the chair. One bold answer later: HR pa",
       "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "14:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7722011883548462356"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722011883548462356"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "8183d636-f0f3-4d38-b5de-78bd77f763b1",
-      "title": "The Interview Ep 7 · I Can Start Today (OOC TikTok A-TT v1)",
-      "account": "@ooc.ceo",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "3e50fccf-be94-4605-8381-4cabd4a614a0",
+      "title": "The Interview Ep 7 · Did She Get the Job? (Alex TikTok B-TT v1)",
+      "account": "@alex_mei_iamsoft",
       "platform": "tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
+      "date": "2026-12-22",
+      "time": "14:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "b55a53fd-5e18-46d1-acc6-d1622749da74",
+      "title": "She told the CEO \"Don't hire me for my resume—make the whole world chase Out of Colours\" and walked out with HR paperwor",
+      "account": "@ooc.ceo",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "12:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "ooc.ceo",
+          "url": "https://www.tiktok.com/@ooc.ceo",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "8183d636-f0f3-4d38-b5de-78bd77f763b1",
+      "title": "The Interview Ep 7 · I Can Start Today (OOC TikTok A-TT v1)",
+      "account": "@ooc.ceo",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-22",
+      "time": "12:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@ooc.ceo"
+      ],
+      "url": "https://www.tiktok.com/@ooc.ceo"
     },
     {
       "previewReady": false,
@@ -195,7 +446,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNsnoHh80m/",
-          "views": 176,
+          "views": 180,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -213,7 +464,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "22:30",
-      "views": 176,
+      "views": 180,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNsnoHh80m/"
@@ -226,7 +477,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721736736069569799",
-          "views": 198,
+          "views": 314,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -244,7 +495,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "20:30",
-      "views": 198,
+      "views": 314,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721736736069569799"
@@ -288,7 +539,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721718369874889990",
-          "views": 111,
+          "views": 221,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -306,7 +557,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
-      "views": 111,
+      "views": 221,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721718369874889990"
@@ -319,7 +570,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNYGB_hVjQ/",
-          "views": 147,
+          "views": 157,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -337,7 +588,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
-      "views": 147,
+      "views": 157,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNYGB_hVjQ/"
@@ -381,7 +632,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559",
-          "views": 224,
+          "views": 275,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -399,7 +650,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "18:30",
-      "views": 224,
+      "views": 275,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559"
@@ -474,7 +725,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498",
-          "views": 141,
+          "views": 208,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -492,7 +743,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "17:30",
-      "views": 141,
+      "views": 208,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498"
@@ -598,7 +849,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721656281320246548",
-          "views": 87,
+          "views": 101,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -616,7 +867,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "15:30",
-      "views": 87,
+      "views": 101,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721656281320246548"
@@ -629,7 +880,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296",
-          "views": 132,
+          "views": 144,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -647,7 +898,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "15:30",
-      "views": 132,
+      "views": 144,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296"
@@ -722,7 +973,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732",
-          "views": 158,
+          "views": 176,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -740,7 +991,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "12:30",
-      "views": 158,
+      "views": 176,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732"
@@ -753,7 +1004,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721594408763723026",
-          "views": 72,
+          "views": 73,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -771,7 +1022,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "11:30",
-      "views": 72,
+      "views": 73,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721594408763723026"
@@ -3016,7 +3267,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7719443986858970388",
-          "views": 3806,
+          "views": 4184,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -3034,7 +3285,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "16:25",
-      "views": 3806,
+      "views": 4184,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7719443986858970388"
