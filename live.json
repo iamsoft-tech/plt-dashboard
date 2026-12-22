@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:08+08:00",
+  "updated": "2026-12-23T02:09+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -56,48 +56,127 @@
   "posts": [
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhQRY4rvLLU/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "346179b3-53d5-41fa-b646-f7bb765a0b90",
       "title": "Vanity High Ep 6 · Detention Lockdown (OOC IG A-ig v2)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "22:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhQRY4rvLLU/"
+      ],
+      "url": "https://www.instagram.com/reel/DhQRY4rvLLU/"
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "0ced10bc-2300-4db1-8626-1a700437e82f",
-      "title": "Vanity High Ep 6 · The Honest Talk (Alex TikTok B v2)",
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722104680234487092",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "b57e7580-80ec-47a5-9af9-03e2923deac7",
+      "title": "\"What if they weren't taking you? What if they were hiding you?\"",
       "account": "@alex_mei_iamsoft",
-      "platform": "tiktok-business",
-      "status": "scheduled",
+      "platform": "tiktok",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "20:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft/video/7722104680234487092"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722104680234487092"
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "alex_mei_iamsoft",
+          "url": "https://www.tiktok.com/@alex_mei_iamsoft",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "0ced10bc-2300-4db1-8626-1a700437e82f",
+      "title": "Vanity High Ep 6 · The Honest Talk (Alex TikTok B v2)",
+      "account": "@alex_mei_iamsoft",
+      "platform": "tiktok-business",
+      "status": "posted",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@alex_mei_iamsoft"
+      ],
+      "url": "https://www.tiktok.com/@alex_mei_iamsoft"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "myoutofcoloursceo",
+          "url": "https://www.instagram.com/reel/DhP8x6tKSy4/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "99a17504-0e12-4c56-b220-5d5da7abd340",
       "title": "Alex Mei · Act 1 Ep 7 · Made in China (OOC IG C)",
       "account": "@myoutofcoloursceo",
       "platform": "instagram-standalone",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-22",
       "time": "19:30",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhP8x6tKSy4/"
+      ],
+      "url": "https://www.instagram.com/reel/DhP8x6tKSy4/"
     },
     {
       "previewReady": false,
@@ -446,7 +525,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNsnoHh80m/",
-          "views": 180,
+          "views": 182,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -464,7 +543,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "22:30",
-      "views": 180,
+      "views": 182,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNsnoHh80m/"
@@ -539,7 +618,7 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721718369874889990",
-          "views": 221,
+          "views": 238,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -557,7 +636,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
-      "views": 221,
+      "views": 238,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721718369874889990"
@@ -570,7 +649,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNYGB_hVjQ/",
-          "views": 157,
+          "views": 158,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -588,7 +667,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
-      "views": 157,
+      "views": 158,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNYGB_hVjQ/"
@@ -725,7 +804,7 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498",
-          "views": 208,
+          "views": 213,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -743,7 +822,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "17:30",
-      "views": 208,
+      "views": 213,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498"
@@ -3267,7 +3346,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7719443986858970388",
-          "views": 4184,
+          "views": 4413,
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
@@ -3285,7 +3364,7 @@
       "status": "posted",
       "date": "2026-12-15",
       "time": "16:25",
-      "views": 4184,
+      "views": 4413,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7719443986858970388"
