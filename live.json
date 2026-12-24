@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:24+08:00",
+  "updated": "2026-12-24T11:36+08:00",
   "total": 0,
   "growth": 0,
   "accounts": [
@@ -91,8 +91,8 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7722569286455151885",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 17,
+          "viewsAsOf": "2026-12-24 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -109,7 +109,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "02:33",
-      "views": null,
+      "views": 17,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7722569286455151885"
@@ -122,8 +122,8 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7722567590337432862",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 59,
+          "viewsAsOf": "2026-12-24 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -140,7 +140,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "02:18",
-      "views": null,
+      "views": 59,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7722567590337432862"
@@ -184,8 +184,8 @@
         {
           "handle": "where_is_onyie",
           "url": "https://www.instagram.com/reel/DhTNmTNq10V/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 35,
+          "viewsAsOf": "2026-12-24 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -202,7 +202,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "01:55",
-      "views": null,
+      "views": 35,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhTNmTNq10V/"
@@ -215,8 +215,8 @@
         {
           "handle": "where_is_onyie",
           "url": "https://www.instagram.com/reel/DhTMkSdpGci/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 48,
+          "viewsAsOf": "2026-12-24 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -233,7 +233,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "01:46",
-      "views": null,
+      "views": 48,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhTMkSdpGci/"
