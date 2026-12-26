@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T10:32+08:00",
-  "total": 0,
+  "updated": "2026-12-26T17:32+08:00",
+  "total": 24,
   "growth": 0,
   "accounts": [
     {
@@ -41,7 +41,7 @@
     {
       "name": "onyieonyeabor",
       "platform": "tiktok-business",
-      "followers": 0,
+      "followers": 24,
       "netPeriods": {},
       "growth": 0
     },
@@ -2230,7 +2230,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhH5xIsyBX9/",
-          "views": 114,
+          "views": 115,
           "viewsAsOf": "2026-12-26 00:00",
           "likes": null,
           "comments": null,
@@ -2248,7 +2248,7 @@
       "status": "posted",
       "date": "2026-12-19",
       "time": "16:30",
-      "views": 114,
+      "views": 115,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhH5xIsyBX9/"
@@ -10456,7 +10456,13 @@
       "url": "https://www.tiktok.com/@ooc.ceo/video/7675301313030278417?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
     }
   ],
-  "accountHistory": {},
-  "history": {},
+  "accountHistory": {
+    "2026-12-26": {
+      "onyieonyeabor": 24
+    }
+  },
+  "history": {
+    "2026-12-26": 24
+  },
   "growthLabel": "New followers (net since yesterday)"
 }
