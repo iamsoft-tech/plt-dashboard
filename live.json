@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:32+08:00",
+  "updated": "2026-12-27T00:04+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -10459,10 +10459,14 @@
   "accountHistory": {
     "2026-12-26": {
       "onyieonyeabor": 24
+    },
+    "2026-12-27": {
+      "onyieonyeabor": 24
     }
   },
   "history": {
-    "2026-12-26": 24
+    "2026-12-26": 24,
+    "2026-12-27": 24
   },
   "growthLabel": "New followers (net since yesterday)"
 }
