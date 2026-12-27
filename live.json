@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:38+08:00",
+  "updated": "2026-12-28T01:53+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -20,6 +20,13 @@
     {
       "name": "ooc.ceo",
       "platform": "tiktok-business",
+      "followers": 0,
+      "netPeriods": {},
+      "growth": 0
+    },
+    {
+      "name": "0nyie0nyeaborraisingpr0j3ct",
+      "platform": "youtube",
       "followers": 0,
       "netPeriods": {},
       "growth": 0
@@ -54,6 +61,51 @@
     }
   ],
   "posts": [
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "4878bf58-d258-4f02-ae3a-91b6b81cb400",
+      "title": "Raising Project EP 1",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "scheduled",
+      "date": "2027-01-01",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "61411f04-294a-42cb-93b8-7e41577ab078",
+      "title": "Video Report",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-29",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
+      "releases": [],
+      "videoId": "c91245ec-3b10-40e4-bc87-08a6ce61b3eb",
+      "title": "Drew it, see it",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-28",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
     {
       "previewReady": false,
       "releases": [
@@ -10462,11 +10514,15 @@
     },
     "2026-12-27": {
       "onyieonyeabor": 24
+    },
+    "2026-12-28": {
+      "onyieonyeabor": 24
     }
   },
   "history": {
     "2026-12-26": 24,
-    "2026-12-27": 24
+    "2026-12-27": 24,
+    "2026-12-28": 24
   },
   "growthLabel": "New followers (net since yesterday)"
 }
