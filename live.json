@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:58+08:00",
+  "updated": "2026-12-28T10:00+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -93,18 +93,96 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.youtube.com/watch?v=9XB8SvSpbcE",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "116541e6-18b8-41bc-a25e-90ae66740bc2",
+      "title": "<p>I drew it on paper. Now I can play it.</p><p></p><p>#ai #freedom #creativity</p>",
+      "account": "",
+      "platform": "",
+      "status": "posted",
+      "date": "2026-12-28",
+      "time": "08:49",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.youtube.com/watch?v=9XB8SvSpbcE"
+      ],
+      "url": "https://www.youtube.com/watch?v=9XB8SvSpbcE"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "onyieonyeabor",
+          "url": "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661",
+          "views": 60,
+          "viewsAsOf": "2026-12-28 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "46dfeb83-7a92-49cd-a6bb-c25b2502fa3e",
+      "title": "<p>I drew it on paper. Now I can play it.</p><p></p><p>#ai #freedom #creativity</p>",
+      "account": "@onyieonyeabor",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-28",
+      "time": "07:00",
+      "views": 60,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661"
+      ],
+      "url": "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.instagram.com/reel/DheDyWEhNDh/",
+          "views": 18,
+          "viewsAsOf": "2026-12-28 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "c91245ec-3b10-40e4-bc87-08a6ce61b3eb",
       "title": "Drew it, see it",
       "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
       "platform": "youtube, instagram-standalone, tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": null,
+      "views": 18,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DheDyWEhNDh/"
+      ],
+      "url": "https://www.instagram.com/reel/DheDyWEhNDh/"
     },
     {
       "previewReady": false,
@@ -763,8 +841,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNsnoHh80m/",
-          "views": 182,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 183,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -781,7 +859,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "22:30",
-      "views": 182,
+      "views": 183,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNsnoHh80m/"
@@ -795,7 +873,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721736736069569799",
           "views": 314,
-          "viewsAsOf": "2026-12-22 00:00",
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -856,8 +934,8 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721718369874889990",
-          "views": 238,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 239,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -874,7 +952,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
-      "views": 238,
+      "views": 239,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721718369874889990"
@@ -888,7 +966,7 @@
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNYGB_hVjQ/",
           "views": 158,
-          "viewsAsOf": "2026-12-22 00:00",
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -949,8 +1027,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559",
-          "views": 275,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 277,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -967,7 +1045,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "18:30",
-      "views": 275,
+      "views": 277,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721702744398007559"
@@ -1043,7 +1121,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721687223631924498",
           "views": 213,
-          "viewsAsOf": "2026-12-22 00:00",
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1073,8 +1151,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNDXtYIYwH/",
-          "views": 106,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 108,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1091,7 +1169,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "16:30",
-      "views": 106,
+      "views": 108,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNDXtYIYwH/"
@@ -1166,8 +1244,8 @@
         {
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721656281320246548",
-          "views": 101,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 102,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1184,7 +1262,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "15:30",
-      "views": 101,
+      "views": 102,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@mia.santos049/video/7721656281320246548"
@@ -1197,8 +1275,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296",
-          "views": 144,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 145,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1215,7 +1293,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "15:30",
-      "views": 144,
+      "views": 145,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721656198143020296"
@@ -1228,8 +1306,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7721640802295811334",
-          "views": 76,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 77,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1246,7 +1324,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "14:30",
-      "views": 76,
+      "views": 77,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7721640802295811334"
@@ -1290,8 +1368,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732",
-          "views": 176,
-          "viewsAsOf": "2026-12-22 00:00",
+          "views": 178,
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -1308,7 +1386,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "12:30",
-      "views": 176,
+      "views": 178,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721609888878611732"
@@ -1322,7 +1400,7 @@
           "handle": "mia.santos049",
           "url": "https://www.tiktok.com/@mia.santos049/video/7721594408763723026",
           "views": 73,
-          "viewsAsOf": "2026-12-22 00:00",
+          "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
