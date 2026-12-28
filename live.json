@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:00+08:00",
+  "updated": "2026-12-28T18:11+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -128,7 +128,7 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661",
-          "views": 60,
+          "views": 63,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -146,7 +146,7 @@
       "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": 60,
+      "views": 63,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661"
@@ -159,7 +159,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DheDyWEhNDh/",
-          "views": 18,
+          "views": 123,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -177,7 +177,7 @@
       "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": 18,
+      "views": 123,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DheDyWEhNDh/"
@@ -841,7 +841,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNsnoHh80m/",
-          "views": 183,
+          "views": 0,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -859,7 +859,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "22:30",
-      "views": 183,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNsnoHh80m/"
@@ -965,7 +965,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNYGB_hVjQ/",
-          "views": 158,
+          "views": 0,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -983,7 +983,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "19:30",
-      "views": 158,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNYGB_hVjQ/"
@@ -1151,7 +1151,7 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhNDXtYIYwH/",
-          "views": 108,
+          "views": 0,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -1169,7 +1169,7 @@
       "status": "posted",
       "date": "2026-12-21",
       "time": "16:30",
-      "views": 108,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhNDXtYIYwH/"
@@ -1465,7 +1465,7 @@
           "viewsAsOf": "2026-12-27 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -1558,7 +1558,7 @@
           "viewsAsOf": "2026-12-27 00:00",
           "likes": null,
           "comments": null,
-          "saves": 1,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2116,7 +2116,7 @@
           "viewsAsOf": "2026-12-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2209,7 +2209,7 @@
           "viewsAsOf": "2026-12-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2364,7 +2364,7 @@
           "viewsAsOf": "2026-12-26 00:00",
           "likes": null,
           "comments": null,
-          "saves": 1,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -2612,7 +2612,7 @@
           "viewsAsOf": "2026-12-25 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -3170,7 +3170,7 @@
           "viewsAsOf": "2026-12-23 00:00",
           "likes": null,
           "comments": null,
-          "saves": 1,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -3604,7 +3604,7 @@
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -3728,7 +3728,7 @@
           "viewsAsOf": "2026-12-22 00:00",
           "likes": null,
           "comments": null,
-          "saves": 1,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -4874,7 +4874,7 @@
           "viewsAsOf": "2026-12-19 00:00",
           "likes": null,
           "comments": null,
-          "saves": 2,
+          "saves": 0,
           "newFollowers": null,
           "watch": null,
           "completion": null,
