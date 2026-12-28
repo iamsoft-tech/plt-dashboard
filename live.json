@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:11+08:00",
+  "updated": "2026-12-29T05:00+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -128,7 +128,7 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661",
-          "views": 63,
+          "views": 66,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -146,7 +146,7 @@
       "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": 63,
+      "views": 66,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661"
@@ -159,7 +159,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DheDyWEhNDh/",
-          "views": 123,
+          "views": 130,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -177,7 +177,7 @@
       "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": 123,
+      "views": 130,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DheDyWEhNDh/"
@@ -10595,12 +10595,16 @@
     },
     "2026-12-28": {
       "onyieonyeabor": 24
+    },
+    "2026-12-29": {
+      "onyieonyeabor": 24
     }
   },
   "history": {
     "2026-12-26": 24,
     "2026-12-27": 24,
-    "2026-12-28": 24
+    "2026-12-28": 24,
+    "2026-12-29": 24
   },
   "growthLabel": "New followers (net since yesterday)"
 }
