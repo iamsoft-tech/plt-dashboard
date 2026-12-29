@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:06+08:00",
+  "updated": "2026-12-30T04:18+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -78,11 +78,26 @@
     },
     {
       "previewReady": false,
+      "releases": [],
+      "videoId": "f79106cb-ca41-4448-83e6-80a9ae210791",
+      "title": "Surprise gift from my friend",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-30",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
       "releases": [
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=w5EnLqcHZLQ",
-          "views": 8,
+          "views": 7,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -100,7 +115,7 @@
       "status": "posted",
       "date": "2026-12-29",
       "time": "07:00",
-      "views": 8,
+      "views": 7,
       "comments": null,
       "urls": [
         "https://www.youtube.com/watch?v=w5EnLqcHZLQ"
@@ -144,7 +159,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/Dhgope-h9MM/",
-          "views": 37,
+          "views": 47,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -175,7 +190,7 @@
       "status": "posted",
       "date": "2026-12-29",
       "time": "07:00",
-      "views": 37,
+      "views": 47,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dhgope-h9MM/",
@@ -561,7 +576,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924",
-          "views": 301,
+          "views": 302,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -579,7 +594,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "18:30",
-      "views": 301,
+      "views": 302,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924"
@@ -840,7 +855,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172",
-          "views": 105,
+          "views": 106,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -858,7 +873,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "12:30",
-      "views": 105,
+      "views": 106,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172"
@@ -10659,13 +10674,17 @@
     },
     "2026-12-29": {
       "onyieonyeabor": 24
+    },
+    "2026-12-30": {
+      "onyieonyeabor": 24
     }
   },
   "history": {
     "2026-12-26": 24,
     "2026-12-27": 24,
     "2026-12-28": 24,
-    "2026-12-29": 24
+    "2026-12-29": 24,
+    "2026-12-30": 24
   },
   "growthLabel": "New followers (net since yesterday)"
 }
