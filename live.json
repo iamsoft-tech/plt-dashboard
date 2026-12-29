@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:54+08:00",
+  "updated": "2026-12-29T20:06+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -144,7 +144,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/Dhgope-h9MM/",
-          "views": 8,
+          "views": 37,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -175,7 +175,7 @@
       "status": "posted",
       "date": "2026-12-29",
       "time": "07:00",
-      "views": 8,
+      "views": 37,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dhgope-h9MM/",
@@ -840,7 +840,7 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172",
-          "views": 104,
+          "views": 105,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -858,7 +858,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "12:30",
-      "views": 104,
+      "views": 105,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172"
