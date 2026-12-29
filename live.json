@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:00+08:00",
+  "updated": "2026-12-29T11:54+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -78,27 +78,12 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "61411f04-294a-42cb-93b8-7e41577ab078",
-      "title": "Video Report",
-      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
-      "platform": "youtube, instagram-standalone, tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-29",
-      "time": "07:00",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
       "releases": [
         {
           "handle": "",
-          "url": "https://www.youtube.com/watch?v=9XB8SvSpbcE",
-          "views": null,
-          "viewsAsOf": null,
+          "url": "https://www.youtube.com/watch?v=w5EnLqcHZLQ",
+          "views": 8,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -108,19 +93,95 @@
           "retention": null
         }
       ],
-      "videoId": "116541e6-18b8-41bc-a25e-90ae66740bc2",
-      "title": "<p>I drew it on paper. Now I can play it.</p><p></p><p>#ai #freedom #creativity</p>",
+      "videoId": "24172fad-a2d0-4d8e-b8da-241179626ec5",
+      "title": "Too much text? Video Report turns it into cards. Comment VIDEO for the skill.",
       "account": "",
       "platform": "",
       "status": "posted",
-      "date": "2026-12-28",
-      "time": "08:49",
-      "views": null,
+      "date": "2026-12-29",
+      "time": "07:00",
+      "views": 8,
       "comments": null,
       "urls": [
-        "https://www.youtube.com/watch?v=9XB8SvSpbcE"
+        "https://www.youtube.com/watch?v=w5EnLqcHZLQ"
       ],
-      "url": "https://www.youtube.com/watch?v=9XB8SvSpbcE"
+      "url": "https://www.youtube.com/watch?v=w5EnLqcHZLQ"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "onyieonyeabor",
+          "url": "https://www.tiktok.com/@onyieonyeabor/video/7724493964782423310",
+          "views": 14,
+          "viewsAsOf": "2026-12-29 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "d861af52-84a7-402e-8224-a91ff969ce2a",
+      "title": "Too much text? Video Report turns it into cards. Comment VIDEO for the skill.",
+      "account": "@onyieonyeabor",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-29",
+      "time": "07:00",
+      "views": 14,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@onyieonyeabor/video/7724493964782423310"
+      ],
+      "url": "https://www.tiktok.com/@onyieonyeabor/video/7724493964782423310"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.instagram.com/reel/Dhgope-h9MM/",
+          "views": 8,
+          "viewsAsOf": "2026-12-29 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 1,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "",
+          "url": "https://www.tiktok.com/@onyieonyeabor",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "61411f04-294a-42cb-93b8-7e41577ab078",
+      "title": "Video Report",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "posted",
+      "date": "2026-12-29",
+      "time": "07:00",
+      "views": 8,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/Dhgope-h9MM/",
+        "https://www.tiktok.com/@onyieonyeabor"
+      ],
+      "url": "https://www.instagram.com/reel/Dhgope-h9MM/"
     },
     {
       "previewReady": false,
@@ -128,7 +189,7 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661",
-          "views": 66,
+          "views": 71,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -146,7 +207,7 @@
       "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": 66,
+      "views": 71,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7724122489994939661"
@@ -159,7 +220,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DheDyWEhNDh/",
-          "views": 130,
+          "views": 135,
           "viewsAsOf": "2026-12-28 00:00",
           "likes": null,
           "comments": null,
@@ -177,7 +238,7 @@
       "status": "posted",
       "date": "2026-12-28",
       "time": "07:00",
-      "views": 130,
+      "views": 135,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DheDyWEhNDh/"
@@ -376,8 +437,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhQRY4rvLLU/",
-          "views": 146,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 0,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -394,7 +455,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "22:30",
-      "views": 146,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhQRY4rvLLU/"
@@ -408,7 +469,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722104680234487092",
           "views": 80,
-          "viewsAsOf": "2026-12-23 00:00",
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -469,8 +530,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhP8x6tKSy4/",
-          "views": 114,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 0,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -487,7 +548,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "19:30",
-      "views": 114,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhP8x6tKSy4/"
@@ -500,8 +561,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924",
-          "views": 296,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 301,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -518,7 +579,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "18:30",
-      "views": 296,
+      "views": 301,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7722073762602011924"
@@ -594,7 +655,7 @@
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722058255761034514",
           "views": 78,
-          "viewsAsOf": "2026-12-23 00:00",
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -624,8 +685,8 @@
         {
           "handle": "myoutofcoloursceo",
           "url": "https://www.instagram.com/reel/DhPoNNEh6_K/",
-          "views": 106,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 0,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -642,7 +703,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "16:30",
-      "views": 106,
+      "views": 0,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhPoNNEh6_K/"
@@ -686,8 +747,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7722027406634142982",
-          "views": 255,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 258,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -704,7 +765,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "15:30",
-      "views": 255,
+      "views": 258,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7722027406634142982"
@@ -717,8 +778,8 @@
         {
           "handle": "alex_mei_iamsoft",
           "url": "https://www.tiktok.com/@alex_mei_iamsoft/video/7722011883548462356",
-          "views": 174,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 204,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -735,7 +796,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "14:30",
-      "views": 174,
+      "views": 204,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@alex_mei_iamsoft/video/7722011883548462356"
@@ -779,8 +840,8 @@
         {
           "handle": "ooc.ceo",
           "url": "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172",
-          "views": 103,
-          "viewsAsOf": "2026-12-23 00:00",
+          "views": 104,
+          "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -797,7 +858,7 @@
       "status": "posted",
       "date": "2026-12-22",
       "time": "12:30",
-      "views": 103,
+      "views": 104,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@ooc.ceo/video/7721980992918949172"
