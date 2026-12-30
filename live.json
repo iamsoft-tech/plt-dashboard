@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:18+08:00",
+  "updated": "2026-12-30T09:27+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -78,27 +78,12 @@
     },
     {
       "previewReady": false,
-      "releases": [],
-      "videoId": "f79106cb-ca41-4448-83e6-80a9ae210791",
-      "title": "Surprise gift from my friend",
-      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
-      "platform": "youtube, instagram-standalone, tiktok-business",
-      "status": "scheduled",
-      "date": "2026-12-30",
-      "time": "07:00",
-      "views": null,
-      "comments": null,
-      "urls": [],
-      "url": ""
-    },
-    {
-      "previewReady": false,
       "releases": [
         {
-          "handle": "",
-          "url": "https://www.youtube.com/watch?v=w5EnLqcHZLQ",
-          "views": 7,
-          "viewsAsOf": "2026-12-29 00:00",
+          "handle": "onyieonyeabor",
+          "url": "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366",
+          "views": 82,
+          "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -108,19 +93,78 @@
           "retention": null
         }
       ],
-      "videoId": "24172fad-a2d0-4d8e-b8da-241179626ec5",
-      "title": "Too much text? Video Report turns it into cards. Comment VIDEO for the skill.",
-      "account": "",
-      "platform": "",
+      "videoId": "13c7b815-755e-4a0a-9eb4-15fab0e91a23",
+      "title": "<p>Basketball fan surprise gift</p>",
+      "account": "@onyieonyeabor",
+      "platform": "tiktok",
       "status": "posted",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "time": "07:00",
-      "views": 7,
+      "views": 82,
       "comments": null,
       "urls": [
-        "https://www.youtube.com/watch?v=w5EnLqcHZLQ"
+        "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366"
       ],
-      "url": "https://www.youtube.com/watch?v=w5EnLqcHZLQ"
+      "url": "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.instagram.com/reel/DhjNhZTgMki/",
+          "views": 140,
+          "viewsAsOf": "2026-12-30 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "",
+          "url": "https://www.tiktok.com/@onyieonyeabor",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "",
+          "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
+          "views": 371,
+          "viewsAsOf": "2026-12-30 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "f79106cb-ca41-4448-83e6-80a9ae210791",
+      "title": "Surprise gift from my friend",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "posted",
+      "date": "2026-12-30",
+      "time": "07:00",
+      "views": 511,
+      "comments": null,
+      "urls": [
+        "https://www.instagram.com/reel/DhjNhZTgMki/",
+        "https://www.tiktok.com/@onyieonyeabor",
+        "https://www.youtube.com/watch?v=Fnd3kMFDMSw"
+      ],
+      "url": "https://www.instagram.com/reel/DhjNhZTgMki/"
     },
     {
       "previewReady": false,
@@ -159,7 +203,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/Dhgope-h9MM/",
-          "views": 47,
+          "views": 48,
           "viewsAsOf": "2026-12-29 00:00",
           "likes": null,
           "comments": null,
@@ -190,7 +234,7 @@
       "status": "posted",
       "date": "2026-12-29",
       "time": "07:00",
-      "views": 47,
+      "views": 48,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/Dhgope-h9MM/",
@@ -297,8 +341,8 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7722569286455151885",
-          "views": 48,
-          "viewsAsOf": "2026-12-24 00:00",
+          "views": 50,
+          "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -315,7 +359,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "02:33",
-      "views": 48,
+      "views": 50,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7722569286455151885"
@@ -328,8 +372,8 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7722567590337432862",
-          "views": 59,
-          "viewsAsOf": "2026-12-24 00:00",
+          "views": 61,
+          "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -346,7 +390,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "02:18",
-      "views": 59,
+      "views": 61,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7722567590337432862"
@@ -390,8 +434,8 @@
         {
           "handle": "where_is_onyie",
           "url": "https://www.instagram.com/reel/DhTNmTNq10V/",
-          "views": 54,
-          "viewsAsOf": "2026-12-24 00:00",
+          "views": 64,
+          "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -408,7 +452,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "01:55",
-      "views": 54,
+      "views": 64,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhTNmTNq10V/"
@@ -421,8 +465,8 @@
         {
           "handle": "where_is_onyie",
           "url": "https://www.instagram.com/reel/DhTMkSdpGci/",
-          "views": 63,
-          "viewsAsOf": "2026-12-24 00:00",
+          "views": 70,
+          "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
           "saves": 1,
@@ -439,7 +483,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "01:46",
-      "views": 63,
+      "views": 70,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhTMkSdpGci/"
