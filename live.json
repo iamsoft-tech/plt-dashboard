@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:28+08:00",
+  "updated": "2026-12-31T00:27+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -78,11 +78,26 @@
     },
     {
       "previewReady": false,
+      "releases": [],
+      "videoId": "27c02116-b05f-4f44-b6f4-0b8392a9c9ae",
+      "title": "Would you start over?",
+      "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
+      "platform": "youtube, instagram-standalone, tiktok-business",
+      "status": "scheduled",
+      "date": "2026-12-31",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [],
+      "url": ""
+    },
+    {
+      "previewReady": false,
       "releases": [
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366",
-          "views": 184,
+          "views": 197,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
@@ -100,7 +115,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 184,
+      "views": 197,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366"
@@ -113,11 +128,11 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DhjNhZTgMki/",
-          "views": 264,
+          "views": 1498,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
-          "saves": 1,
+          "saves": 2,
           "newFollowers": null,
           "watch": null,
           "completion": null,
@@ -139,7 +154,7 @@
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
-          "views": 1180,
+          "views": 1306,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
@@ -157,7 +172,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 1444,
+      "views": 2804,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhjNhZTgMki/",
@@ -434,7 +449,7 @@
         {
           "handle": "where_is_onyie",
           "url": "https://www.instagram.com/reel/DhTNmTNq10V/",
-          "views": 64,
+          "views": 65,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
@@ -452,7 +467,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "01:55",
-      "views": 64,
+      "views": 65,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhTNmTNq10V/"
@@ -465,7 +480,7 @@
         {
           "handle": "where_is_onyie",
           "url": "https://www.instagram.com/reel/DhTMkSdpGci/",
-          "views": 70,
+          "views": 71,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
@@ -483,7 +498,7 @@
       "status": "posted",
       "date": "2026-12-24",
       "time": "01:46",
-      "views": 70,
+      "views": 71,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhTMkSdpGci/"
@@ -10721,6 +10736,9 @@
     },
     "2026-12-30": {
       "onyieonyeabor": 24
+    },
+    "2026-12-31": {
+      "onyieonyeabor": 24
     }
   },
   "history": {
@@ -10728,7 +10746,8 @@
     "2026-12-27": 24,
     "2026-12-28": 24,
     "2026-12-29": 24,
-    "2026-12-30": 24
+    "2026-12-30": 24,
+    "2026-12-31": 24
   },
   "growthLabel": "New followers (net since yesterday)"
 }
