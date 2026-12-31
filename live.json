@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:03+08:00",
+  "updated": "2027-01-01T07:49+08:00",
   "total": 25,
   "growth": 0,
   "accounts": [
@@ -93,18 +93,65 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.instagram.com/reel/DhoXR_DhKuG/",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "4878bf58-d258-4f02-ae3a-91b6b81cb400",
       "title": "Raising Project EP 1",
       "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
       "platform": "youtube, instagram-standalone, tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2027-01-01",
       "time": "07:00",
       "views": null,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhoXR_DhKuG/"
+      ],
+      "url": "https://www.instagram.com/reel/DhoXR_DhKuG/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "onyieonyeabor",
+          "url": "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "cdf0a877-6cf6-40e9-8cb1-29007cd4ee5b",
+      "title": "Raising Project EP 1 is coming soon to YouTube.",
+      "account": "@onyieonyeabor",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2027-01-01",
+      "time": "07:00",
+      "views": null,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398"
+      ],
+      "url": "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398"
     },
     {
       "previewReady": false,
@@ -112,7 +159,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DhlyWuSTkII/",
-          "views": 270,
+          "views": 284,
           "viewsAsOf": "2026-12-31 00:00",
           "likes": null,
           "comments": null,
@@ -143,7 +190,7 @@
       "status": "posted",
       "date": "2026-12-31",
       "time": "07:00",
-      "views": 270,
+      "views": 284,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhlyWuSTkII/",
@@ -157,7 +204,7 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7725236646391598350",
-          "views": 79,
+          "views": 81,
           "viewsAsOf": "2026-12-31 00:00",
           "likes": null,
           "comments": null,
@@ -175,7 +222,7 @@
       "status": "posted",
       "date": "2026-12-31",
       "time": "07:00",
-      "views": 79,
+      "views": 81,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7725236646391598350"
@@ -245,7 +292,7 @@
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
-          "views": 129,
+          "views": 128,
           "viewsAsOf": "2026-12-31 00:00",
           "likes": null,
           "comments": null,
@@ -263,7 +310,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 1643,
+      "views": 1642,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhjNhZTgMki/",
