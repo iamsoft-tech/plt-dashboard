@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:22+08:00",
+  "updated": "2026-12-31T10:56+08:00",
   "total": 24,
   "growth": 0,
   "accounts": [
@@ -78,18 +78,79 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.instagram.com/reel/DhlyWuSTkII/",
+          "views": 99,
+          "viewsAsOf": "2026-12-31 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        },
+        {
+          "handle": "",
+          "url": "https://www.tiktok.com/@onyieonyeabor",
+          "views": null,
+          "viewsAsOf": null,
+          "likes": null,
+          "comments": null,
+          "saves": null,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "27c02116-b05f-4f44-b6f4-0b8392a9c9ae",
       "title": "Would you start over?",
       "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
       "platform": "youtube, instagram-standalone, tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2026-12-31",
       "time": "07:00",
-      "views": null,
+      "views": 99,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/DhlyWuSTkII/",
+        "https://www.tiktok.com/@onyieonyeabor"
+      ],
+      "url": "https://www.instagram.com/reel/DhlyWuSTkII/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "onyieonyeabor",
+          "url": "https://www.tiktok.com/@onyieonyeabor/video/7725236646391598350",
+          "views": 25,
+          "viewsAsOf": "2026-12-31 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "69c50ebb-2d27-4858-97c2-68648ff3074c",
+      "title": "Would you tear up work you’d spent years on if fixing it meant you might never see it finished?",
+      "account": "@onyieonyeabor",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2026-12-31",
+      "time": "07:00",
+      "views": 25,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@onyieonyeabor/video/7725236646391598350"
+      ],
+      "url": "https://www.tiktok.com/@onyieonyeabor/video/7725236646391598350"
     },
     {
       "previewReady": false,
@@ -97,7 +158,7 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366",
-          "views": 208,
+          "views": 213,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
@@ -115,7 +176,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 208,
+      "views": 213,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7724865065135918366"
@@ -128,7 +189,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DhjNhZTgMki/",
-          "views": 1509,
+          "views": 1514,
           "viewsAsOf": "2026-12-30 00:00",
           "likes": null,
           "comments": null,
@@ -154,8 +215,8 @@
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
-          "views": 1315,
-          "viewsAsOf": "2026-12-30 00:00",
+          "views": 63,
+          "viewsAsOf": "2026-12-31 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -172,7 +233,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 2824,
+      "views": 1577,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhjNhZTgMki/",
