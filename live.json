@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:42+08:00",
+  "updated": "2027-01-02T05:37+08:00",
   "total": 25,
   "growth": 0,
   "accounts": [
@@ -49,7 +49,9 @@
       "name": "onyieonyeabor",
       "platform": "tiktok-business",
       "followers": 25,
-      "netPeriods": {},
+      "netPeriods": {
+        "7": 1
+      },
       "growth": 0
     },
     {
@@ -97,7 +99,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DhoXR_DhKuG/",
-          "views": 102,
+          "views": 116,
           "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
@@ -115,7 +117,7 @@
       "status": "posted",
       "date": "2027-01-01",
       "time": "07:00",
-      "views": 102,
+      "views": 116,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhoXR_DhKuG/"
@@ -128,7 +130,7 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398",
-          "views": 33,
+          "views": 85,
           "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
@@ -146,7 +148,7 @@
       "status": "posted",
       "date": "2027-01-01",
       "time": "07:00",
-      "views": 33,
+      "views": 85,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398"
@@ -292,7 +294,7 @@
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
-          "views": 196,
+          "views": 191,
           "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
@@ -310,7 +312,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 1710,
+      "views": 1705,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhjNhZTgMki/",
@@ -10880,6 +10882,9 @@
     },
     "2027-01-01": {
       "onyieonyeabor": 25
+    },
+    "2027-01-02": {
+      "onyieonyeabor": 25
     }
   },
   "history": {
@@ -10889,7 +10894,8 @@
     "2026-12-29": 24,
     "2026-12-30": 24,
     "2026-12-31": 25,
-    "2027-01-01": 25
+    "2027-01-01": 25,
+    "2027-01-02": 25
   },
   "growthLabel": "New followers (net since yesterday)"
 }
