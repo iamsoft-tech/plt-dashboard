@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:49+08:00",
+  "updated": "2027-01-01T13:54+08:00",
   "total": 25,
   "growth": 0,
   "accounts": [
@@ -97,8 +97,8 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DhoXR_DhKuG/",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 59,
+          "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -115,7 +115,7 @@
       "status": "posted",
       "date": "2027-01-01",
       "time": "07:00",
-      "views": null,
+      "views": 59,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhoXR_DhKuG/"
@@ -128,8 +128,8 @@
         {
           "handle": "onyieonyeabor",
           "url": "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398",
-          "views": null,
-          "viewsAsOf": null,
+          "views": 21,
+          "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -146,7 +146,7 @@
       "status": "posted",
       "date": "2027-01-01",
       "time": "07:00",
-      "views": null,
+      "views": 21,
       "comments": null,
       "urls": [
         "https://www.tiktok.com/@onyieonyeabor/video/7725608055097904398"
@@ -292,8 +292,8 @@
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
-          "views": 128,
-          "viewsAsOf": "2026-12-31 00:00",
+          "views": 75,
+          "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -310,7 +310,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 1642,
+      "views": 1589,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhjNhZTgMki/",
