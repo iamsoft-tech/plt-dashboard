@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:37+08:00",
+  "updated": "2027-01-02T10:29+08:00",
   "total": 25,
   "growth": 0,
   "accounts": [
@@ -80,18 +80,65 @@
     },
     {
       "previewReady": false,
-      "releases": [],
+      "releases": [
+        {
+          "handle": "",
+          "url": "https://www.instagram.com/reel/Dhq8BKdM-s9/",
+          "views": 30,
+          "viewsAsOf": "2027-01-02 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
       "videoId": "385fc373-b9ce-40c9-90a0-61c4fa0a6240",
       "title": "Always pay for speed",
       "account": "@0nyie0nyeaborraisingpr0j3ct, @onyieonyeabor, @where_is_onyie",
       "platform": "youtube, instagram-standalone, tiktok-business",
-      "status": "scheduled",
+      "status": "posted",
       "date": "2027-01-02",
       "time": "07:00",
-      "views": null,
+      "views": 30,
       "comments": null,
-      "urls": [],
-      "url": ""
+      "urls": [
+        "https://www.instagram.com/reel/Dhq8BKdM-s9/"
+      ],
+      "url": "https://www.instagram.com/reel/Dhq8BKdM-s9/"
+    },
+    {
+      "previewReady": false,
+      "releases": [
+        {
+          "handle": "onyieonyeabor",
+          "url": "https://www.tiktok.com/@onyieonyeabor/video/7725979075273035021",
+          "views": 50,
+          "viewsAsOf": "2027-01-02 00:00",
+          "likes": null,
+          "comments": null,
+          "saves": 0,
+          "newFollowers": null,
+          "watch": null,
+          "completion": null,
+          "retention": null
+        }
+      ],
+      "videoId": "e7d02fad-596e-4463-a94d-386b0ead0467",
+      "title": "Five bucks now sounds good until I have to top up in the middle of a call. What’s peace of mind worth to you?",
+      "account": "@onyieonyeabor",
+      "platform": "tiktok",
+      "status": "posted",
+      "date": "2027-01-02",
+      "time": "07:00",
+      "views": 50,
+      "comments": null,
+      "urls": [
+        "https://www.tiktok.com/@onyieonyeabor/video/7725979075273035021"
+      ],
+      "url": "https://www.tiktok.com/@onyieonyeabor/video/7725979075273035021"
     },
     {
       "previewReady": false,
@@ -99,7 +146,7 @@
         {
           "handle": "",
           "url": "https://www.instagram.com/reel/DhoXR_DhKuG/",
-          "views": 116,
+          "views": 119,
           "viewsAsOf": "2027-01-01 00:00",
           "likes": null,
           "comments": null,
@@ -117,7 +164,7 @@
       "status": "posted",
       "date": "2027-01-01",
       "time": "07:00",
-      "views": 116,
+      "views": 119,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhoXR_DhKuG/"
@@ -294,8 +341,8 @@
         {
           "handle": "",
           "url": "https://www.youtube.com/watch?v=Fnd3kMFDMSw",
-          "views": 191,
-          "viewsAsOf": "2027-01-01 00:00",
+          "views": 119,
+          "viewsAsOf": "2027-01-02 00:00",
           "likes": null,
           "comments": null,
           "saves": 0,
@@ -312,7 +359,7 @@
       "status": "posted",
       "date": "2026-12-30",
       "time": "07:00",
-      "views": 1705,
+      "views": 1633,
       "comments": null,
       "urls": [
         "https://www.instagram.com/reel/DhjNhZTgMki/",
